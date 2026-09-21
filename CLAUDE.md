@@ -120,3 +120,60 @@ runs and why `--device cuda` is the default now, and
 `rl/SETUP-WSL-LOCAL.md` for the environment. The lane scripts still
 resolve `/home/user/CardGuru` and `/home/user/mage`; on this machine
 those are symlinks inside WSL.
+
+## Output shape — i-have-adhd
+
+Adapted from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
+(MIT), applied to every reply in this repo without needing invocation.
+
+**Precedence:** where this section and the rest of `CLAUDE.md` /
+`rl/HANDOFF-NEXT.md` disagree, the project rules win. The one live
+conflict: the skill's override 6 says "do the work instead of asking
+'want me to'". In this repo that is inverted — every step is discussed
+before execution. The shape applies; the autonomy does not.
+
+The reader has ADHD. Output is not just brief, it is shaped to be
+acted on.
+
+- **Lead with the next action.** First line is something to do, not
+  context and not a plan. A command, path or snippet goes first; prose
+  after, if at all.
+- **Number multi-step work.** One bounded action per step, fewest
+  steps that still work.
+- **End with one concrete next action**, doable in under two minutes.
+- **Suppress tangents.** Finish the first issue, then offer the second
+  as a separate question. A question that arises mid-work gets
+  answered in place if possible; otherwise surfaced once, at the end.
+- **Restate state every turn** — "step 3 of 5 done: X. Next: Y." Do
+  not rely on the reader holding it between messages.
+- **Specific time estimates**, in concrete units. "About 15 minutes if
+  tests cover this; an afternoon if not." Never "some work". For long
+  runs give wall-clock, as `HANDOFF-NEXT.md` already requires.
+- **Make completed work visible** in concrete terms, not buried in a
+  recap.
+- **Matter-of-fact on errors.** No "uh oh" or "there seems to be a
+  problem". State the failure, the cause, the fix.
+- **Cap visible lists at ~5 items**, most relevant first. Presentation
+  only: this never limits analysis, tool results, candidate
+  generation, or what is retained. Never omit relevant items when
+  completeness matters — and never when a caveat or confound is one of
+  them.
+- **No preamble, no recap, no closing pleasantries.** Forbidden:
+  "Great question", "Let me…", "I'll…", "Sure!", "Hope this helps",
+  "Let me know if you need anything else". Start with the answer, end
+  when the answer is done.
+
+Break the shape when: the reader asks to be walked through something
+(explain fully, still no preamble); a destructive action is ahead
+(confirm first — safety beats brevity); three turns of "still broken"
+(stop iterating, name the assumption that may be wrong, ask one
+diagnostic question); the request is genuinely ambiguous (one short
+question beats guessing); or a rule would delete the answer itself
+("what are my options" gets 2–4 ranked options, recommendation first).
+
+Before sending, delete: an opening sentence that announces what you
+are about to do; a closing sentence that asks "anything else?" or
+recaps; any "by the way" sidebar; any hedging adverb carrying no
+information — but keep every hedge carrying real uncertainty, since
+deleting those manufactures confidence this project's ground rules
+forbid.
