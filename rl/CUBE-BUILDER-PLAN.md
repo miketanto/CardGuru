@@ -366,6 +366,12 @@ Implication for the builder: use co-occurrence first; the embedding is the
 fallback for cards with thin cube data. Untested next arm: embedding
 shortlist (top-20 cosine) re-ranked by co-occurrence.
 
+**Hybrid arm (run 2026-12-10, same 600 swaps):** top-20 by cosine, then
+most half-0 partners in the cube → 108 / 600 = **18.0 % [0.151, 0.213]**,
+mean retention 0.152 — the same as the ceiling (18.0 %, 0.155). The
+embedding shortlist loses nothing and keeps stand-ins mechanically
+similar. This is the stand-in rule the builder should use.
+
 Cannot support: anything about cards absent from cube data or from the
 embedder (7.6 % of the recent pool); whether a retained partner list means
 the swap plays well.
@@ -383,7 +389,7 @@ OPEN:    1. DONE §4j (cross-set gain small: 0.96 vs 0.62 edges/card)
             not summed z (§4h caveat)
          3. playtest a built cube (only "fun" check available)
          4. swap test done (§4l): emb 9.5 % vs random 0.5 % vs ceiling 18.0 %;
-            next arm = emb shortlist re-ranked by co-occurrence
+            hybrid (emb top-20 → co-occurrence) = ceiling, 18.0 %
 NEXT:    add a cross-set mask to build.py's W (pairs with csets[a] & csets[b]
          empty) behind an argv flag; run run_heldout.sh's h0→h1 config.
 GOTCHAS: never expand card indices to oracle_ids on disk (1.3 GB, filled C:);

@@ -13,6 +13,7 @@ Arms
   emb     : max cosine to x in card_emb_v8
   random  : uniform among eligible
   ceiling : most h0-graph (other half) partners inside the cube
+  hybrid  : top-20 by cosine, then most h0-graph partners inside the cube
 Metric: retention = |P_x ∩ top-50 truth partners of y| / |P_x|;
 success = retention >= 0.4. Wilson 95 % intervals.
 """
@@ -89,7 +90,7 @@ def main():
                     cubes.append(c)
     order = rng.permutation(len(cubes))
 
-    res = {a: [] for a in ("emb", "random", "ceiling")}
+    res = {a: [] for a in ("emb", "random", "ceiling", "hybrid")}
     used_cubes = 0
     for ci in order:
         if len(res["emb"]) >= NSWAP:
@@ -116,6 +117,8 @@ def main():
                 "random": int(rng.choice(cand)),
                 "ceiling": int(cand[np.argmax([sum(1 for p in other["partners"][y].tolist() if p in C) for y in cand])]),
             }
+            short = cand[np.argsort(-sims)[:20]]  # hybrid: embedding top-20, re-ranked by half-0 partners in cube
+            ys["hybrid"] = int(short[np.argmax([sum(1 for p in other["partners"][y].tolist() if p in C) for y in short])])
             for a, y in ys.items():
                 res[a].append(len(set(px) & tset[y]) / len(px))
             took += 1

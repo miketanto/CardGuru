@@ -28,5 +28,14 @@
    0.151,
    0.213
   ]
+ },
+ "hybrid": {
+  "mean_retention": 0.152,
+  "success": 108,
+  "success_rate": 0.18,
+  "wilson95": [
+   0.151,
+   0.213
+  ]
  }
 }
