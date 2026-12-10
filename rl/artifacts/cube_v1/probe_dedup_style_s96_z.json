@@ -1,0 +1,397 @@
+{
+ "probes": {
+  "Reanimate": {
+   "dedup": {
+    "count": 31104,
+    "top8": [
+     [
+      "Animate Dead",
+      0.629
+     ],
+     [
+      "Entomb",
+      0.612
+     ],
+     [
+      "Sneak Attack",
+      0.568
+     ],
+     [
+      "Mother of Runes",
+      0.562
+     ],
+     [
+      "Force of Will",
+      0.557
+     ],
+     [
+      "Demonic Tutor",
+      0.553
+     ],
+     [
+      "Natural Order",
+      0.546
+     ],
+     [
+      "Toxic Deluge",
+      0.542
+     ]
+    ]
+   },
+   "style_s96_z": {
+    "count": 31104,
+    "top8": [
+     [
+      "Animate Dead",
+      44.25
+     ],
+     [
+      "Entomb",
+      32.906
+     ],
+     [
+      "Exhume",
+      29.797
+     ],
+     [
+      "Swords to Plowshares",
+      28.922
+     ],
+     [
+      "Necromancy",
+      28.719
+     ],
+     [
+      "Dark Ritual",
+      28.312
+     ],
+     [
+      "Buried Alive",
+      27.875
+     ],
+     [
+      "Mother of Runes",
+      27.281
+     ]
+    ]
+   }
+  },
+  "Goblin Bombardment": {
+   "dedup": {
+    "count": 23296,
+    "top8": [
+     [
+      "Carrion Feeder",
+      0.353
+     ],
+     [
+      "Blood Artist",
+      0.342
+     ],
+     [
+      "Mayhem Devil",
+      0.323
+     ],
+     [
+      "Animate Dead",
+      0.299
+     ],
+     [
+      "Zulaport Cutthroat",
+      0.298
+     ],
+     [
+      "Reanimate",
+      0.297
+     ],
+     [
+      "Mother of Runes",
+      0.297
+     ],
+     [
+      "Soulherder",
+      0.295
+     ]
+    ]
+   },
+   "style_s96_z": {
+    "count": 23296,
+    "top8": [
+     [
+      "Carrion Feeder",
+      50.125
+     ],
+     [
+      "Mayhem Devil",
+      48.438
+     ],
+     [
+      "Blood Artist",
+      46.875
+     ],
+     [
+      "Zulaport Cutthroat",
+      40.688
+     ],
+     [
+      "Impact Tremors",
+      38.469
+     ],
+     [
+      "Viscera Seer",
+      35.062
+     ],
+     [
+      "Soulherder",
+      33.125
+     ],
+     [
+      "Murderous Redcap",
+      32.938
+     ]
+    ]
+   }
+  },
+  "Arcbound Ravager": {
+   "dedup": {
+    "count": 7500,
+    "top8": [
+     [
+      "Steel Overseer",
+      0.598
+     ],
+     [
+      "Zabaz, the Glimmerwasp",
+      0.544
+     ],
+     [
+      "Scrapyard Recombiner",
+      0.513
+     ],
+     [
+      "Arcbound Worker",
+      0.511
+     ],
+     [
+      "Scrap Trawler",
+      0.492
+     ],
+     [
+      "Cranial Plating",
+      0.487
+     ],
+     [
+      "Krark-Clan Ironworks",
+      0.487
+     ],
+     [
+      "Etched Champion",
+      0.478
+     ]
+    ]
+   },
+   "style_s96_z": {
+    "count": 7500,
+    "top8": [
+     [
+      "Steel Overseer",
+      80.25
+     ],
+     [
+      "Cranial Plating",
+      62.094
+     ],
+     [
+      "Scrap Trawler",
+      54.188
+     ],
+     [
+      "Patchwork Automaton",
+      52.75
+     ],
+     [
+      "Myr Retriever",
+      52.25
+     ],
+     [
+      "Zabaz, the Glimmerwasp",
+      50.375
+     ],
+     [
+      "Arcbound Worker",
+      49.625
+     ],
+     [
+      "Master of Etherium",
+      48.969
+     ]
+    ]
+   }
+  },
+  "Abrade": {
+   "dedup": {
+    "count": 49872,
+    "top8": [
+     [
+      "Faithless Looting",
+      0.331
+     ],
+     [
+      "Thraben Inspector",
+      0.328
+     ],
+     [
+      "Fatal Push",
+      0.326
+     ],
+     [
+      "Chandra, Torch of Defiance",
+      0.325
+     ],
+     [
+      "Tireless Tracker",
+      0.317
+     ],
+     [
+      "Bonecrusher Giant // Stomp",
+      0.312
+     ],
+     [
+      "Preordain",
+      0.31
+     ],
+     [
+      "Smuggler's Copter",
+      0.307
+     ]
+    ]
+   },
+   "style_s96_z": {
+    "count": 49872,
+    "top8": [
+     [
+      "Feed the Swarm",
+      28.562
+     ],
+     [
+      "Reclamation Sage",
+      27.469
+     ],
+     [
+      "Chart a Course",
+      26.312
+     ],
+     [
+      "Cathar Commando",
+      26.297
+     ],
+     [
+      "Infernal Grasp",
+      24.766
+     ],
+     [
+      "Ravenous Chupacabra",
+      23.594
+     ],
+     [
+      "Ornithopter of Paradise",
+      23.359
+     ],
+     [
+      "Young Pyromancer",
+      22.734
+     ]
+    ]
+   }
+  },
+  "Lightning Bolt": {
+   "dedup": {
+    "count": 56963,
+    "top8": [
+     [
+      "Counterspell",
+      0.53
+     ],
+     [
+      "Swords to Plowshares",
+      0.467
+     ],
+     [
+      "Ponder",
+      0.434
+     ],
+     [
+      "Preordain",
+      0.426
+     ],
+     [
+      "Path to Exile",
+      0.425
+     ],
+     [
+      "Brainstorm",
+      0.424
+     ],
+     [
+      "Chain Lightning",
+      0.42
+     ],
+     [
+      "Mana Leak",
+      0.415
+     ]
+    ]
+   },
+   "style_s96_z": {
+    "count": 56963,
+    "top8": [
+     [
+      "Counterspell",
+      35.344
+     ],
+     [
+      "Swords to Plowshares",
+      32.781
+     ],
+     [
+      "Path to Exile",
+      27.625
+     ],
+     [
+      "Brainstorm",
+      26.672
+     ],
+     [
+      "Preordain",
+      25.484
+     ],
+     [
+      "Ponder",
+      24.75
+     ],
+     [
+      "Chain Lightning",
+      23.234
+     ],
+     [
+      "Doom Blade",
+      23.156
+     ]
+    ]
+   }
+  }
+ },
+ "arm_agreement_top20": {
+  "cards": 31144,
+  "mean": 0.493,
+  "p10_p50_p90": [
+   0.2,
+   0.5,
+   0.75
+  ]
+ },
+ "N": {
+  "dedup": 106096,
+  "style_s96_z": 106096
+ }
+}

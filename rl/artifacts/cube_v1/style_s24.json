@@ -1,0 +1,308 @@
+{
+ "N": 106096,
+ "dim": 24,
+ "styles": 24,
+ "K": 50,
+ "minco": 20,
+ "cards_with_partners": 33711,
+ "seconds": 99,
+ "style_table": [
+  {
+   "style": 0,
+   "cubes": 5922,
+   "median_size": 360,
+   "distinctive": [
+    "Guttersnipe",
+    "Negate",
+    "Evolving Wilds",
+    "Young Pyromancer",
+    "Llanowar Elves",
+    "Lightning Bolt"
+   ]
+  },
+  {
+   "style": 1,
+   "cubes": 4782,
+   "median_size": 357,
+   "distinctive": [
+    "Evolving Wilds",
+    "Abrade"
+   ]
+  },
+  {
+   "style": 2,
+   "cubes": 1483,
+   "median_size": 350,
+   "distinctive": [
+    "Horses of the Bruinen",
+    "Uruk-hai Berserker",
+    "Galadriel of Lothl\u00f3rien",
+    "Soothing of Sm\u00e9agol",
+    "Grond, the Gatebreaker",
+    "Nimrodel Watcher"
+   ]
+  },
+  {
+   "style": 3,
+   "cubes": 3287,
+   "median_size": 360,
+   "distinctive": []
+  },
+  {
+   "style": 4,
+   "cubes": 5042,
+   "median_size": 360,
+   "distinctive": [
+    "Fear of Missing Out",
+    "Inti, Seneschal of the Sun",
+    "Ledger Shredder",
+    "Get Lost",
+    "Marionette Apprentice",
+    "The Meathook Massacre"
+   ]
+  },
+  {
+   "style": 5,
+   "cubes": 8130,
+   "median_size": 360,
+   "distinctive": [
+    "Languish",
+    "Verdurous Gearhulk",
+    "Abbot of Keral Keep",
+    "Zurgo Bellstriker",
+    "Scrapheap Scrounger",
+    "Bloodsoaked Champion"
+   ]
+  },
+  {
+   "style": 6,
+   "cubes": 8787,
+   "median_size": 450,
+   "distinctive": [
+    "Torsten, Founder of Benalia",
+    "Headliner Scarlett",
+    "Relic of Sauron",
+    "Pyrogoyf",
+    "Sowing Mycospawn",
+    "Metamorphosis Fanatic"
+   ]
+  },
+  {
+   "style": 7,
+   "cubes": 5492,
+   "median_size": 360,
+   "distinctive": [
+    "Deadly Dispute",
+    "Solemn Simulacrum",
+    "Abrade"
+   ]
+  },
+  {
+   "style": 8,
+   "cubes": 1877,
+   "median_size": 360,
+   "distinctive": [
+    "Gnome-Made Engine",
+    "Serpentine",
+    "Half-Squirrel, Half-",
+    "Humming-",
+    "Half-Kitten, Half-",
+    "Mer Man"
+   ]
+  },
+  {
+   "style": 9,
+   "cubes": 6310,
+   "median_size": 360,
+   "distinctive": [
+    "Charging Monstrosaur",
+    "Dinrova Horror",
+    "Ulamog's Crusher",
+    "Gideon's Lawkeeper",
+    "Beetleback Chief",
+    "Crypt Rats"
+   ]
+  },
+  {
+   "style": 10,
+   "cubes": 1344,
+   "median_size": 353,
+   "distinctive": [
+    "Horde Ambusher",
+    "Pine Walker",
+    "Mistfire Weaver",
+    "Salt Road Ambushers",
+    "Temur Charger",
+    "Chief of the Scale"
+   ]
+  },
+  {
+   "style": 11,
+   "cubes": 543,
+   "median_size": 360,
+   "distinctive": [
+    "Oracle of the Alpha",
+    "Lush Portico",
+    "Undercity Sewers",
+    "Commercial District",
+    "Shadowy Backstreet",
+    "Meticulous Archive"
+   ]
+  },
+  {
+   "style": 12,
+   "cubes": 1793,
+   "median_size": 360,
+   "distinctive": [
+    "Origin of Metalbending",
+    "Abandon Attachments",
+    "Boomerang Basics",
+    "Lightning Strike",
+    "Evolving Wilds"
+   ]
+  },
+  {
+   "style": 13,
+   "cubes": 4969,
+   "median_size": 360,
+   "distinctive": [
+    "Erhnam Djinn",
+    "Drain Life",
+    "Uktabi Orangutan",
+    "Hammer of Bogardan",
+    "White Knight",
+    "Black Knight"
+   ]
+  },
+  {
+   "style": 14,
+   "cubes": 5106,
+   "median_size": 360,
+   "distinctive": [
+    "Elegant Parlor",
+    "Underground Mortuary",
+    "Commercial District",
+    "Hedge Maze",
+    "Raucous Theater",
+    "Thundering Falls"
+   ]
+  },
+  {
+   "style": 15,
+   "cubes": 2428,
+   "median_size": 360,
+   "distinctive": [
+    "Moonmist",
+    "Slayer of the Wicked",
+    "Howlpack Resurgence",
+    "Kruin Outlaw // Terror of Kruin Pass",
+    "Immerwolf",
+    "Geier Reach Bandit // Vildin-Pack Alpha"
+   ]
+  },
+  {
+   "style": 16,
+   "cubes": 9455,
+   "median_size": 394,
+   "distinctive": [
+    "Ajani Vengeant",
+    "Koth of the Hammer",
+    "Karn Liberated",
+    "Oona's Prowler",
+    "Plow Under",
+    "Inkwell Leviathan"
+   ]
+  },
+  {
+   "style": 17,
+   "cubes": 6604,
+   "median_size": 479,
+   "distinctive": [
+    "Commander's Sphere",
+    "Arcane Signet",
+    "Command Tower",
+    "Blackblade Reforged",
+    "Thought Vessel",
+    "Forgotten Ancient"
+   ]
+  },
+  {
+   "style": 18,
+   "cubes": 766,
+   "median_size": 343,
+   "distinctive": [
+    "Hundred-Talon Strike",
+    "Eerie Procession",
+    "Nagao, Bound by Honor",
+    "Kodama of the South Tree",
+    "Wear Away",
+    "Hana Kami"
+   ]
+  },
+  {
+   "style": 19,
+   "cubes": 6538,
+   "median_size": 360,
+   "distinctive": [
+    "Gravedigger",
+    "Rugged Highlands",
+    "Murder",
+    "Bloodfell Caves",
+    "Dismal Backwater",
+    "Blossoming Sands"
+   ]
+  },
+  {
+   "style": 20,
+   "cubes": 1817,
+   "median_size": 360,
+   "distinctive": [
+    "New Prahv Guildmage",
+    "House Guildmage",
+    "Rakdos Firewheeler",
+    "Exava, Rakdos Blood Witch",
+    "Skarrg Guildmage",
+    "Carnival // Carnage"
+   ]
+  },
+  {
+   "style": 21,
+   "cubes": 1814,
+   "median_size": 358,
+   "distinctive": [
+    "Frogtosser Banneret",
+    "Stonybrook Banneret",
+    "Merrow Reejerey",
+    "Avian Changeling",
+    "Mothdust Changeling",
+    "Amoeboid Changeling"
+   ]
+  },
+  {
+   "style": 22,
+   "cubes": 4295,
+   "median_size": 413,
+   "distinctive": [
+    "Smothering Tithe",
+    "Professional Face-Breaker",
+    "Heroic Intervention",
+    "The Great Henge",
+    "Blasphemous Act",
+    "Gamble"
+   ]
+  },
+  {
+   "style": 23,
+   "cubes": 7512,
+   "median_size": 360,
+   "distinctive": [
+    "Jewel Thief",
+    "Tolarian Terror",
+    "Inspiring Overseer",
+    "Moon-Circuit Hacker",
+    "Snakeskin Veil",
+    "Scrapwork Mutt"
+   ]
+  }
+ ]
+}

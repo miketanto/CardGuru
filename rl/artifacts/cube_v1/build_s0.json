@@ -1,0 +1,265 @@
+{
+ "seed": 0,
+ "lambda": 0.3,
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 1000,
+ "collection_buckets": {
+  "W": 159,
+  "U": 153,
+  "B": 152,
+  "R": 117,
+  "G": 134,
+  "M": 173,
+  "C": 53,
+  "L": 59
+ },
+ "random_edges_per_card_mean_sd": [
+  3.001,
+  0.162
+ ],
+ "random_mean_power": 0.0366,
+ "power_only": {
+  "edges_per_card": 4.461,
+  "cards_with_ge3_partners": 258,
+  "mean_power": 0.0943,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 2.89,
+  "cmc_hist": [
+   1,
+   50,
+   110,
+   83,
+   42,
+   19,
+   14,
+   11
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 8.483,
+  "cards_with_ge3_partners": 314,
+  "mean_power": 0.088,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.05,
+  "cmc_hist": [
+   1,
+   36,
+   103,
+   98,
+   38,
+   23,
+   21,
+   10
+  ]
+ },
+ "overlap_power_only_vs_synergy": 216,
+ "hubs": [
+  [
+   "Deathless Pilot",
+   [
+    "Pedal to the Metal",
+    "Syphon Fuel",
+    "Bestow Greatness",
+    "Risky Shortcut",
+    "Starting Column",
+    "Wickerfolk Indomitable"
+   ]
+  ],
+  [
+   "Elvish Refueler",
+   [
+    "Cursecloth Wrappings",
+    "Pedal to the Metal",
+    "Bestow Greatness",
+    "Risky Shortcut",
+    "Starting Column",
+    "Camera Launcher"
+   ]
+  ],
+  [
+   "Plow Through",
+   [
+    "Explosive Getaway",
+    "Point the Way",
+    "Slick Imitator",
+    "Wickerfolk Indomitable",
+    "Greenbelt Guardian",
+    "Sabotage Strategist"
+   ]
+  ],
+  [
+   "Fiendish Panda",
+   [
+    "Marauding Blight-Priest",
+    "Eaten Alive",
+    "Exsanguinate",
+    "Scoured Barrens",
+    "Tragic Banshee",
+    "Desecration Demon"
+   ]
+  ],
+  [
+   "Creeping Peeper",
+   [
+    "Abhorrent Oculus",
+    "The Tale of Tamiyo",
+    "Rampaging Soulrager",
+    "Killer's Mask",
+    "Shepherding Spirits",
+    "Resurrected Cultist"
+   ]
+  ],
+  [
+   "Canyon Vaulter",
+   [
+    "Full Throttle",
+    "Slick Imitator",
+    "Transit Mage",
+    "Zahur, Glory's Past",
+    "Deathless Pilot",
+    "Veloheart Bike"
+   ]
+  ],
+  [
+   "Ravenous Amulet",
+   [
+    "Self-Reflection",
+    "Armasaur Guide",
+    "Exsanguinate",
+    "Adaptive Automaton",
+    "Tragic Banshee",
+    "Desecration Demon"
+   ]
+  ],
+  [
+   "Fear of Falling",
+   [
+    "Drag to the Roots",
+    "Shepherding Spirits",
+    "Let's Play a Game",
+    "Conductive Machete",
+    "House Cartographer",
+    "The Mindskinner"
+   ]
+  ],
+  [
+   "Twist Reality",
+   [
+    "Abhorrent Oculus",
+    "Hedge Shredder",
+    "Bleeding Woods",
+    "Strangled Cemetery",
+    "Killer's Mask",
+    "Shepherding Spirits"
+   ]
+  ],
+  [
+   "Interface Ace",
+   [
+    "Full Throttle",
+    "Deathless Pilot",
+    "Veloheart Bike",
+    "Canyon Vaulter",
+    "Plow Through",
+    "Back on Track"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Paranormal Analyst",
+   "usd": 0.27,
+   "gain": 1030.19
+  },
+  {
+   "name": "Elvish Regrower",
+   "usd": 0.21,
+   "gain": 933.42
+  },
+  {
+   "name": "Strongbox Raider",
+   "usd": 0.15,
+   "gain": 898.91
+  },
+  {
+   "name": "Seeker's Folly",
+   "usd": 0.17,
+   "gain": 872.62
+  },
+  {
+   "name": "Manifest Dread",
+   "usd": 0.19,
+   "gain": 819.59
+  },
+  {
+   "name": "Wardens of the Cycle",
+   "usd": 0.21,
+   "gain": 816.84
+  },
+  {
+   "name": "Ghostly Keybearer",
+   "usd": 0.15,
+   "gain": 810.62
+  },
+  {
+   "name": "Spin Out",
+   "usd": 0.13,
+   "gain": 804.93
+  },
+  {
+   "name": "Unsettling Twins",
+   "usd": 0.17,
+   "gain": 801.94
+  },
+  {
+   "name": "Stay Hidden, Stay Silent",
+   "usd": 0.12,
+   "gain": 777.31
+  },
+  {
+   "name": "Erratic Apparition",
+   "usd": 0.13,
+   "gain": 775.53
+  },
+  {
+   "name": "Joust Through",
+   "usd": 0.19,
+   "gain": 737.8
+  },
+  {
+   "name": "Cryptid Inspector",
+   "usd": 0.1,
+   "gain": 716.08
+  },
+  {
+   "name": "Ticket Booth // Tunnel of Hate",
+   "usd": 0.17,
+   "gain": 711.39
+  },
+  {
+   "name": "Boom Scholar",
+   "usd": 0.16,
+   "gain": 704.51
+  }
+ ]
+}

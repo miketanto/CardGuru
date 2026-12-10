@@ -1,0 +1,29 @@
+N=106096 nnz=42371386 8s
+svd done 16s
+kmeans done 17s
+16 9455 394 Ajani Vengeant; Koth of the Hammer; Karn Liberated; Oona's Prowler; Plow Under
+6 8787 450 Torsten, Founder of Benalia; Headliner Scarlett; Relic of Sauron; Pyrogoyf; Sowing Mycospawn
+5 8130 360 Languish; Verdurous Gearhulk; Abbot of Keral Keep; Zurgo Bellstriker; Scrapheap Scrounger
+23 7512 360 Jewel Thief; Tolarian Terror; Inspiring Overseer; Moon-Circuit Hacker; Snakeskin Veil
+17 6604 479 Commander's Sphere; Arcane Signet; Command Tower; Blackblade Reforged; Thought Vessel
+19 6538 360 Gravedigger; Rugged Highlands; Murder; Bloodfell Caves; Dismal Backwater
+9 6310 360 Charging Monstrosaur; Dinrova Horror; Ulamog's Crusher; Gideon's Lawkeeper; Beetleback Chief
+0 5922 360 Guttersnipe; Negate; Evolving Wilds; Young Pyromancer; Llanowar Elves
+7 5492 360 Deadly Dispute; Solemn Simulacrum; Abrade
+14 5106 360 Elegant Parlor; Underground Mortuary; Commercial District; Hedge Maze; Raucous Theater
+4 5042 360 Fear of Missing Out; Inti, Seneschal of the Sun; Ledger Shredder; Get Lost; Marionette Apprentice
+13 4969 360 Erhnam Djinn; Drain Life; Uktabi Orangutan; Hammer of Bogardan; White Knight
+1 4782 357 Evolving Wilds; Abrade
+22 4295 413 Smothering Tithe; Professional Face-Breaker; Heroic Intervention; The Great Henge; Blasphemous Act
+3 3287 360 
+15 2428 360 Moonmist; Slayer of the Wicked; Howlpack Resurgence; Kruin Outlaw // Terror of Kruin Pass; Immerwolf
+8 1877 360 Gnome-Made Engine; Serpentine; Half-Squirrel, Half-; Humming-; Half-Kitten, Half-
+20 1817 360 New Prahv Guildmage; House Guildmage; Rakdos Firewheeler; Exava, Rakdos Blood Witch; Skarrg Guildmage
+21 1814 358 Frogtosser Banneret; Stonybrook Banneret; Merrow Reejerey; Avian Changeling; Mothdust Changeling
+12 1793 360 Origin of Metalbending; Abandon Attachments; Boomerang Basics; Lightning Strike; Evolving Wilds
+2 1483 350 Horses of the Bruinen; Uruk-hai Berserker; Galadriel of Lothlórien; Soothing of Sméagol; Grond, the Gatebreaker
+10 1344 353 Horde Ambusher; Pine Walker; Mistfire Weaver; Salt Road Ambushers; Temur Charger
+18 766 343 Hundred-Talon Strike; Eerie Procession; Nagao, Bound by Honor; Kodama of the South Tree; Wear Away
+11 543 360 Oracle of the Alpha; Lush Portico; Undercity Sewers; Commercial District; Shadowy Backstreet
+{"N": 106096, "dim": 24, "styles": 24, "K": 50, "minco": 20, "cards_with_partners": 33711, "seconds": 99}
+exit=0

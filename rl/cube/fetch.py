@@ -70,6 +70,28 @@ def iter_array(stream, chunk=1 << 20):
             return
 
 
+def printings(out):
+    """Per oracle_id: earliest release date, and the paper sets it was
+    printed in (set code, released_at, set_type). Reads default-cards JSONL."""
+    agg = {}
+    for line in sys.stdin.buffer:
+        line = line.strip().rstrip(b",")
+        if not line or line in (b"[", b"]"):
+            continue
+        c = json.loads(line)
+        o = c.get("oracle_id") or ((c.get("card_faces") or [{}])[0].get("oracle_id"))
+        if not o or "paper" not in (c.get("games") or []):
+            continue
+        a = agg.setdefault(o, {"first": "9999", "sets": {}})
+        r = c.get("released_at", "9999")
+        a["first"] = min(a["first"], r)
+        a["sets"][c["set"]] = [r, c.get("set_type")]
+    with gzip.open(out, "wt", encoding="utf-8") as w:
+        for o, a in agg.items():
+            w.write(json.dumps({"oracle_id": o, **a}, separators=(",", ":")) + "\n")
+    print(f"printings oracle_ids={len(agg)}")
+
+
 LO, HI = 180, 1000  # "real" cube size window, on distinct decoded cards
 
 
@@ -112,6 +134,8 @@ if __name__ == "__main__":
     mode, out = sys.argv[1], sys.argv[2]
     if mode == "scryfall":
         scryfall(out)
+    elif mode == "printings":
+        printings(out)
     elif mode == "cubes":
         cubes(out, sys.argv[3])
     else:

@@ -193,6 +193,69 @@ Cannot support: whether a graph edge means "plays well together". It
 means "cube designers put these together", and that includes power-level
 grouping.
 
+## 4g. Style-adjusted graph (2026-12-10)
+
+`rl/cube/style.py S`: truncated SVD (24 dims, columns / sqrt(count)) of
+the dedup cube × card matrix → spherical k-means into S styles →
+expected co-count under style alone E_ab = Σ_s n_as n_bs / N_s. Three
+scores saved per run: lift log(C/E), nlift (lift / −log(C/N)), and
+z = (C − E)/√E. Runtime ~100 s. Styles are interpretable (S=24 log:
+vintage, commander, pauper, old-school, and single-set cubes: LotR,
+Ravnica guilds, Lorwyn, Innistrad, Tarkir, Kamigawa, Unfinity, Avatar).
+
+Probe results (top partners; expectation from `probe.py`):
+
+| graph | Reanimate top 6 | Bombardment | Ravager | top-20 overlap with raw dedup |
+|---|---|---|---|---|
+| raw NPMI (§4f) | Animate Dead, Entomb, Sneak Attack, Mother of Runes, Force of Will, Demonic Tutor | 3/6 sac | artifacts | — |
+| S=24 lift | obscure Final Fantasy / Doctor Who cards | obscure set cards | Mirrodin commons | 0.396 |
+| S=96 lift | obscure set cards | obscure | off-theme | 0.316 |
+| S=96 nlift | Animate Dead + obscure set cards | 3/6 sac | artifacts | 0.438 |
+| **S=96 z** | **Animate Dead, Entomb, Exhume, Swords, Necromancy, Dark Ritual** | **6/6 sac** | **artifacts** | 0.493 |
+
+**Regression, recorded:** plain log-lift (the first fix attempted)
+made every probe *worse* than raw NPMI — it rewards rare pairs from
+single-set cubes the style clusters do not resolve. z-score with 96
+styles is the only variant that beats raw NPMI on the probes. That is
+five probe cards, a sanity check, not a measured improvement.
+
+Power measure (user asked for an alternative): **style-conditional
+inclusion** = max over styles with ≥ 2000 cubes of p(card | style).
+A pauper staple scores high in pauper-style cubes instead of being
+ranked against vintage power.
+
+## 4h. First build: random 1000-card collection from recent sets (2026-12-10)
+
+`rl/cube/build.py 0 0.3`. Pool: 6,355 cards with a paper printing in an
+expansion / core / draft_innovation set released 2023-12-10 … 2026-12-10
+(basics excluded). Seed-0 sample of 1,000; **all 1,000 have cube data.**
+Cube: 360 cards, quotas 50 per colour, 50 multicolour, 30 colourless,
+30 non-basic lands. Output list `build_s0.txt`, numbers `build_s0.json`.
+
+| arm | partner edges / card | cards with ≥ 3 partners | mean power | mean cmc (non-land) |
+|---|---|---|---|---|
+| random, same quotas (20 draws) | 3.00 ± 0.16 | — | 0.037 | — |
+| power only | 4.46 | 258 | 0.094 | 2.89 |
+| power + synergy (λ 0.3) | 8.48 | 314 | 0.088 | 3.05 |
+
+216 of 360 cards are shared between the two non-random arms.
+
+**What these numbers cannot support:**
+- The edge counts are **in-sample**: the synergy arm optimises the same
+  graph it is scored on, so beating random is by construction. A fair
+  test builds the graph on half the cubes and scores on the other half.
+- **Same-set confound (measured, `sameset.py`):** 92.9 % of the cube's
+  2,166 synergy edges join two cards sharing a set, against 12.1 % for
+  random collection pairs. For recent cards, "synergy" here is mostly
+  "drafted together in that set's cube". The hubs confirm it (Aetherdrift
+  vehicles, Duskmourn). Set archetypes are designed to be playable, so
+  the cube may still draft well, but it assembles set packages; it does
+  not find cross-set interactions.
+- The buy list ranks by summed z-score per dollar, which favours $0.10–0.30
+  commons from the same sets. Useful as "complete this set package", not
+  as "best upgrades".
+- Nothing here measures fun.
+
 ## 5. Open, in order
 
 1. ~~Find how to list many cube ids~~ → §4d. Next: licence check, then download.
