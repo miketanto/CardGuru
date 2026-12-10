@@ -1,0 +1,32 @@
+{
+ "swaps": 600,
+ "cubes_used": 200,
+ "success_threshold": 0.4,
+ "emb": {
+  "mean_retention": 0.077,
+  "success": 57,
+  "success_rate": 0.095,
+  "wilson95": [
+   0.074,
+   0.121
+  ]
+ },
+ "random": {
+  "mean_retention": 0.009,
+  "success": 3,
+  "success_rate": 0.005,
+  "wilson95": [
+   0.002,
+   0.015
+  ]
+ },
+ "ceiling": {
+  "mean_retention": 0.155,
+  "success": 108,
+  "success_rate": 0.18,
+  "wilson95": [
+   0.151,
+   0.213
+  ]
+ }
+}

@@ -338,6 +338,38 @@ draft_innovation set since 2023-12-10): **5,879 of 6,361 cards (92.4 %)**.
 The 7.6 % missing are cards newer than the `cards_v1` pool; stand-in
 search cannot cover them.
 
+## 4l. Swap test run (2026-12-10)
+
+`rl/cube/swap.py 600` → `swap.json`. 600 swaps across 200 real cubes
+(half 1, not set cubes, 300–600 cards; ≤ 3 slots per cube). Slot x needs
+≥ 3 partners inside its cube on the half-1 graph; stand-in y matches
+colour identity, main type, |Δcmc| ≤ 1, is outside the cube, and is in
+card_emb_v8. Retention = share of x's top (≤ 5) in-cube partners that are
+in y's top-50 half-1 partners. Success = retention ≥ 0.4.
+
+| arm | picks y by | mean retention | success | Wilson 95 % |
+|---|---|---|---|---|
+| random | uniform among eligible | 0.009 | 3 / 600 (0.5 %) | 0.002–0.015 |
+| **emb** | max cosine in card_emb_v8 | 0.077 | 57 / 600 (9.5 %) | **0.074–0.121** |
+| ceiling | most half-0 partners inside the cube | 0.155 | 108 / 600 (18.0 %) | 0.151–0.213 |
+
+Against the pre-registered read-out (§4b):
+- emb beats random by far more than the interval width — **the embedding
+  stand-in carries real partner information.**
+- ceiling beats emb with disjoint intervals: **for cards that have cube
+  data, co-occurrence picks better stand-ins than the embedding** —
+  about twice as often.
+- Absolute rates are low under this strict metric (top-50 lists, 5
+  partners); compare arms, not levels.
+
+Implication for the builder: use co-occurrence first; the embedding is the
+fallback for cards with thin cube data. Untested next arm: embedding
+shortlist (top-20 cosine) re-ranked by co-occurrence.
+
+Cannot support: anything about cards absent from cube data or from the
+embedder (7.6 % of the recent pool); whether a retained partner list means
+the swap plays well.
+
 ## Context checkpoint (2026-12-10, end of first cube session)
 
 STATE:   nothing running. Data in rl/artifacts/cube_v1/ (gitignored gz/npz,
@@ -350,7 +382,8 @@ OPEN:    1. DONE §4j (cross-set gain small: 0.96 vs 0.62 edges/card)
          2. buy list: rank by binary edges gained per $ on the held-out graph,
             not summed z (§4h caveat)
          3. playtest a built cube (only "fun" check available)
-         4. embeddings restored (§4k); stand-in swap test (§4b) not yet run
+         4. swap test done (§4l): emb 9.5 % vs random 0.5 % vs ceiling 18.0 %;
+            next arm = emb shortlist re-ranked by co-occurrence
 NEXT:    add a cross-set mask to build.py's W (pairs with csets[a] & csets[b]
          empty) behind an argv flag; run run_heldout.sh's h0→h1 config.
 GOTCHAS: never expand card indices to oracle_ids on disk (1.3 GB, filled C:);
