@@ -80,6 +80,2168 @@
   ]
  },
  "overlap_power_only_vs_synergy": 274,
+ "trace": [
+  [
+   "Psychic Frog",
+   "M",
+   5.21,
+   0
+  ],
+  [
+   "Hallowed Fountain",
+   "L",
+   5.14,
+   0
+  ],
+  [
+   "Godless Shrine",
+   "L",
+   5.12,
+   1
+  ],
+  [
+   "Undercity Sewers",
+   "L",
+   4.64,
+   2
+  ],
+  [
+   "Meticulous Archive",
+   "L",
+   4.58,
+   3
+  ],
+  [
+   "Commercial District",
+   "L",
+   4.52,
+   4
+  ],
+  [
+   "Llanowar Elves",
+   "G",
+   5.1,
+   0
+  ],
+  [
+   "Scavenging Ooze",
+   "G",
+   4.88,
+   0
+  ],
+  [
+   "Endurance",
+   "G",
+   4.68,
+   0
+  ],
+  [
+   "Terminate",
+   "M",
+   4.36,
+   1
+  ],
+  [
+   "Mind Stone",
+   "C",
+   4.31,
+   1
+  ],
+  [
+   "Unholy Heat",
+   "R",
+   4.43,
+   0
+  ],
+  [
+   "Phyrexian Arena",
+   "B",
+   4.1,
+   1
+  ],
+  [
+   "Ninja of the Deep Hours",
+   "U",
+   4.2,
+   0
+  ],
+  [
+   "Moon-Circuit Hacker",
+   "U",
+   3.99,
+   1
+  ],
+  [
+   "Fanatic of Rhonas",
+   "G",
+   3.75,
+   1
+  ],
+  [
+   "Swiftfoot Boots",
+   "C",
+   3.14,
+   3
+  ],
+  [
+   "Golgari Guildgate",
+   "L",
+   3.88,
+   0
+  ],
+  [
+   "Orzhov Guildgate",
+   "L",
+   3.85,
+   1
+  ],
+  [
+   "Pelakka Wurm",
+   "G",
+   3.79,
+   0
+  ],
+  [
+   "Council's Judgment",
+   "W",
+   3.72,
+   0
+  ],
+  [
+   "Into the Roil",
+   "U",
+   3.05,
+   2
+  ],
+  [
+   "Blood Fountain",
+   "B",
+   3.6,
+   0
+  ],
+  [
+   "Jungle Hollow",
+   "L",
+   2.98,
+   2
+  ],
+  [
+   "Sandsteppe Citadel",
+   "L",
+   3.45,
+   1
+  ],
+  [
+   "Azorius Chancery",
+   "L",
+   3.27,
+   1
+  ],
+  [
+   "Snakeskin Veil",
+   "G",
+   3.12,
+   1
+  ],
+  [
+   "Orzhov Signet",
+   "M",
+   2.49,
+   3
+  ],
+  [
+   "Simic Signet",
+   "M",
+   2.48,
+   4
+  ],
+  [
+   "Legion Extruder",
+   "R",
+   3.25,
+   0
+  ],
+  [
+   "Carnage Interpreter",
+   "M",
+   3.11,
+   1
+  ],
+  [
+   "Caustic Bronco",
+   "B",
+   3.25,
+   0
+  ],
+  [
+   "Pestermite",
+   "U",
+   3.22,
+   0
+  ],
+  [
+   "Meteor Golem",
+   "C",
+   2.28,
+   3
+  ],
+  [
+   "Conclave Tribunal",
+   "W",
+   3.06,
+   0
+  ],
+  [
+   "Thrashing Brontodon",
+   "G",
+   2.46,
+   2
+  ],
+  [
+   "Quantum Riddler",
+   "U",
+   3.05,
+   0
+  ],
+  [
+   "Crabomination",
+   "B",
+   2.12,
+   3
+  ],
+  [
+   "Chemister's Insight",
+   "U",
+   2.69,
+   1
+  ],
+  [
+   "Kraul Harpooner",
+   "G",
+   2.29,
+   3
+  ],
+  [
+   "Beast Whisperer",
+   "G",
+   2.3,
+   2
+  ],
+  [
+   "Shattered Landscape",
+   "L",
+   2.55,
+   1
+  ],
+  [
+   "Seething Landscape",
+   "L",
+   2.58,
+   1
+  ],
+  [
+   "Contaminated Landscape",
+   "L",
+   2.58,
+   2
+  ],
+  [
+   "Eldrazi Repurposer",
+   "G",
+   2.07,
+   3
+  ],
+  [
+   "Shipwreck Dowser",
+   "U",
+   2.07,
+   2
+  ],
+  [
+   "Ancestral Blade",
+   "W",
+   2.66,
+   0
+  ],
+  [
+   "Discovery // Dispersal",
+   "M",
+   2.03,
+   2
+  ],
+  [
+   "Thought Vessel",
+   "C",
+   2.01,
+   2
+  ],
+  [
+   "Detective's Phoenix",
+   "R",
+   1.69,
+   3
+  ],
+  [
+   "Brainsurge",
+   "U",
+   0.85,
+   5
+  ],
+  [
+   "Healer's Hawk",
+   "W",
+   2.03,
+   1
+  ],
+  [
+   "Rabid Bite",
+   "G",
+   2.2,
+   1
+  ],
+  [
+   "Eaten Alive",
+   "B",
+   1.73,
+   2
+  ],
+  [
+   "Mandibular Kite",
+   "W",
+   1.12,
+   4
+  ],
+  [
+   "Unsummon",
+   "U",
+   1.42,
+   3
+  ],
+  [
+   "Doomed Dissenter",
+   "B",
+   1.92,
+   2
+  ],
+  [
+   "Ghitu Encampment",
+   "L",
+   2.31,
+   0
+  ],
+  [
+   "Spirebluff Canal",
+   "L",
+   2.26,
+   0
+  ],
+  [
+   "Search Party Captain",
+   "W",
+   1.91,
+   1
+  ],
+  [
+   "Sneaky Snacker",
+   "M",
+   1.2,
+   3
+  ],
+  [
+   "Sandsteppe Outcast",
+   "W",
+   2.1,
+   0
+  ],
+  [
+   "Erode",
+   "W",
+   1.8,
+   1
+  ],
+  [
+   "Warren Soultrader",
+   "B",
+   1.49,
+   2
+  ],
+  [
+   "Shattered Sanctum",
+   "L",
+   1.73,
+   1
+  ],
+  [
+   "Hushwood Verge",
+   "L",
+   0.55,
+   5
+  ],
+  [
+   "Multiversal Passage",
+   "L",
+   1.33,
+   3
+  ],
+  [
+   "Tough Cookie",
+   "G",
+   1.72,
+   1
+  ],
+  [
+   "Sheltered by Ghosts",
+   "W",
+   1.69,
+   1
+  ],
+  [
+   "Hunter's Talent",
+   "G",
+   1.89,
+   1
+  ],
+  [
+   "Liliana, Dreadhorde General",
+   "B",
+   1.69,
+   1
+  ],
+  [
+   "Cartouche of Solidarity",
+   "W",
+   1.99,
+   0
+  ],
+  [
+   "Barbarian Ring",
+   "L",
+   1.97,
+   0
+  ],
+  [
+   "Eddymurk Crab",
+   "U",
+   1.66,
+   1
+  ],
+  [
+   "Seraph of the Scales",
+   "M",
+   1.95,
+   0
+  ],
+  [
+   "Burglar Rat",
+   "B",
+   1.3,
+   2
+  ],
+  [
+   "Joust Through",
+   "W",
+   0.39,
+   5
+  ],
+  [
+   "Ethereal Armor",
+   "W",
+   1.24,
+   2
+  ],
+  [
+   "Nessian Hornbeetle",
+   "G",
+   0.62,
+   4
+  ],
+  [
+   "Depose // Deploy",
+   "M",
+   1.5,
+   1
+  ],
+  [
+   "Wishclaw Talisman",
+   "B",
+   1.79,
+   0
+  ],
+  [
+   "Seeker's Folly",
+   "B",
+   0.07,
+   6
+  ],
+  [
+   "Mazemind Tome",
+   "C",
+   1.0,
+   3
+  ],
+  [
+   "Sanguine Syphoner",
+   "B",
+   0.39,
+   5
+  ],
+  [
+   "Pilfer",
+   "B",
+   0.31,
+   5
+  ],
+  [
+   "Moan of the Unhallowed",
+   "B",
+   1.78,
+   0
+  ],
+  [
+   "Courageous Goblin",
+   "R",
+   0.27,
+   5
+  ],
+  [
+   "Arcane Epiphany",
+   "U",
+   -0.04,
+   7
+  ],
+  [
+   "Diregraf Ghoul",
+   "B",
+   1.37,
+   3
+  ],
+  [
+   "Stormblood Berserker",
+   "R",
+   1.7,
+   1
+  ],
+  [
+   "Dryad Militant",
+   "M",
+   1.69,
+   2
+  ],
+  [
+   "Cat Collector",
+   "W",
+   0.57,
+   4
+  ],
+  [
+   "Savage Ventmaw",
+   "M",
+   1.35,
+   2
+  ],
+  [
+   "Dreadwing Scavenger",
+   "M",
+   0.97,
+   4
+  ],
+  [
+   "Elementalist Adept",
+   "U",
+   0.57,
+   4
+  ],
+  [
+   "Rune-Scarred Demon",
+   "B",
+   0.56,
+   4
+  ],
+  [
+   "Temple of Malice",
+   "L",
+   1.11,
+   2
+  ],
+  [
+   "Pinnacle Monk // Mystic Peak",
+   "R",
+   1.09,
+   2
+  ],
+  [
+   "Pilfering Imp",
+   "B",
+   0.48,
+   4
+  ],
+  [
+   "Orzhov Guildmage",
+   "M",
+   1.36,
+   1
+  ],
+  [
+   "Thriving Bluff",
+   "L",
+   1.66,
+   0
+  ],
+  [
+   "Pit Fight",
+   "M",
+   1.33,
+   1
+  ],
+  [
+   "Snakeform",
+   "M",
+   1.53,
+   1
+  ],
+  [
+   "Kiora, the Rising Tide",
+   "U",
+   1.33,
+   1
+  ],
+  [
+   "Alesha, Who Laughs at Fate",
+   "M",
+   0.46,
+   4
+  ],
+  [
+   "Moonshadow",
+   "B",
+   1.02,
+   2
+  ],
+  [
+   "Liliana, Death's Majesty",
+   "B",
+   1.32,
+   1
+  ],
+  [
+   "Fading Hope",
+   "U",
+   1.6,
+   0
+  ],
+  [
+   "Starscape Cleric",
+   "B",
+   1.0,
+   2
+  ],
+  [
+   "Avenger of the Fallen",
+   "B",
+   0.97,
+   2
+  ],
+  [
+   "Maze's End",
+   "L",
+   0.96,
+   2
+  ],
+  [
+   "Imskir Iron-Eater",
+   "M",
+   0.66,
+   3
+  ],
+  [
+   "Pinnacle Emissary",
+   "M",
+   1.24,
+   2
+  ],
+  [
+   "Warden of Evos Isle",
+   "U",
+   1.56,
+   0
+  ],
+  [
+   "Quick-Draw Katana",
+   "C",
+   0.04,
+   5
+  ],
+  [
+   "Secluded Steppe",
+   "L",
+   1.23,
+   1
+  ],
+  [
+   "Cackling Counterpart",
+   "U",
+   1.52,
+   0
+  ],
+  [
+   "Blasphemous Edict",
+   "B",
+   0.57,
+   3
+  ],
+  [
+   "Dragon Trainer",
+   "R",
+   -0.03,
+   5
+  ],
+  [
+   "Rally the Monastery",
+   "W",
+   1.17,
+   1
+  ],
+  [
+   "Dragon Sniper",
+   "G",
+   1.11,
+   2
+  ],
+  [
+   "Zurgo's Vanguard",
+   "R",
+   0.79,
+   3
+  ],
+  [
+   "Qarsi Revenant",
+   "B",
+   0.85,
+   2
+  ],
+  [
+   "Hollowmurk Siege",
+   "M",
+   1.05,
+   2
+  ],
+  [
+   "Naga Fleshcrafter",
+   "U",
+   0.7,
+   4
+  ],
+  [
+   "Mardu Siegebreaker",
+   "M",
+   0.61,
+   4
+  ],
+  [
+   "Rediscover the Way",
+   "M",
+   0.74,
+   4
+  ],
+  [
+   "Kotis, the Fangkeeper",
+   "M",
+   0.32,
+   6
+  ],
+  [
+   "All-Out Assault",
+   "M",
+   0.33,
+   6
+  ],
+  [
+   "Nature's Rhythm",
+   "G",
+   0.17,
+   6
+  ],
+  [
+   "Severance Priest",
+   "M",
+   0.14,
+   6
+  ],
+  [
+   "Riverwheel Sweep",
+   "M",
+   0.95,
+   3
+  ],
+  [
+   "Sonic Shrieker",
+   "M",
+   0.86,
+   3
+  ],
+  [
+   "Marshal of the Lost",
+   "M",
+   0.58,
+   4
+  ],
+  [
+   "Jeskai Shrinekeeper",
+   "M",
+   0.87,
+   3
+  ],
+  [
+   "Salt Road Skirmish",
+   "B",
+   0.62,
+   3
+  ],
+  [
+   "Kishla Trawlers",
+   "U",
+   0.6,
+   4
+  ],
+  [
+   "Formation Breaker",
+   "G",
+   0.44,
+   5
+  ],
+  [
+   "Krumar Initiate",
+   "B",
+   0.46,
+   5
+  ],
+  [
+   "Overwhelming Surge",
+   "R",
+   0.34,
+   5
+  ],
+  [
+   "Riverwalk Technique",
+   "U",
+   0.21,
+   6
+  ],
+  [
+   "Monastery Messenger",
+   "M",
+   0.54,
+   4
+  ],
+  [
+   "Long River Lurker",
+   "U",
+   0.85,
+   2
+  ],
+  [
+   "Huskburster Swarm",
+   "B",
+   0.8,
+   3
+  ],
+  [
+   "Starseer Mentor",
+   "M",
+   0.88,
+   3
+  ],
+  [
+   "Gossip's Talent",
+   "U",
+   0.66,
+   4
+  ],
+  [
+   "Brambleguard Captain",
+   "R",
+   0.81,
+   4
+  ],
+  [
+   "Hazel's Nocturne",
+   "B",
+   0.67,
+   5
+  ],
+  [
+   "Dewdrop Cure",
+   "W",
+   0.52,
+   5
+  ],
+  [
+   "Might of the Meek",
+   "R",
+   0.76,
+   4
+  ],
+  [
+   "Tidecaller Mentor",
+   "M",
+   0.83,
+   3
+  ],
+  [
+   "Raccoon Rallier",
+   "R",
+   0.74,
+   4
+  ],
+  [
+   "Brave-Kin Duo",
+   "W",
+   0.73,
+   5
+  ],
+  [
+   "Treeguard Duo",
+   "G",
+   0.96,
+   4
+  ],
+  [
+   "Mudflat Village",
+   "L",
+   0.54,
+   5
+  ],
+  [
+   "Lilypad Village",
+   "L",
+   0.5,
+   6
+  ],
+  [
+   "Bonecache Overseer",
+   "B",
+   0.75,
+   6
+  ],
+  [
+   "Hazardroot Herbalist",
+   "G",
+   0.53,
+   6
+  ],
+  [
+   "Kastral, the Windcrested",
+   "M",
+   0.68,
+   5
+  ],
+  [
+   "Valley Floodcaller",
+   "U",
+   0.63,
+   6
+  ],
+  [
+   "Muerra, Trash Tactician",
+   "M",
+   0.57,
+   7
+  ],
+  [
+   "Osteomancer Adept",
+   "B",
+   0.76,
+   5
+  ],
+  [
+   "Season of Gathering",
+   "G",
+   0.38,
+   7
+  ],
+  [
+   "Whiskerquill Scribe",
+   "R",
+   0.65,
+   5
+  ],
+  [
+   "Druid of the Spade",
+   "G",
+   0.52,
+   6
+  ],
+  [
+   "Nightwhorl Hermit",
+   "U",
+   0.48,
+   6
+  ],
+  [
+   "Stormsplitter",
+   "R",
+   0.26,
+   6
+  ],
+  [
+   "Uncharted Haven",
+   "L",
+   0.45,
+   5
+  ],
+  [
+   "Ral, Crackling Wit",
+   "M",
+   0.14,
+   6
+  ],
+  [
+   "Ashling, Flame Dancer",
+   "R",
+   0.23,
+   6
+  ],
+  [
+   "Gurmag Nightwatch",
+   "M",
+   0.54,
+   3
+  ],
+  [
+   "Tinybones, Bauble Burglar",
+   "B",
+   -0.36,
+   6
+  ],
+  [
+   "Mossborn Hydra",
+   "G",
+   0.25,
+   4
+  ],
+  [
+   "Untimely Malfunction",
+   "R",
+   1.12,
+   1
+  ],
+  [
+   "Bridgeworks Battle // Tanglespan Bridgeworks",
+   "G",
+   0.8,
+   2
+  ],
+  [
+   "Emeritus of Abundance // Regrowth",
+   "G",
+   0.79,
+   2
+  ],
+  [
+   "Bitterbloom Bearer",
+   "B",
+   0.49,
+   3
+  ],
+  [
+   "Wojek Bodyguard",
+   "R",
+   1.06,
+   1
+  ],
+  [
+   "Sanguine Indulgence",
+   "B",
+   -0.16,
+   5
+  ],
+  [
+   "Amphibian Downpour",
+   "U",
+   0.06,
+   4
+  ],
+  [
+   "Spinewoods Armadillo",
+   "G",
+   0.96,
+   1
+  ],
+  [
+   "Stillness in Motion",
+   "U",
+   -0.24,
+   5
+  ],
+  [
+   "Trapped in the Screen",
+   "W",
+   0.61,
+   2
+  ],
+  [
+   "Overlord of the Floodpits",
+   "U",
+   0.68,
+   2
+  ],
+  [
+   "Silent Hallcreeper",
+   "U",
+   0.21,
+   4
+  ],
+  [
+   "Split Up",
+   "W",
+   0.01,
+   5
+  ],
+  [
+   "Stay Hidden, Stay Silent",
+   "U",
+   -0.07,
+   5
+  ],
+  [
+   "Dollmaker's Shop // Porcelain Gallery",
+   "W",
+   0.15,
+   4
+  ],
+  [
+   "Jennifer Walters // The Sensational She-Hulk",
+   "M",
+   -0.02,
+   4
+  ],
+  [
+   "Dark Fortress",
+   "L",
+   -0.6,
+   6
+  ],
+  [
+   "The Wondrous Wasp",
+   "U",
+   -0.03,
+   4
+  ],
+  [
+   "Thor, God of Thunder",
+   "R",
+   -0.44,
+   6
+  ],
+  [
+   "Angel of the Ruins",
+   "W",
+   0.85,
+   1
+  ],
+  [
+   "The Rollercrusher Ride",
+   "R",
+   -0.35,
+   5
+  ],
+  [
+   "Unwilling Vessel",
+   "U",
+   -0.29,
+   5
+  ],
+  [
+   "The Wandering Rescuer",
+   "W",
+   -0.36,
+   6
+  ],
+  [
+   "Vengeful Possession",
+   "R",
+   -0.07,
+   5
+  ],
+  [
+   "House Cartographer",
+   "G",
+   -0.1,
+   5
+  ],
+  [
+   "Walk-In Closet // Forgotten Cellar",
+   "G",
+   0.8,
+   2
+  ],
+  [
+   "Veteran Survivor",
+   "W",
+   -0.01,
+   4
+  ],
+  [
+   "Coordinated Clobbering",
+   "G",
+   -0.17,
+   5
+  ],
+  [
+   "Fear of Exposure",
+   "G",
+   -0.21,
+   6
+  ],
+  [
+   "Altanak, the Thrice-Called",
+   "G",
+   0.22,
+   4
+  ],
+  [
+   "Fear of Abduction",
+   "W",
+   -0.14,
+   6
+  ],
+  [
+   "Drag to the Roots",
+   "M",
+   -0.07,
+   5
+  ],
+  [
+   "Undead Sprinter",
+   "M",
+   -0.18,
+   5
+  ],
+  [
+   "The Swarmweaver",
+   "M",
+   -0.21,
+   6
+  ],
+  [
+   "Zimone, All-Questioning",
+   "M",
+   -0.35,
+   7
+  ],
+  [
+   "Disturbing Mirth",
+   "M",
+   -0.09,
+   5
+  ],
+  [
+   "Hand That Feeds",
+   "R",
+   -0.21,
+   5
+  ],
+  [
+   "Patched Plaything",
+   "W",
+   -0.24,
+   6
+  ],
+  [
+   "Bashful Beastie",
+   "G",
+   -0.2,
+   6
+  ],
+  [
+   "Rampaging Soulrager",
+   "R",
+   -0.43,
+   7
+  ],
+  [
+   "Duskmourn's Domination",
+   "U",
+   -0.43,
+   7
+  ],
+  [
+   "Marvin, Murderous Mimic",
+   "C",
+   -0.19,
+   7
+  ],
+  [
+   "Impossible Inferno",
+   "R",
+   -0.23,
+   7
+  ],
+  [
+   "Acrobatic Cheerleader",
+   "W",
+   -0.35,
+   8
+  ],
+  [
+   "Cult Healer",
+   "W",
+   -0.38,
+   9
+  ],
+  [
+   "Bedhead Beastie",
+   "R",
+   -0.24,
+   7
+  ],
+  [
+   "Frantic Strength",
+   "G",
+   -0.33,
+   7
+  ],
+  [
+   "Unwanted Remake",
+   "W",
+   -0.22,
+   6
+  ],
+  [
+   "Bleeding Woods",
+   "L",
+   -0.02,
+   6
+  ],
+  [
+   "Lakeside Shack",
+   "L",
+   0.02,
+   5
+  ],
+  [
+   "Lionheart Glimmer",
+   "W",
+   -0.14,
+   5
+  ],
+  [
+   "Popular Egotist",
+   "B",
+   -0.09,
+   5
+  ],
+  [
+   "The Tale of Tamiyo",
+   "U",
+   -0.59,
+   6
+  ],
+  [
+   "Marina Vendrell",
+   "M",
+   -0.51,
+   6
+  ],
+  [
+   "Marina Vendrell's Grimoire",
+   "U",
+   -0.63,
+   7
+  ],
+  [
+   "Leyline of Transformation",
+   "U",
+   -0.6,
+   6
+  ],
+  [
+   "Environmental Scientist",
+   "G",
+   0.24,
+   3
+  ],
+  [
+   "Ornery Goblin",
+   "R",
+   0.23,
+   3
+  ],
+  [
+   "Cosmotronic Wave",
+   "R",
+   0.3,
+   3
+  ],
+  [
+   "Riptide Gearhulk",
+   "M",
+   0.52,
+   2
+  ],
+  [
+   "Planar Genesis",
+   "M",
+   0.21,
+   3
+  ],
+  [
+   "Pyretic Rebirth",
+   "M",
+   -0.18,
+   5
+  ],
+  [
+   "Fierce Empath",
+   "G",
+   0.17,
+   3
+  ],
+  [
+   "Sunspine Lynx",
+   "R",
+   0.17,
+   3
+  ],
+  [
+   "Embermouth Sentinel",
+   "C",
+   0.47,
+   2
+  ],
+  [
+   "Ovika, Enigma Goliath",
+   "M",
+   0.17,
+   3
+  ],
+  [
+   "Make a Stand",
+   "W",
+   -0.14,
+   4
+  ],
+  [
+   "Sphinx of the Final Word",
+   "U",
+   -0.43,
+   5
+  ],
+  [
+   "Regal Caracal",
+   "W",
+   0.14,
+   3
+  ],
+  [
+   "Quick Study",
+   "U",
+   0.73,
+   1
+  ],
+  [
+   "Pridemalkin",
+   "G",
+   0.42,
+   2
+  ],
+  [
+   "Drowsing Tyrannodon",
+   "G",
+   0.26,
+   3
+  ],
+  [
+   "Goblin Wizardry",
+   "R",
+   0.31,
+   3
+  ],
+  [
+   "Aven Interrupter",
+   "W",
+   0.71,
+   1
+  ],
+  [
+   "Defenestrate",
+   "B",
+   0.38,
+   2
+  ],
+  [
+   "White Orchid Phantom",
+   "W",
+   0.08,
+   3
+  ],
+  [
+   "Markov Blademaster",
+   "R",
+   0.97,
+   0
+  ],
+  [
+   "Outcaster Trailblazer",
+   "G",
+   0.06,
+   3
+  ],
+  [
+   "Sire of Seven Deaths",
+   "C",
+   0.05,
+   3
+  ],
+  [
+   "Insidious Roots",
+   "M",
+   0.94,
+   0
+  ],
+  [
+   "Molt Tender",
+   "G",
+   0.41,
+   2
+  ],
+  [
+   "Aggressive Negotiations",
+   "B",
+   0.03,
+   3
+  ],
+  [
+   "Tempest Hawk",
+   "W",
+   -0.53,
+   5
+  ],
+  [
+   "Krotiq Nestguard",
+   "G",
+   -0.37,
+   5
+  ],
+  [
+   "Highspire Bell-Ringer",
+   "U",
+   0.35,
+   2
+  ],
+  [
+   "Signature Slam",
+   "G",
+   0.32,
+   2
+  ],
+  [
+   "Unrooted Ancestor",
+   "B",
+   0.01,
+   3
+  ],
+  [
+   "Demonic Pact",
+   "B",
+   -0.32,
+   4
+  ],
+  [
+   "Ravenous Giant",
+   "R",
+   -0.29,
+   4
+  ],
+  [
+   "Pick Your Poison",
+   "G",
+   0.58,
+   1
+  ],
+  [
+   "Snarling Gorehound",
+   "B",
+   0.45,
+   2
+  ],
+  [
+   "Joo Dee, One of Many",
+   "B",
+   -0.03,
+   3
+  ],
+  [
+   "Biomechan Engineer",
+   "M",
+   0.32,
+   2
+  ],
+  [
+   "Susurian Voidborn",
+   "B",
+   0.13,
+   3
+  ],
+  [
+   "Weftstalker Ardent",
+   "R",
+   0.12,
+   4
+  ],
+  [
+   "Interceptor Mechan",
+   "M",
+   0.18,
+   4
+  ],
+  [
+   "Larval Scoutlander",
+   "G",
+   0.11,
+   5
+  ],
+  [
+   "Mm'menon, Uthros Exile",
+   "M",
+   -0.02,
+   6
+  ],
+  [
+   "Monoist Circuit-Feeder",
+   "B",
+   -0.01,
+   6
+  ],
+  [
+   "Oreplate Pangolin",
+   "R",
+   -0.01,
+   5
+  ],
+  [
+   "Orbital Plunge",
+   "R",
+   0.15,
+   5
+  ],
+  [
+   "Slagdrill Scrapper",
+   "R",
+   0.04,
+   5
+  ],
+  [
+   "Beamsaw Prospector",
+   "B",
+   -0.1,
+   4
+  ],
+  [
+   "Specimen Freighter",
+   "U",
+   -0.1,
+   4
+  ],
+  [
+   "Close Encounter",
+   "G",
+   -0.23,
+   5
+  ],
+  [
+   "Tannuk, Steadfast Second",
+   "R",
+   -0.08,
+   5
+  ],
+  [
+   "Starfield Vocalist",
+   "U",
+   0.12,
+   5
+  ],
+  [
+   "Meltstrider Eulogist",
+   "G",
+   -0.25,
+   6
+  ],
+  [
+   "Honored Knight-Captain",
+   "W",
+   -0.17,
+   6
+  ],
+  [
+   "Decode Transmissions",
+   "B",
+   -0.22,
+   6
+  ],
+  [
+   "Starport Security",
+   "W",
+   -0.19,
+   6
+  ],
+  [
+   "Cut Propulsion",
+   "R",
+   -0.21,
+   7
+  ],
+  [
+   "Focus Fire",
+   "W",
+   -0.03,
+   7
+  ],
+  [
+   "Bombard",
+   "R",
+   -0.2,
+   8
+  ],
+  [
+   "Starbreach Whale",
+   "U",
+   -0.1,
+   7
+  ],
+  [
+   "Fungal Colossus",
+   "G",
+   -0.26,
+   6
+  ],
+  [
+   "Radiant Strike",
+   "W",
+   -0.17,
+   6
+  ],
+  [
+   "Gigastorm Titan",
+   "U",
+   -0.22,
+   6
+  ],
+  [
+   "Gravblade Heavy",
+   "B",
+   -0.43,
+   6
+  ],
+  [
+   "Illvoi Light Jammer",
+   "U",
+   -0.28,
+   5
+  ],
+  [
+   "Blade of the Swarm",
+   "B",
+   -0.48,
+   5
+  ],
+  [
+   "Dawnsire, Sunstar Dreadnought",
+   "C",
+   -0.25,
+   4
+  ],
+  [
+   "The Eternity Elevator",
+   "C",
+   -0.37,
+   5
+  ],
+  [
+   "The Aetherspark",
+   "C",
+   0.1,
+   3
+  ],
+  [
+   "Annul",
+   "U",
+   0.64,
+   1
+  ],
+  [
+   "Falkenrath Celebrants",
+   "R",
+   0.52,
+   1
+  ],
+  [
+   "Gluttonous Guest",
+   "B",
+   0.39,
+   2
+  ],
+  [
+   "Crow of Dark Tidings",
+   "B",
+   0.82,
+   0
+  ],
+  [
+   "Sunset Saboteur",
+   "B",
+   -0.09,
+   3
+  ],
+  [
+   "Zero Point Ballad",
+   "B",
+   -0.26,
+   4
+  ],
+  [
+   "Alchemist's Gift",
+   "B",
+   -0.1,
+   3
+  ],
+  [
+   "Scorching Dragonfire",
+   "R",
+   0.48,
+   1
+  ],
+  [
+   "Sutina, Speaker of the Tajuru",
+   "G",
+   0.44,
+   1
+  ],
+  [
+   "Starlight Snare",
+   "U",
+   -0.33,
+   4
+  ],
+  [
+   "Battle-Rattle Shaman",
+   "R",
+   -0.07,
+   3
+  ],
+  [
+   "Goblin Oriflamme",
+   "R",
+   -0.2,
+   4
+  ],
+  [
+   "Twinblade Paladin",
+   "W",
+   -0.2,
+   4
+  ],
+  [
+   "Dropkick Bomber",
+   "R",
+   -0.46,
+   5
+  ],
+  [
+   "Deadly Riposte",
+   "W",
+   -0.27,
+   5
+  ],
+  [
+   "Magnigoth Sentry",
+   "G",
+   -0.3,
+   5
+  ],
+  [
+   "Herald of Faith",
+   "W",
+   -0.34,
+   6
+  ],
+  [
+   "Mystic Archaeologist",
+   "U",
+   -0.36,
+   7
+  ],
+  [
+   "Carnelian Orb of Dragonkind",
+   "R",
+   -0.44,
+   7
+  ],
+  [
+   "Kitesail Corsair",
+   "U",
+   0.15,
+   2
+  ],
+  [
+   "Railway Brawler",
+   "G",
+   0.14,
+   2
+  ],
+  [
+   "Shardless Outlander",
+   "C",
+   0.13,
+   2
+  ],
+  [
+   "Starnheim Memento",
+   "W",
+   -0.66,
+   5
+  ],
+  [
+   "Delightful Discovery",
+   "U",
+   -0.63,
+   5
+  ],
+  [
+   "Anep, Vizier of Hazoret",
+   "R",
+   0.1,
+   3
+  ],
+  [
+   "Saurian Symbiote",
+   "G",
+   -0.6,
+   6
+  ],
+  [
+   "Fiendish Duo",
+   "R",
+   -0.47,
+   6
+  ],
+  [
+   "Woodland Liege",
+   "G",
+   -0.69,
+   6
+  ],
+  [
+   "Gloryheath Lynx",
+   "W",
+   0.11,
+   3
+  ],
+  [
+   "Giada, Font of Hope",
+   "W",
+   -0.27,
+   4
+  ],
+  [
+   "Claim Jumper",
+   "W",
+   -0.18,
+   3
+  ],
+  [
+   "Revitalize",
+   "W",
+   0.42,
+   1
+  ],
+  [
+   "Finale of Glory",
+   "W",
+   0.39,
+   1
+  ],
+  [
+   "Volatile Stormdrake",
+   "U",
+   -0.26,
+   3
+  ],
+  [
+   "Tenacity",
+   "W",
+   0.03,
+   2
+  ],
+  [
+   "Abraded Bluffs",
+   "L",
+   0.31,
+   1
+  ],
+  [
+   "Tiger-Dillo",
+   "R",
+   -0.62,
+   4
+  ],
+  [
+   "Summon: Shiva",
+   "U",
+   0.56,
+   0
+  ],
+  [
+   "Summon: Bahamut",
+   "C",
+   0.21,
+   2
+  ],
+  [
+   "Sleep Magic",
+   "U",
+   0.49,
+   1
+  ],
+  [
+   "Adelbert Steiner",
+   "W",
+   0.52,
+   1
+  ],
+  [
+   "G'raha Tia",
+   "W",
+   0.28,
+   2
+  ],
+  [
+   "Prompto Argentum",
+   "R",
+   0.34,
+   2
+  ],
+  [
+   "Sorceress's Schemes",
+   "R",
+   0.47,
+   2
+  ],
+  [
+   "The Crystal's Chosen",
+   "W",
+   0.11,
+   4
+  ],
+  [
+   "Mysidian Elder",
+   "R",
+   0.44,
+   2
+  ],
+  [
+   "Item Shopkeep",
+   "R",
+   0.25,
+   3
+  ],
+  [
+   "Adventurer's Airship",
+   "C",
+   0.33,
+   2
+  ],
+  [
+   "Lunatic Pandora",
+   "C",
+   0.17,
+   2
+  ],
+  [
+   "Captain America's Shield",
+   "C",
+   -0.68,
+   4
+  ],
+  [
+   "Devourer of Destiny",
+   "C",
+   -0.49,
+   2
+  ],
+  [
+   "Sapphire Medallion",
+   "C",
+   0.07,
+   0
+  ],
+  [
+   "Pearl Medallion",
+   "C",
+   -0.03,
+   1
+  ],
+  [
+   "Lumbering Laundry",
+   "C",
+   -0.25,
+   0
+  ],
+  [
+   "Winter Moon",
+   "C",
+   -0.62,
+   1
+  ],
+  [
+   "Rover Blades",
+   "C",
+   -0.33,
+   0
+  ],
+  [
+   "Skybox Ferry",
+   "C",
+   -0.41,
+   1
+  ],
+  [
+   "Spider-Bot",
+   "C",
+   -0.67,
+   1
+  ],
+  [
+   "Pit Automaton",
+   "C",
+   -0.48,
+   0
+  ],
+  [
+   "Chronicle of Victory",
+   "C",
+   -0.51,
+   0
+  ],
+  [
+   "Archive Arbiter",
+   "C",
+   -0.64,
+   0
+  ],
+  [
+   "Murmuring Volume",
+   "C",
+   -0.66,
+   1
+  ],
+  [
+   "Eye of Jace",
+   "C",
+   -0.67,
+   2
+  ]
+ ],
  "hubs": [
   [
    "Stay Hidden, Stay Silent",

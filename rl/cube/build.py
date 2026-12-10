@@ -108,6 +108,8 @@ def main():
     if xset:
         W = W * ~same
 
+    TRACE = {}
+
     def greedy(lmb):
         left = dict(QUOTA)
         chosen, gain = [], np.zeros(1000)
@@ -119,6 +121,7 @@ def main():
                 ok = avail  # spill
             k = int(np.argmax(np.where(ok, obj, -np.inf)))
             chosen.append(k)
+            TRACE.setdefault(lmb, []).append((k, float(z[k]), int(gain[k])))
             avail[k] = False
             left[buck[k]] -= 1
             gain += W[k]
@@ -164,6 +167,8 @@ def main():
         "power_only": stats(p0), "power_synergy": stats(ps),
         "overlap_power_only_vs_synergy": len(set(p0) & set(ps)),
     }
+
+    out["trace"] = [[meta[coll[k]]["name"], buck[k], round(zz, 2), gg] for k, zz, gg in TRACE[lam]]
 
     # packages: hubs with most in-cube partners
     sub = W[np.ix_(ps, ps)]

@@ -1,0 +1,678 @@
+{
+ "build": "build_s96__s96_s7",
+ "edges": 1152,
+ "clusters": [
+  {
+   "size": 59,
+   "colours": {
+    "B": 17,
+    "U": 11,
+    "R": 11,
+    "G": 10,
+    "W": 8
+   },
+   "hubs": [
+    "Seeker's Folly",
+    "Joust Through",
+    "Arcane Epiphany",
+    "Burglar Rat",
+    "Courageous Goblin",
+    "Sanguine Syphoner"
+   ],
+   "top_pairs": [
+    [
+     "Mind Stone",
+     "Thought Vessel"
+    ],
+    [
+     "Joust Through",
+     "Seeker's Folly"
+    ],
+    [
+     "Joust Through",
+     "Cat Collector"
+    ],
+    [
+     "Sphinx of the Final Word",
+     "Sanguine Indulgence"
+    ]
+   ],
+   "main_set": [
+    [
+     "fdn",
+     12
+    ],
+    [
+     "mbc",
+     2
+    ]
+   ]
+  },
+  {
+   "size": 47,
+   "colours": {
+    "W": 16,
+    "G": 14,
+    "U": 11,
+    "R": 11,
+    "B": 6
+   },
+   "hubs": [
+    "Unwilling Vessel",
+    "Stay Hidden, Stay Silent",
+    "Rampaging Soulrager",
+    "Duskmourn's Domination",
+    "Bashful Beastie",
+    "Trapped in the Screen"
+   ],
+   "top_pairs": [
+    [
+     "Bleeding Woods",
+     "Lakeside Shack"
+    ],
+    [
+     "Hand That Feeds",
+     "Impossible Inferno"
+    ],
+    [
+     "Veteran Survivor",
+     "House Cartographer"
+    ],
+    [
+     "Cult Healer",
+     "Rampaging Soulrager"
+    ]
+   ],
+   "main_set": [
+    [
+     "dsk",
+     14
+    ]
+   ]
+  },
+  {
+   "size": 37,
+   "colours": {
+    "U": 10,
+    "B": 10,
+    "R": 10,
+    "G": 5,
+    "W": 4
+   },
+   "hubs": [
+    "Close Encounter",
+    "Decode Transmissions",
+    "Larval Scoutlander",
+    "Starport Security",
+    "Susurian Voidborn",
+    "Weftstalker Ardent"
+   ],
+   "top_pairs": [
+    [
+     "Susurian Voidborn",
+     "Weftstalker Ardent"
+    ],
+    [
+     "Dawnsire, Sunstar Dreadnought",
+     "The Eternity Elevator"
+    ],
+    [
+     "Oreplate Pangolin",
+     "Slagdrill Scrapper"
+    ],
+    [
+     "Gravblade Heavy",
+     "Blade of the Swarm"
+    ]
+   ],
+   "main_set": [
+    [
+     "eoe",
+     14
+    ]
+   ]
+  },
+  {
+   "size": 32,
+   "colours": {
+    "U": 10,
+    "R": 9,
+    "B": 7,
+    "G": 6,
+    "W": 4
+   },
+   "hubs": [
+    "Brave-Kin Duo",
+    "Long River Lurker",
+    "Brambleguard Captain",
+    "Might of the Meek",
+    "Tidecaller Mentor",
+    "Kastral, the Windcrested"
+   ],
+   "top_pairs": [
+    [
+     "Mudflat Village",
+     "Lilypad Village"
+    ],
+    [
+     "Eddymurk Crab",
+     "Huskburster Swarm"
+    ],
+    [
+     "Kastral, the Windcrested",
+     "Muerra, Trash Tactician"
+    ],
+    [
+     "Valley Floodcaller",
+     "Stormsplitter"
+    ]
+   ],
+   "main_set": [
+    [
+     "blb",
+     14
+    ]
+   ]
+  },
+  {
+   "size": 23,
+   "colours": {
+    "W": 7,
+    "U": 7,
+    "B": 7,
+    "R": 7,
+    "G": 4
+   },
+   "hubs": [
+    "Riverwalk Technique",
+    "Formation Breaker",
+    "Zurgo's Vanguard",
+    "Krumar Initiate",
+    "Marshal of the Lost",
+    "Salt Road Skirmish"
+   ],
+   "top_pairs": [
+    [
+     "Monastery Messenger",
+     "Gurmag Nightwatch"
+    ],
+    [
+     "Sonic Shrieker",
+     "Jeskai Shrinekeeper"
+    ],
+    [
+     "Riverwheel Sweep",
+     "Monastery Messenger"
+    ],
+    [
+     "Riverwheel Sweep",
+     "Gurmag Nightwatch"
+    ]
+   ],
+   "main_set": [
+    [
+     "tdm",
+     14
+    ]
+   ]
+  },
+  {
+   "size": 13,
+   "colours": {
+    "R": 5,
+    "W": 3,
+    "U": 3,
+    "B": 1,
+    "G": 1
+   },
+   "hubs": [
+    "Starlight Snare",
+    "Deadly Riposte",
+    "Dropkick Bomber",
+    "Goblin Oriflamme",
+    "Herald of Faith",
+    "Mystic Archaeologist"
+   ],
+   "top_pairs": [
+    [
+     "Starlight Snare",
+     "Dropkick Bomber"
+    ],
+    [
+     "Deadly Riposte",
+     "Dropkick Bomber"
+    ],
+    [
+     "Mystic Archaeologist",
+     "Dropkick Bomber"
+    ],
+    [
+     "Dropkick Bomber",
+     "Carnelian Orb of Dragonkind"
+    ]
+   ],
+   "main_set": [
+    [
+     "fdn",
+     14
+    ],
+    [
+     "j25",
+     10
+    ]
+   ]
+  },
+  {
+   "size": 11,
+   "colours": {
+    "B": 3,
+    "G": 3,
+    "W": 2,
+    "R": 2,
+    "U": 1
+   },
+   "hubs": [
+    "Erode",
+    "Jennifer Walters // The Sensational She-Hulk",
+    "Dark Fortress",
+    "Thor, God of Thunder",
+    "Emeritus of Abundance // Regrowth",
+    "The Wondrous Wasp"
+   ],
+   "top_pairs": [
+    [
+     "Erode",
+     "Emeritus of Abundance // Regrowth"
+    ],
+    [
+     "Moonshadow",
+     "Bitterbloom Bearer"
+    ],
+    [
+     "Erode",
+     "Moonshadow"
+    ],
+    [
+     "The Wondrous Wasp",
+     "Jennifer Walters // The Sensational She-Hulk"
+    ]
+   ],
+   "main_set": [
+    [
+     "msh",
+     6
+    ],
+    [
+     "sos",
+     5
+    ]
+   ]
+  },
+  {
+   "size": 11,
+   "colours": {
+    "B": 7,
+    "U": 4,
+    "G": 4,
+    "W": 4,
+    "R": 3
+   },
+   "hubs": [
+    "Qarsi Revenant",
+    "Hollowmurk Siege",
+    "Kotis, the Fangkeeper",
+    "Avenger of the Fallen",
+    "Rediscover the Way",
+    "Mardu Siegebreaker"
+   ],
+   "top_pairs": [
+    [
+     "Naga Fleshcrafter",
+     "Qarsi Revenant"
+    ],
+    [
+     "Avenger of the Fallen",
+     "Qarsi Revenant"
+    ],
+    [
+     "Naga Fleshcrafter",
+     "Avenger of the Fallen"
+    ],
+    [
+     "Mardu Siegebreaker",
+     "All-Out Assault"
+    ]
+   ],
+   "main_set": [
+    [
+     "tdm",
+     14
+    ]
+   ]
+  },
+  {
+   "size": 10,
+   "colours": {
+    "U": 5,
+    "B": 5,
+    "W": 3,
+    "R": 3,
+    "G": 2
+   },
+   "hubs": [
+    "Eldrazi Repurposer",
+    "Seething Landscape",
+    "Contaminated Landscape",
+    "Brainsurge",
+    "Shattered Landscape",
+    "Mandibular Kite"
+   ],
+   "top_pairs": [
+    [
+     "Seething Landscape",
+     "Contaminated Landscape"
+    ],
+    [
+     "Shattered Landscape",
+     "Contaminated Landscape"
+    ],
+    [
+     "Shattered Landscape",
+     "Seething Landscape"
+    ],
+    [
+     "Eldrazi Repurposer",
+     "Devourer of Destiny"
+    ]
+   ],
+   "main_set": [
+    [
+     "mh3",
+     14
+    ]
+   ]
+  },
+  {
+   "size": 10,
+   "colours": {
+    "W": 3,
+    "G": 3,
+    "R": 2,
+    "U": 1
+   },
+   "hubs": [
+    "Saurian Symbiote",
+    "Delightful Discovery",
+    "Anep, Vizier of Hazoret",
+    "Sutina, Speaker of the Tajuru",
+    "Starnheim Memento",
+    "Shardless Outlander"
+   ],
+   "top_pairs": [
+    [
+     "Starnheim Memento",
+     "Saurian Symbiote"
+    ],
+    [
+     "Delightful Discovery",
+     "Saurian Symbiote"
+    ],
+    [
+     "Anep, Vizier of Hazoret",
+     "Sutina, Speaker of the Tajuru"
+    ],
+    [
+     "Starnheim Memento",
+     "Delightful Discovery"
+    ]
+   ],
+   "main_set": [
+    [
+     "j25",
+     14
+    ]
+   ]
+  },
+  {
+   "size": 10,
+   "colours": {
+    "R": 4,
+    "W": 3,
+    "U": 1
+   },
+   "hubs": [
+    "The Crystal's Chosen",
+    "Adelbert Steiner",
+    "Mysidian Elder",
+    "Prompto Argentum",
+    "Item Shopkeep",
+    "G'raha Tia"
+   ],
+   "top_pairs": [
+    [
+     "Adelbert Steiner",
+     "Item Shopkeep"
+    ],
+    [
+     "Adelbert Steiner",
+     "Prompto Argentum"
+    ],
+    [
+     "Mysidian Elder",
+     "Item Shopkeep"
+    ],
+    [
+     "Prompto Argentum",
+     "Mysidian Elder"
+    ]
+   ],
+   "main_set": [
+    [
+     "fin",
+     14
+    ]
+   ]
+  }
+ ],
+ "combos_included": [],
+ "combo_error": null,
+ "combos_almost": [
+  {
+   "cards": [
+    "Exquisite Blood",
+    "Starscape Cleric"
+   ],
+   "produces": [
+    "Infinite lifegain triggers",
+    "Infinite lifeloss",
+    "Infinite lifegain"
+   ]
+  },
+  {
+   "cards": [
+    "Marvin, Murderous Mimic",
+    "Ioreth of the Healing House"
+   ],
+   "produces": [
+    "Infinite untap of legendary creatures you control",
+    "Infinite mana legendary creatures you control can produce"
+   ]
+  },
+  {
+   "cards": [
+    "Starscape Cleric",
+    "Bloodthirsty Conqueror"
+   ],
+   "produces": [
+    "Infinite lifegain triggers",
+    "Infinite lifeloss",
+    "Infinite lifegain"
+   ]
+  },
+  {
+   "cards": [
+    "Savage Ventmaw",
+    "Aggravated Assault"
+   ],
+   "produces": [
+    "Infinite combat damage",
+    "Infinite combat phases",
+    "Infinite green mana"
+   ]
+  },
+  {
+   "cards": [
+    "Dawnsire, Sunstar Dreadnought",
+    "Stuffy Doll"
+   ],
+   "produces": [
+    "Near-infinite damage to target player"
+   ]
+  },
+  {
+   "cards": [
+    "Maze's End",
+    "Reshape the Earth"
+   ],
+   "produces": [
+    "Win the game"
+   ]
+  },
+  {
+   "cards": [
+    "Dawnsire, Sunstar Dreadnought",
+    "Phyrexian Vindicator"
+   ],
+   "produces": [
+    "Near-infinite damage to one opponent"
+   ]
+  },
+  {
+   "cards": [
+    "Dawnsire, Sunstar Dreadnought",
+    "Pain for All"
+   ],
+   "produces": [
+    "Near-infinite damage"
+   ]
+  },
+  {
+   "cards": [
+    "Demonic Pact",
+    "Harmless Offering"
+   ],
+   "produces": [
+    "Target opponent loses the game at the beginning of their next upkeep"
+   ]
+  },
+  {
+   "cards": [
+    "Maze's End",
+    "Scapeshift"
+   ],
+   "produces": [
+    "Win the game"
+   ]
+  },
+  {
+   "cards": [
+    "Umbral Mantle",
+    "Fanatic of Rhonas"
+   ],
+   "produces": [
+    "Infinite green mana",
+    "Infinitely large creature until end of turn",
+    "Infinite untap of creatures you control"
+   ]
+  },
+  {
+   "cards": [
+    "Dawnsire, Sunstar Dreadnought",
+    "Brash Taunter"
+   ],
+   "produces": [
+    "Near-infinite damage to one opponent"
+   ]
+  },
+  {
+   "cards": [
+    "Demonic Pact",
+    "Blim, Comedic Genius"
+   ],
+   "produces": [
+    "Target opponent loses the game at the beginning of their next upkeep"
+   ]
+  },
+  {
+   "cards": [
+    "Heartless Hidetsugu",
+    "Fiendish Duo"
+   ],
+   "produces": [
+    "Each opponent with an even life total loses the game",
+    "Near-infinite damage"
+   ]
+  },
+  {
+   "cards": [
+    "The World Tree",
+    "Leyline of Transformation"
+   ],
+   "produces": [
+    "Put all creature cards from your library onto the battlefield"
+   ]
+  },
+  {
+   "cards": [
+    "Marina Vendrell's Grimoire",
+    "Queza, Augur of Agonies"
+   ],
+   "produces": [
+    "Infinite card draw",
+    "Near-infinite lifeloss",
+    "Infinite draw triggers"
+   ]
+  },
+  {
+   "cards": [
+    "Dawnsire, Sunstar Dreadnought",
+    "Screaming Nemesis"
+   ],
+   "produces": [
+    "Near-infinite damage to target player"
+   ]
+  },
+  {
+   "cards": [
+    "Dualcaster Mage",
+    "Cackling Counterpart"
+   ],
+   "produces": [
+    "Infinite creature ETB",
+    "Infinite creature tokens",
+    "Infinite magecraft triggers"
+   ]
+  },
+  {
+   "cards": [
+    "Malcolm, Keen-Eyed Navigator",
+    "Leyline of Transformation",
+    "Weftstalker Ardent"
+   ],
+   "produces": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ]
+  },
+  {
+   "cards": [
+    "Dawnsire, Sunstar Dreadnought",
+    "Fiendlash"
+   ],
+   "produces": [
+    "Near-infinite damage to one opponent"
+   ]
+  }
+ ]
+}
