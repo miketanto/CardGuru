@@ -1,0 +1,272 @@
+{
+ "seed": 4,
+ "lambda": 0.3,
+ "build_graph": "s96_h0+xset",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 153,
+  "U": 132,
+  "B": 142,
+  "R": 146,
+  "G": 145,
+  "M": 177,
+  "C": 45,
+  "L": 60
+ },
+ "random_edges_per_card_mean_sd": [
+  2.905,
+  0.173
+ ],
+ "random_same_set_share": 0.902,
+ "random_mean_power": 0.1175,
+ "power_only": {
+  "edges_per_card": 5.733,
+  "same_set_share": 0.89,
+  "xset_edges_per_card": 0.633,
+  "cards_with_ge3_partners": 247,
+  "mean_power": 0.2612,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.15,
+  "cmc_hist": [
+   0,
+   43,
+   92,
+   86,
+   50,
+   27,
+   16,
+   16
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 5.561,
+  "same_set_share": 0.803,
+  "xset_edges_per_card": 1.094,
+  "cards_with_ge3_partners": 251,
+  "mean_power": 0.2545,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.12,
+  "cmc_hist": [
+   0,
+   39,
+   99,
+   82,
+   55,
+   25,
+   17,
+   13
+  ]
+ },
+ "overlap_power_only_vs_synergy": 311,
+ "hubs": [
+  [
+   "Badgermole Cub",
+   [
+    "Seven of Nine, Unassimilated",
+    "Gleaming Splendor",
+    "Thor, God of Thunder",
+    "King T'Challa // Black Panther, Hope Enduring",
+    "Raph & Mikey, Troublemakers",
+    "Mole Man, Moloid Master"
+   ]
+  ],
+  [
+   "Bilbo, Thief in the Night",
+   [
+    "The Vision",
+    "Pompous Battlemage // Improvised Act",
+    "Garruk, Curse Breaker",
+    "Carnivorous Cultivator // Enroot",
+    "Thor, God of Thunder",
+    "King T'Challa // Black Panther, Hope Enduring"
+   ]
+  ],
+  [
+   "Spectacular Spider-Man",
+   [
+    "Leatherhead, Swamp Stalker",
+    "The Legend of Roku // Avatar Roku",
+    "Appa, Steadfast Guardian",
+    "Thor, God of Thunder",
+    "Kefka, Court Mage // Kefka, Ruler of Ruin",
+    "The Mind Stone"
+   ]
+  ],
+  [
+   "Mole Man, Moloid Master",
+   [
+    "Pompous Battlemage // Improvised Act",
+    "Garruk, Curse Breaker",
+    "Smaug the Magnificent",
+    "Gollum, Riddle Master",
+    "Carnivorous Cultivator // Enroot",
+    "Raph & Mikey, Troublemakers"
+   ]
+  ],
+  [
+   "The Mind Stone",
+   [
+    "The Ooze",
+    "Gleaming Splendor",
+    "Emeritus of Woe // Demonic Tutor",
+    "Smaug the Magnificent",
+    "Gollum, Riddle Master",
+    "Raph & Mikey, Troublemakers"
+   ]
+  ],
+  [
+   "Aang, Swift Savior // Aang and La, Ocean's Fury",
+   [
+    "Leatherhead, Swamp Stalker",
+    "Gollum, Riddle Master",
+    "Thor, God of Thunder",
+    "Kefka, Court Mage // Kefka, Ruler of Ruin",
+    "King T'Challa // Black Panther, Hope Enduring",
+    "Raph & Mikey, Troublemakers"
+   ]
+  ],
+  [
+   "Moonshadow",
+   [
+    "Emeritus of Woe // Demonic Tutor",
+    "Pompous Battlemage // Improvised Act",
+    "Thor, God of Thunder",
+    "Mole Man, Moloid Master",
+    "Bilbo, Thief in the Night",
+    "Flashback"
+   ]
+  ],
+  [
+   "King T'Challa // Black Panther, Hope Enduring",
+   [
+    "Gleaming Splendor",
+    "The Legend of Roku // Avatar Roku",
+    "Smaug the Magnificent",
+    "Kefka, Court Mage // Kefka, Ruler of Ruin",
+    "Bilbo, Thief in the Night",
+    "Aang, Swift Savior // Aang and La, Ocean's Fury"
+   ]
+  ],
+  [
+   "Gohn, Town of Ruin",
+   [
+    "Dimir Guildgate",
+    "Boros Guildgate",
+    "Selesnya Guildgate",
+    "Soured Springs",
+    "Creosote Heath",
+    "Lush Oasis"
+   ]
+  ],
+  [
+   "Umbral Collar Zealot",
+   [
+    "Obsessive Pursuit",
+    "Cauldron of Essence",
+    "June, Bounty Hunter",
+    "Joo Dee, One of Many",
+    "Wriggling Grub",
+    "Environmental Scientist"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Brave-Kin Duo",
+   "usd": 0.23,
+   "gain": 374.35
+  },
+  {
+   "name": "Stab",
+   "usd": 0.25,
+   "gain": 365.52
+  },
+  {
+   "name": "Agate-Blade Assassin",
+   "usd": 0.22,
+   "gain": 345.3
+  },
+  {
+   "name": "Blooming Blast",
+   "usd": 0.28,
+   "gain": 385.79
+  },
+  {
+   "name": "Might of the Meek",
+   "usd": 0.28,
+   "gain": 382.51
+  },
+  {
+   "name": "Teapot Slinger",
+   "usd": 0.26,
+   "gain": 354.02
+  },
+  {
+   "name": "Sonar Strike",
+   "usd": 0.23,
+   "gain": 328.89
+  },
+  {
+   "name": "Brambleguard Veteran",
+   "usd": 0.25,
+   "gain": 321.96
+  },
+  {
+   "name": "Starlit Soothsayer",
+   "usd": 0.2,
+   "gain": 321.66
+  },
+  {
+   "name": "Harvestrite Host",
+   "usd": 0.28,
+   "gain": 355.38
+  },
+  {
+   "name": "Temple of Malice",
+   "usd": 0.28,
+   "gain": 352.42
+  },
+  {
+   "name": "Flowerfoot Swordmaster",
+   "usd": 0.25,
+   "gain": 314.2
+  },
+  {
+   "name": "Roughshod Duo",
+   "usd": 0.23,
+   "gain": 311.45
+  },
+  {
+   "name": "Temple of Enlightenment",
+   "usd": 0.29,
+   "gain": 356.91
+  },
+  {
+   "name": "Rabbit Response",
+   "usd": 0.2,
+   "gain": 305.35
+  }
+ ]
+}

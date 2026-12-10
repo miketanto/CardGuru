@@ -1,0 +1,271 @@
+{
+ "seed": 3,
+ "lambda": 0.3,
+ "build_graph": "s96_h0+xset",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 141,
+  "U": 154,
+  "B": 148,
+  "R": 144,
+  "G": 141,
+  "M": 173,
+  "C": 49,
+  "L": 50
+ },
+ "random_edges_per_card_mean_sd": [
+  2.666,
+  0.15
+ ],
+ "random_same_set_share": 0.887,
+ "random_mean_power": 0.1151,
+ "power_only": {
+  "edges_per_card": 4.061,
+  "same_set_share": 0.819,
+  "xset_edges_per_card": 0.733,
+  "cards_with_ge3_partners": 213,
+  "mean_power": 0.2586,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.14,
+  "cmc_hist": [
+   0,
+   39,
+   86,
+   99,
+   55,
+   23,
+   17,
+   11
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 4.161,
+  "same_set_share": 0.741,
+  "xset_edges_per_card": 1.078,
+  "cards_with_ge3_partners": 226,
+  "mean_power": 0.2515,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.16,
+  "cmc_hist": [
+   0,
+   41,
+   87,
+   92,
+   55,
+   26,
+   16,
+   13
+  ]
+ },
+ "overlap_power_only_vs_synergy": 307,
+ "hubs": [
+  [
+   "Vaultborn Tyrant",
+   [
+    "Fanatic of Rhonas",
+    "Rakdos, the Muscle",
+    "Final Showdown",
+    "Overlord of the Floodpits",
+    "Overlord of the Hauntwoods",
+    "Innkeeper's Talent"
+   ]
+  ],
+  [
+   "Three Steps Ahead",
+   [
+    "Fanatic of Rhonas",
+    "Hostile Investigator",
+    "Overlord of the Hauntwoods",
+    "Innkeeper's Talent",
+    "Cryptic Coat",
+    "Caretaker's Talent"
+   ]
+  ],
+  [
+   "Norman Osborn // Green Goblin",
+   [
+    "Doctor Doom",
+    "Ardyn, the Usurper",
+    "The Legend of Kuruk // Avatar Kuruk",
+    "The Legend of Yangchen // Avatar Yangchen",
+    "Sin, Spira's Punishment",
+    "Astrologian's Planisphere"
+   ]
+  ],
+  [
+   "Innkeeper's Talent",
+   [
+    "Branching Evolution",
+    "Overlord of the Hauntwoods",
+    "Sheltered by Ghosts",
+    "Three Steps Ahead",
+    "Slickshot Show-Off",
+    "Vaultborn Tyrant"
+   ]
+  ],
+  [
+   "Spider-UK",
+   [
+    "Leonardo, Leader in Blue",
+    "Aang, the Last Airbender",
+    "Torch the Witness",
+    "Sutina, Speaker of the Tajuru",
+    "Mighty Mutanimals",
+    "Foggy Swamp Spirit Keeper"
+   ]
+  ],
+  [
+   "Delivery Moogle",
+   [
+    "Aang, the Last Airbender",
+    "Damage Control Crew",
+    "Sutina, Speaker of the Tajuru",
+    "Mighty Mutanimals",
+    "Weftstalker Ardent",
+    "Haunt the Network"
+   ]
+  ],
+  [
+   "Buster Sword",
+   [
+    "Planetarium of Wan Shi Tong",
+    "Excalibur, Sword of Eden",
+    "The Legend of Yangchen // Avatar Yangchen",
+    "The Mind Stone",
+    "Redirect Lightning",
+    "Badgermole Cub"
+   ]
+  ],
+  [
+   "Badgermole Cub",
+   [
+    "Dr. Leonard \"Bones\" McCoy",
+    "Krang, Utrom Warlord",
+    "The Mind Stone",
+    "Flashback",
+    "Buster Sword",
+    "Norman Osborn // Green Goblin"
+   ]
+  ],
+  [
+   "Mighty Mutanimals",
+   [
+    "The Cave of Two Lovers",
+    "Delivery Moogle",
+    "Foggy Swamp Spirit Keeper",
+    "Spider-UK",
+    "Tolls of War",
+    "Elite Interceptor // Rejoinder"
+   ]
+  ],
+  [
+   "Sin, Spira's Punishment",
+   [
+    "The Legend of Kuruk // Avatar Kuruk",
+    "Krang, Utrom Warlord",
+    "Heritage Reclamation",
+    "Norman Osborn // Green Goblin",
+    "Foggy Swamp Visions"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Flowerfoot Swordmaster",
+   "usd": 0.25,
+   "gain": 328.73
+  },
+  {
+   "name": "Festering Gulch",
+   "usd": 0.27,
+   "gain": 330.68
+  },
+  {
+   "name": "Bristling Backwoods",
+   "usd": 0.29,
+   "gain": 347.88
+  },
+  {
+   "name": "Soured Springs",
+   "usd": 0.28,
+   "gain": 333.18
+  },
+  {
+   "name": "Bleeding Woods",
+   "usd": 0.21,
+   "gain": 295.34
+  },
+  {
+   "name": "Abandoned Campground",
+   "usd": 0.23,
+   "gain": 293.74
+  },
+  {
+   "name": "Mabel, Heir to Cragflame",
+   "usd": 0.33,
+   "gain": 376.9
+  },
+  {
+   "name": "Brambleguard Veteran",
+   "usd": 0.25,
+   "gain": 283.55
+  },
+  {
+   "name": "Kastral, the Windcrested",
+   "usd": 0.39,
+   "gain": 435.78
+  },
+  {
+   "name": "Peculiar Lighthouse",
+   "usd": 0.24,
+   "gain": 278.88
+  },
+  {
+   "name": "Murky Sewer",
+   "usd": 0.22,
+   "gain": 277.12
+  },
+  {
+   "name": "Etched Cornfield",
+   "usd": 0.25,
+   "gain": 275.62
+  },
+  {
+   "name": "Lakeside Shack",
+   "usd": 0.23,
+   "gain": 271.75
+  },
+  {
+   "name": "Moonstone Harbinger",
+   "usd": 0.25,
+   "gain": 259.35
+  },
+  {
+   "name": "Valley Flamecaller",
+   "usd": 0.34,
+   "gain": 350.05
+  }
+ ]
+}

@@ -19,6 +19,10 @@
    0.874,
    0.04
   ],
+  "power_only_xset": [
+   0.621,
+   0.14
+  ],
   "power_only_power": [
    0.254,
    0.007
@@ -31,9 +35,58 @@
    0.9,
    0.025
   ],
+  "power_synergy_xset": [
+   0.693,
+   0.164
+  ],
   "power_synergy_power": [
    0.239,
    0.005
+  ]
+ },
+ {
+  "build": "s96_h0+xset",
+  "eval": "s96_h1",
+  "seeds": 5,
+  "random_edges": [
+   2.811,
+   0.103
+  ],
+  "random_same_set": [
+   0.899,
+   0.011
+  ],
+  "power_only_edges": [
+   5.09,
+   0.578
+  ],
+  "power_only_same_set": [
+   0.874,
+   0.04
+  ],
+  "power_only_xset": [
+   0.621,
+   0.14
+  ],
+  "power_only_power": [
+   0.254,
+   0.007
+  ],
+  "power_synergy_edges": [
+   4.927,
+   0.451
+  ],
+  "power_synergy_same_set": [
+   0.803,
+   0.046
+  ],
+  "power_synergy_xset": [
+   0.959,
+   0.186
+  ],
+  "power_synergy_power": [
+   0.247,
+   0.007
   ]
  },
  {
@@ -56,6 +109,10 @@
    0.852,
    0.031
   ],
+  "power_only_xset": [
+   NaN,
+   NaN
+  ],
   "power_only_power": [
    0.252,
    0.01
@@ -67,6 +124,10 @@
   "power_synergy_same_set": [
    0.908,
    0.025
+  ],
+  "power_synergy_xset": [
+   NaN,
+   NaN
   ],
   "power_synergy_power": [
    0.234,
@@ -93,6 +154,10 @@
    0.835,
    0.02
   ],
+  "power_only_xset": [
+   NaN,
+   NaN
+  ],
   "power_only_power": [
    0.252,
    0.01
@@ -104,6 +169,10 @@
   "power_synergy_same_set": [
    0.876,
    0.027
+  ],
+  "power_synergy_xset": [
+   NaN,
+   NaN
   ],
   "power_synergy_power": [
    0.234,

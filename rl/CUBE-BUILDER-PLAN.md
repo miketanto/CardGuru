@@ -304,6 +304,26 @@ Findings:
 
 Cannot support: whether more partner edges makes a more fun cube.
 
+## 4j. Cross-set objective (2026-12-10)
+
+`build.py SEED 0.3 s96_h0 s96_h1 xset`: the synergy term counts only
+partner edges between cards that share no set. Scored on half 1, 5 seeds:
+
+| arm | all edges / card | cross-set edges / card | same-set share |
+|---|---|---|---|
+| power only | 5.09 ± 0.58 | 0.62 ± 0.14 | 0.874 |
+| power + synergy | 6.99 ± 0.72 | 0.69 ± 0.16 | 0.900 |
+| power + cross-set synergy | 4.93 ± 0.45 | **0.96 ± 0.19** | 0.803 |
+
+- Cross-set objective raises cross-set edges +0.34 over power-only
+  (≈ 2 sd of seed spread) and +0.27 over plain synergy (≈ 1.5 sd). Small,
+  and below one cross-set partner per card.
+- It costs total edges (4.93, below power-only's 5.09).
+- Reading: for recent cards, co-occurrence data supports **about one
+  cross-set partner per card at most**. Cross-set interaction discovery
+  will not come from cube co-occurrence; that is where the ability graph
+  or embeddings would have to contribute (§2).
+
 ## Context checkpoint (2026-12-10, end of first cube session)
 
 STATE:   nothing running. Data in rl/artifacts/cube_v1/ (gitignored gz/npz,
@@ -311,8 +331,8 @@ STATE:   nothing running. Data in rl/artifacts/cube_v1/ (gitignored gz/npz,
          [h0|h1] [noset] → build.py SEED λ BUILDTAG EVALTAG). C: has ~2 GB free.
 DONE:    §4d–4i above. Held-out synergy gain real (6.99 vs 5.09 vs 2.81);
          same-set share ≈ 0.90 is a property of the graph for recent cards.
-OPEN:    1. cross-set objective: score only partner edges whose cards share
-            no set, held-out, same 5 seeds (~30 min)
+OPEN:    1. DONE §4j (cross-set gain small: 0.96 vs 0.62 edges/card)
+
          2. buy list: rank by binary edges gained per $ on the held-out graph,
             not summed z (§4h caveat)
          3. playtest a built cube (only "fun" check available)

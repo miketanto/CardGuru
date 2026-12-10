@@ -1,0 +1,272 @@
+{
+ "seed": 2,
+ "lambda": 0.3,
+ "build_graph": "s96_h0+xset",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 138,
+  "U": 150,
+  "B": 134,
+  "R": 164,
+  "G": 119,
+  "M": 183,
+  "C": 50,
+  "L": 62
+ },
+ "random_edges_per_card_mean_sd": [
+  2.715,
+  0.151
+ ],
+ "random_same_set_share": 0.886,
+ "random_mean_power": 0.1165,
+ "power_only": {
+  "edges_per_card": 4.911,
+  "same_set_share": 0.835,
+  "xset_edges_per_card": 0.811,
+  "cards_with_ge3_partners": 260,
+  "mean_power": 0.2588,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.01,
+  "cmc_hist": [
+   1,
+   55,
+   97,
+   85,
+   28,
+   28,
+   22,
+   14
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 4.9,
+  "same_set_share": 0.764,
+  "xset_edges_per_card": 1.156,
+  "cards_with_ge3_partners": 262,
+  "mean_power": 0.2517,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.02,
+  "cmc_hist": [
+   2,
+   53,
+   100,
+   83,
+   30,
+   25,
+   21,
+   16
+  ]
+ },
+ "overlap_power_only_vs_synergy": 310,
+ "hubs": [
+  [
+   "Umbral Collar Zealot",
+   [
+    "Accursed Marauder",
+    "Airbender Ascension",
+    "Personify",
+    "Grave Researcher // Reanimate",
+    "Rimekin Recluse",
+    "Resentful Revelation"
+   ]
+  ],
+  [
+   "Grim Bauble",
+   [
+    "Clockwork Percussionist",
+    "Sidequest: Hunt the Mark // Yiazmat, Ultimate Mark",
+    "Melded Moxite",
+    "Rust Harvester",
+    "Valkyrie Aerial Unit",
+    "Kavaron Harrier"
+   ]
+  ],
+  [
+   "Sunbillow Verge",
+   [
+    "Yuna, Hope of Spira",
+    "Gloomlake Verge",
+    "Hushwood Verge",
+    "Cosmogrand Zenith",
+    "Inspiring Vantage",
+    "Concealed Courtyard"
+   ]
+  ],
+  [
+   "Sear",
+   [
+    "Vibrant Outburst",
+    "Skycoach Conductor // All Aboard",
+    "Aang's Iceberg",
+    "Flow State",
+    "Descendant of Storms",
+    "Erode"
+   ]
+  ],
+  [
+   "Mystic Monastery",
+   [
+    "Izzet Boilerworks",
+    "Temple of Abandon",
+    "Twisted Landscape",
+    "Contaminated Landscape",
+    "Azorius Signet",
+    "Shattered Landscape"
+   ]
+  ],
+  [
+   "Frontier Bivouac",
+   [
+    "Izzet Boilerworks",
+    "Temple of Abandon",
+    "Twisted Landscape",
+    "Contaminated Landscape",
+    "Azorius Signet",
+    "Shattered Landscape"
+   ]
+  ],
+  [
+   "Descendant of Storms",
+   [
+    "Rimekin Recluse",
+    "Kavaron Harrier",
+    "Cecil, Dark Knight // Cecil, Redeemed Paladin",
+    "Forsaken Miner",
+    "Mischievous Mystic",
+    "Sear"
+   ]
+  ],
+  [
+   "Willowrush Verge",
+   [
+    "Gloomlake Verge",
+    "Hushwood Verge",
+    "Inspiring Vantage",
+    "Concealed Courtyard",
+    "Kaito, Bane of Nightmares",
+    "Sundown Pass"
+   ]
+  ],
+  [
+   "Marang River Regent // Coil and Catch",
+   [
+    "Zenos yae Galvus // Shinryu, Transcendent Rival",
+    "Vincent Valentine // Galian Beast",
+    "Clive, Ifrit's Dominant // Ifrit, Warden of Inferno",
+    "The Unagi of Kyoshi Island",
+    "Jenova, Ancient Calamity",
+    "Jecht, Reluctant Guardian // Braska's Final Aeon"
+   ]
+  ],
+  [
+   "Badgermole Cub",
+   [
+    "Cloud, Midgar Mercenary",
+    "Spider-Woman, Stunning Savior",
+    "Flow State",
+    "Cecil, Dark Knight // Cecil, Redeemed Paladin",
+    "Erode",
+    "Sear"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Jungle Hollow",
+   "usd": 0.23,
+   "gain": 342.2
+  },
+  {
+   "name": "Foreboding Landscape",
+   "usd": 0.24,
+   "gain": 336.67
+  },
+  {
+   "name": "Swiftwater Cliffs",
+   "usd": 0.19,
+   "gain": 332.2
+  },
+  {
+   "name": "Flowerfoot Swordmaster",
+   "usd": 0.25,
+   "gain": 326.41
+  },
+  {
+   "name": "Scoured Barrens",
+   "usd": 0.19,
+   "gain": 321.33
+  },
+  {
+   "name": "Rugged Highlands",
+   "usd": 0.24,
+   "gain": 307.57
+  },
+  {
+   "name": "Tranquil Cove",
+   "usd": 0.14,
+   "gain": 305.61
+  },
+  {
+   "name": "Dismal Backwater",
+   "usd": 0.21,
+   "gain": 304.3
+  },
+  {
+   "name": "Perilous Landscape",
+   "usd": 0.27,
+   "gain": 327.51
+  },
+  {
+   "name": "Bloodfell Caves",
+   "usd": 0.18,
+   "gain": 301.41
+  },
+  {
+   "name": "Seething Landscape",
+   "usd": 0.26,
+   "gain": 310.75
+  },
+  {
+   "name": "Tranquil Landscape",
+   "usd": 0.28,
+   "gain": 315.97
+  },
+  {
+   "name": "Nomad Outpost",
+   "usd": 0.28,
+   "gain": 313.45
+  },
+  {
+   "name": "Deceptive Landscape",
+   "usd": 0.32,
+   "gain": 352.58
+  },
+  {
+   "name": "Stab",
+   "usd": 0.25,
+   "gain": 273.38
+  }
+ ]
+}

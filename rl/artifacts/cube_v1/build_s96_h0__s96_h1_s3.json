@@ -24,6 +24,7 @@
  "power_only": {
   "edges_per_card": 4.061,
   "same_set_share": 0.819,
+  "xset_edges_per_card": 0.733,
   "cards_with_ge3_partners": 213,
   "mean_power": 0.2586,
   "no_cube_data": 0,
@@ -52,6 +53,7 @@
  "power_synergy": {
   "edges_per_card": 6.178,
   "same_set_share": 0.883,
+  "xset_edges_per_card": 0.722,
   "cards_with_ge3_partners": 265,
   "mean_power": 0.2438,
   "no_cube_data": 0,

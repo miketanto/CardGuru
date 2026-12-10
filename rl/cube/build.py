@@ -63,6 +63,7 @@ def main():
     lam = float(sys.argv[2]) if len(sys.argv) > 2 else 0.3
     btag = sys.argv[3] if len(sys.argv) > 3 else "s96"   # graph the builder uses
     etag = sys.argv[4] if len(sys.argv) > 4 else btag    # graph the cube is scored on
+    xset = len(sys.argv) > 5 and sys.argv[5] == "xset"   # objective counts cross-set edges only
     meta, o2i = load_cards()
 
     pool, csets = [], {}
@@ -104,6 +105,8 @@ def main():
         return A
     W, We = adj(g), adj(ge)
     same = np.array([[bool(csets[a] & csets[b]) for b in coll] for a in coll])
+    if xset:
+        W = W * ~same
 
     def greedy(lmb):
         left = dict(QUOTA)
@@ -139,6 +142,7 @@ def main():
         cm = [meta[coll[k]]["cmc"] or 0 for k in ch if buck[k] != "L"]
         return {"edges_per_card": round(float(deg.mean()), 3),
                 "same_set_share": round(float(ss.mean()), 3) if ss.size else None,
+                "xset_edges_per_card": round(float((sub & ~same[np.ix_(ch, ch)]).sum(1).mean()), 3),
                 "cards_with_ge3_partners": int((deg >= 3).sum()),
                 "mean_power": round(float(powr[ch].mean()), 4),
                 "no_cube_data": int(sum(1 for k in ch if idx[k] < 0)),
@@ -150,7 +154,7 @@ def main():
     rnd = [stats(rand_quota(rr)) for _ in range(20)]
     p0, ps = greedy(0.0), greedy(lam)
     out = {
-        "seed": seed, "lambda": lam, "build_graph": btag, "eval_graph": etag, "pool_recent_cards": len(pool),
+        "seed": seed, "lambda": lam, "build_graph": btag + ("+xset" if xset else ""), "eval_graph": etag, "pool_recent_cards": len(pool),
         "collection_with_cube_data": int(sum(1 for i in idx if i >= 0)),
         "collection_buckets": {b: buck.count(b) for b in QUOTA},
         "random_edges_per_card_mean_sd": [round(float(np.mean([r["edges_per_card"] for r in rnd])), 3),
@@ -191,8 +195,8 @@ def main():
     buys.sort(reverse=True)
     out["buy_top15"] = [{"name": n, "usd": u, "gain": gv} for _, n, u, gv in buys[:15]]
 
-    json.dump(out, open(f"{D}/build_{btag}__{etag}_s{seed}.json", "w"), indent=1)
-    with open(f"{D}/build_{btag}__{etag}_s{seed}.txt", "w", encoding="utf-8") as f:
+    json.dump(out, open(f"{D}/build_{btag}{'_xset' if xset else ''}__{etag}_s{seed}.json", "w"), indent=1)
+    with open(f"{D}/build_{btag}{'_xset' if xset else ''}__{etag}_s{seed}.txt", "w", encoding="utf-8") as f:
         for b in QUOTA:
             f.write(f"# {b}\n")
             for k in ps:
