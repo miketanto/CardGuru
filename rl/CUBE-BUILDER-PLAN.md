@@ -59,8 +59,66 @@ Partly, and not the part that matters most.
 - Step 4's embedding substitution cannot change step 3's profiles; a
   profile shift from it is a bug.
 
+## 4b. Swap test — does a "similar" card keep the synergy? (designed 2026-12-10)
+
+Question: after the pairwise (PMI) graph exists, if card x in a cube is
+replaced by an embedding-similar card y, does y keep x's partnerships?
+
+Setup: PMI graph from the scraped cubes **minus** held-out cube C. For each
+x in C with ≥ 20 cube appearances, pick y = best embedding neighbour under
+the step-4 constraints (same colour identity, |Δcmc| ≤ 1, same card type),
+y ∉ C, y also with ≥ 20 appearances (so its PMI is measurable).
+
+Per-swap behaviour counters:
+- **partner retention** — of x's top-5 PMI partners inside C\{x}, how many
+  are in y's top-20 partners overall.
+- **synergy ratio** — mean PMI(y, C\{x}) / mean PMI(x, C\{x}).
+
+Arms (same slots, same constraints):
+1. embedding neighbour (the method)
+2. random card meeting the constraints (floor)
+3. best-PMI card meeting the constraints (ceiling: what co-occurrence alone picks)
+
+Read-out: share of swaps with retention ≥ 2/5, Wilson 95 %, ≥ 100 swaps
+per arm. The method is useful only if arm 1 beats arm 2 by more than the
+interval width; if arm 3 ≈ arm 1, embeddings add nothing over PMI for
+cards that have PMI.
+
+Pre-registered: colour balance and curve of C cannot move beyond the
+constraint tolerance under any arm; if they do, the swap code is wrong.
+
+Cannot support: (a) anything about cards with < 20 cube appearances —
+exactly the obscure collection cards where embeddings matter most;
+(b) "fun". Co-occurrence measures what designers chose, not what plays
+well. A play-quality check would need drafting/playtests (or the XMage
+agents, which are not strong enough to judge yet).
+
+## 4c. Objective for the real build
+
+Collection-only first; buying is a ranked list, not part of the build.
+Score a candidate cube by archetype packages covered (§3 step 5) subject
+to colour/curve balance. Buy list = missing cards ranked by packages
+completed per dollar (Scryfall `prices.usd`), so "buy 6 cards for ~$15,
+unlocks reanimator and tokens" is a direct output.
+
+## 4d. Cube discovery — resolved (2026-12-10)
+
+- **Bulk export:** `https://cubecobra-public.s3.amazonaws.com/export/cubes.json`
+  — HEAD 200, 489,624,838 B, Last-Modified 2026-11-10 (verified). Written by
+  `packages/jobs/src/export_cubes.ts` in dekkerglen/CubeCobra (read by a
+  subagent, not by me). Public cubes only. Each entry: `id`, `name`, `cards`
+  (integer indices → `export/indexToOracleMap.json`, −1 = unknown),
+  `following`, `date_last_updated`. Same job also writes decks/picks exports.
+- **Paged search** (`POST /search/getmoresearchitems`) exists, but
+  robots.txt disallows `/search` and `/api/` — do not scrape it.
+- **Terms caveat:** robots.txt carries `Content-Signal: search=yes,
+  ai-train=no, use=reference` (verified). Computing co-occurrence counts for
+  a personal cube tool reads as "reference"; training embedding models on
+  the export would be "ai-train" and is out. The export's licence is **not
+  checked** — read the repo LICENSE/README before downloading.
+
 ## 5. Open, in order
 
-1. Find how to list many cube ids (search endpoint / data export).
+1. ~~Find how to list many cube ids~~ → §4d. Next: licence check, then download.
 2. Recover the embedding artifacts.
 3. Build steps 1–3 and the reconstruction test before any interaction work.
