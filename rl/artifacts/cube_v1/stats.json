@@ -1,0 +1,86 @@
+{
+ "cubes_total": 140373,
+ "real_filter": [
+  180,
+  1000
+ ],
+ "cubes_real": 140373,
+ "size_real_median": 360,
+ "size_all_p10_p50_p90": [
+  216,
+  360,
+  569
+ ],
+ "followers_real_p50_p90_p99": [
+  0,
+  1,
+  12
+ ],
+ "real_with_ge1_follower": 19862,
+ "distinct_cards_in_real": 37738,
+ "cards_ge20_cubes": 34537,
+ "cards_ge100_cubes": 32017,
+ "unnamed_indices": 0,
+ "top15": [
+  [
+   "Lightning Bolt",
+   75635
+  ],
+  [
+   "Counterspell",
+   69852
+  ],
+  [
+   "Faithless Looting",
+   67819
+  ],
+  [
+   "Abrade",
+   67365
+  ],
+  [
+   "Llanowar Elves",
+   66427
+  ],
+  [
+   "Swords to Plowshares",
+   61557
+  ],
+  [
+   "Brainstorm",
+   57522
+  ],
+  [
+   "Preordain",
+   57354
+  ],
+  [
+   "Path to Exile",
+   57263
+  ],
+  [
+   "Ponder",
+   56337
+  ],
+  [
+   "Steam Vents",
+   54685
+  ],
+  [
+   "Blood Crypt",
+   54578
+  ],
+  [
+   "Mana Leak",
+   54512
+  ],
+  [
+   "Watery Grave",
+   54382
+  ],
+  [
+   "Thraben Inspector",
+   54291
+  ]
+ ]
+}

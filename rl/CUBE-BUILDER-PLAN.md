@@ -117,6 +117,39 @@ unlocks reanimator and tokens" is a direct output.
   the export would be "ai-train" and is out. The export's licence is **not
   checked** — read the repo LICENSE/README before downloading.
 
+## 4e. Export downloaded and decoded (2026-12-10)
+
+User decision (2026-12-10): personal use; embedding training on this data
+is acceptable to them. CubeCobra code licence is Apache-2.0; the data
+export carries no separate licence that we found.
+
+`rl/cube/fetch.py` streams the export (raw file never stored — C: has
+~1.4 GB free). Output `rl/artifacts/cube_v1/cubes.jsonl.gz`, 127 MB,
+gitignored; counts in `stats.json` and `fetch_cubes.log`.
+
+| quantity | value |
+|---|---|
+| public cubes in export (2026-11-10) | 234,998 |
+| kept, 180–1000 distinct cards | 140,373 (median size 360) |
+| cubes < 90 cards (stubs) | 67,540 |
+| distinct cards in kept cubes | 37,738 (all named via Scryfall oracle) |
+| cards in ≥ 20 cubes / ≥ 100 cubes | 34,537 / 32,017 |
+| kept cubes with ≥ 1 follower | 19,862 (14 %); follower p99 = 12 |
+
+Consequences:
+- §4b caveat (a) mostly dissolves: almost every card has co-occurrence
+  data, so PMI covers obscure collection cards too.
+- **Confound, not yet handled:** 86 % of kept cubes have zero followers,
+  and many are likely forks/copies of popular lists. Duplicates inflate
+  PMI for whatever those lists contain. Abrade at #4 (67k cubes, above
+  Swords to Plowshares) looks like a template/clone effect. Dedupe
+  (near-duplicate Jaccard) before building the graph, and compare against
+  a followers ≥ 1 subset.
+
+First-attempt failure, for the record: expanding card indices to 36-char
+oracle ids made a 1.3 GB output that filled C: to zero; the truncated file
+was deleted. fetch.py now keeps integer indices and aborts below 600 MB free.
+
 ## 5. Open, in order
 
 1. ~~Find how to list many cube ids~~ → §4d. Next: licence check, then download.
