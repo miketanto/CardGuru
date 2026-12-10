@@ -1,0 +1,270 @@
+{
+ "seed": 3,
+ "lambda": 0.3,
+ "build_graph": "s96_h0",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 141,
+  "U": 154,
+  "B": 148,
+  "R": 144,
+  "G": 141,
+  "M": 173,
+  "C": 49,
+  "L": 50
+ },
+ "random_edges_per_card_mean_sd": [
+  2.666,
+  0.15
+ ],
+ "random_same_set_share": 0.887,
+ "random_mean_power": 0.1151,
+ "power_only": {
+  "edges_per_card": 4.061,
+  "same_set_share": 0.819,
+  "cards_with_ge3_partners": 213,
+  "mean_power": 0.2586,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.14,
+  "cmc_hist": [
+   0,
+   39,
+   86,
+   99,
+   55,
+   23,
+   17,
+   11
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 6.178,
+  "same_set_share": 0.883,
+  "cards_with_ge3_partners": 265,
+  "mean_power": 0.2438,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.16,
+  "cmc_hist": [
+   0,
+   42,
+   93,
+   83,
+   55,
+   29,
+   15,
+   13
+  ]
+ },
+ "overlap_power_only_vs_synergy": 277,
+ "hubs": [
+  [
+   "Ghostly Keybearer",
+   [
+    "Grasping Longneck",
+    "Give In to Violence",
+    "Balemurk Leech",
+    "Charred Foyer // Warped Space",
+    "Cryptid Inspector",
+    "Ragged Playmate"
+   ]
+  ],
+  [
+   "Repeat Offender",
+   [
+    "Crowd-Control Warden",
+    "Gadget Technician",
+    "Cerebral Confiscation",
+    "Suspicious Detonation",
+    "It Doesn't Add Up",
+    "Convenient Target"
+   ]
+  ],
+  [
+   "Rakish Scoundrel",
+   [
+    "Crowd-Control Warden",
+    "Gadget Technician",
+    "Cerebral Confiscation",
+    "Yarus, Roar of the Old Gods",
+    "Suspicious Detonation",
+    "Convenient Target"
+   ]
+  ],
+  [
+   "Offender at Large",
+   [
+    "Crowd-Control Warden",
+    "Gadget Technician",
+    "Cerebral Confiscation",
+    "Yarus, Roar of the Old Gods",
+    "Suspicious Detonation",
+    "Thinking Cap"
+   ]
+  ],
+  [
+   "Cryptid Inspector",
+   [
+    "Daggermaw Megalodon",
+    "Bedhead Beastie",
+    "Give In to Violence",
+    "Unwanted Remake",
+    "Ragged Playmate",
+    "Strangled Cemetery"
+   ]
+  ],
+  [
+   "Overgrown Zealot",
+   [
+    "Unwanted Remake",
+    "Wildfire Wickerfolk",
+    "Drag to the Roots",
+    "Cryptid Inspector",
+    "Ragged Playmate",
+    "Strangled Cemetery"
+   ]
+  ],
+  [
+   "Erratic Apparition",
+   [
+    "Glimmerburst",
+    "Grasping Longneck",
+    "Daggermaw Megalodon",
+    "Bedhead Beastie",
+    "Ripchain Razorkin",
+    "Give In to Violence"
+   ]
+  ],
+  [
+   "Reasonable Doubt",
+   [
+    "No More Lies",
+    "Crowd-Control Warden",
+    "Cerebral Confiscation",
+    "It Doesn't Add Up",
+    "Convenient Target",
+    "Fuss // Bother"
+   ]
+  ],
+  [
+   "Honored Dreyleader",
+   [
+    "Brazen Collector",
+    "Season of the Bold",
+    "Finneas, Ace Archer",
+    "Harvestrite Host",
+    "Persistent Marshstalker",
+    "Pearl of Wisdom"
+   ]
+  ],
+  [
+   "Harvestrite Host",
+   [
+    "Alania's Pathmaker",
+    "Finneas, Ace Archer",
+    "Dazzling Denial",
+    "Persistent Marshstalker",
+    "Pearl of Wisdom",
+    "Honored Dreyleader"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Basilica Stalker",
+   "usd": 0.1,
+   "gain": 541.2
+  },
+  {
+   "name": "Museum Nightwatch",
+   "usd": 0.08,
+   "gain": 528.88
+  },
+  {
+   "name": "Faerie Snoop",
+   "usd": 0.16,
+   "gain": 474.77
+  },
+  {
+   "name": "Exit Specialist",
+   "usd": 0.24,
+   "gain": 455.41
+  },
+  {
+   "name": "Underwater Tunnel // Slimy Aquarium",
+   "usd": 0.18,
+   "gain": 454.05
+  },
+  {
+   "name": "Unwilling Vessel",
+   "usd": 0.18,
+   "gain": 436.93
+  },
+  {
+   "name": "Festering Gulch",
+   "usd": 0.27,
+   "gain": 465.45
+  },
+  {
+   "name": "Paranormal Analyst",
+   "usd": 0.27,
+   "gain": 461.54
+  },
+  {
+   "name": "Goblin Maskmaker",
+   "usd": 0.08,
+   "gain": 425.43
+  },
+  {
+   "name": "Failed Fording",
+   "usd": 0.08,
+   "gain": 425.17
+  },
+  {
+   "name": "Bristling Backwoods",
+   "usd": 0.29,
+   "gain": 490.7
+  },
+  {
+   "name": "Soured Springs",
+   "usd": 0.28,
+   "gain": 470.54
+  },
+  {
+   "name": "Unyielding Gatekeeper",
+   "usd": 0.18,
+   "gain": 419.71
+  },
+  {
+   "name": "Innocent Bystander",
+   "usd": 0.09,
+   "gain": 415.16
+  },
+  {
+   "name": "Vicious Clown",
+   "usd": 0.13,
+   "gain": 408.27
+  }
+ ]
+}

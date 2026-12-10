@@ -61,9 +61,11 @@ def bucket(m):
 def main():
     seed = int(sys.argv[1])
     lam = float(sys.argv[2]) if len(sys.argv) > 2 else 0.3
+    btag = sys.argv[3] if len(sys.argv) > 3 else "s96"   # graph the builder uses
+    etag = sys.argv[4] if len(sys.argv) > 4 else btag    # graph the cube is scored on
     meta, o2i = load_cards()
 
-    pool = []
+    pool, csets = [], {}
     with gzip.open(f"{D}/printings.jsonl.gz", "rt", encoding="utf-8") as f:
         for line in f:
             p = json.loads(line)
@@ -71,13 +73,15 @@ def main():
                 m = meta.get(p["oracle_id"])
                 if m and "Basic Land" not in m["type_line"] and "Token" not in m["type_line"]:
                     pool.append(p["oracle_id"])
+                    csets[p["oracle_id"]] = {k for k, (r, t) in p["sets"].items() if t in SET_TYPES}
     pool.sort()
     rng = np.random.default_rng(seed)
     coll = list(rng.choice(pool, 1000, replace=False))
 
-    st = dict(np.load(f"{D}/style_s96.npz"))
-    g = dict(np.load(f"{D}/graph_style_s96_z.npz"))
-    big = st["Ns"] >= 2000
+    st = dict(np.load(f"{D}/style_{btag}.npz"))
+    g = dict(np.load(f"{D}/graph_style_{btag}_z.npz"))
+    ge = dict(np.load(f"{D}/graph_style_{etag}_z.npz"))
+    big = st["Ns"] >= 0.01 * st["Ns"].sum()  # styles with >= 1 % of cubes
     pstyle = st["Cs"][:, big] / st["Ns"][big]
     powr_all = pstyle.max(axis=1)
 
@@ -88,14 +92,18 @@ def main():
     pos = {i: k for k, i in enumerate(idx) if i >= 0}
 
     # symmetric in-collection synergy weights from top-50 partners
-    W = np.zeros((1000, 1000), np.float32)
-    for k, i in enumerate(idx):
-        if i < 0:
-            continue
-        for j, v in zip(g["partners"][i], g["npmi"][i]):
-            if j >= 0 and v > 0 and int(j) in pos:
-                kk = pos[int(j)]
-                W[k, kk] = W[kk, k] = 1.0  # edge = in top-50 z partners
+    def adj(gr):
+        A = np.zeros((1000, 1000), np.float32)
+        for k, i in enumerate(idx):
+            if i < 0:
+                continue
+            for j, v in zip(gr["partners"][i], gr["npmi"][i]):
+                if j >= 0 and v > 0 and int(j) in pos:
+                    kk = pos[int(j)]
+                    A[k, kk] = A[kk, k] = 1.0  # edge = in top-50 z partners
+        return A
+    W, We = adj(g), adj(ge)
+    same = np.array([[bool(csets[a] & csets[b]) for b in coll] for a in coll])
 
     def greedy(lmb):
         left = dict(QUOTA)
@@ -125,10 +133,12 @@ def main():
 
     def stats(ch):
         ch = list(ch)
-        sub = W[np.ix_(ch, ch)] > 0
+        sub = We[np.ix_(ch, ch)] > 0  # scored on the eval graph
         deg = sub.sum(1)
+        ss = same[np.ix_(ch, ch)][sub]
         cm = [meta[coll[k]]["cmc"] or 0 for k in ch if buck[k] != "L"]
         return {"edges_per_card": round(float(deg.mean()), 3),
+                "same_set_share": round(float(ss.mean()), 3) if ss.size else None,
                 "cards_with_ge3_partners": int((deg >= 3).sum()),
                 "mean_power": round(float(powr[ch].mean()), 4),
                 "no_cube_data": int(sum(1 for k in ch if idx[k] < 0)),
@@ -140,11 +150,12 @@ def main():
     rnd = [stats(rand_quota(rr)) for _ in range(20)]
     p0, ps = greedy(0.0), greedy(lam)
     out = {
-        "seed": seed, "lambda": lam, "pool_recent_cards": len(pool),
+        "seed": seed, "lambda": lam, "build_graph": btag, "eval_graph": etag, "pool_recent_cards": len(pool),
         "collection_with_cube_data": int(sum(1 for i in idx if i >= 0)),
         "collection_buckets": {b: buck.count(b) for b in QUOTA},
         "random_edges_per_card_mean_sd": [round(float(np.mean([r["edges_per_card"] for r in rnd])), 3),
                                           round(float(np.std([r["edges_per_card"] for r in rnd])), 3)],
+        "random_same_set_share": round(float(np.mean([r["same_set_share"] for r in rnd])), 3),
         "random_mean_power": round(float(np.mean([r["mean_power"] for r in rnd])), 4),
         "power_only": stats(p0), "power_synergy": stats(ps),
         "overlap_power_only_vs_synergy": len(set(p0) & set(ps)),
@@ -180,8 +191,8 @@ def main():
     buys.sort(reverse=True)
     out["buy_top15"] = [{"name": n, "usd": u, "gain": gv} for _, n, u, gv in buys[:15]]
 
-    json.dump(out, open(f"{D}/build_s{seed}.json", "w"), indent=1)
-    with open(f"{D}/build_s{seed}.txt", "w", encoding="utf-8") as f:
+    json.dump(out, open(f"{D}/build_{btag}__{etag}_s{seed}.json", "w"), indent=1)
+    with open(f"{D}/build_{btag}__{etag}_s{seed}.txt", "w", encoding="utf-8") as f:
         for b in QUOTA:
             f.write(f"# {b}\n")
             for k in ps:

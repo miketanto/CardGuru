@@ -25,8 +25,13 @@ from scipy.sparse.linalg import svds
 D = "rl/artifacts/cube_v1"
 DIM, ITERS = 24, 30
 S = int(sys.argv[1]) if len(sys.argv) > 1 else 24
-TAG = f"s{S}"
-K, MINCO, BLOCK = 50, 20, 512
+# optional: h0 / h1 = only that half of the dedup cubes; noset = drop set cubes (split.py)
+OPTS = set(sys.argv[2:])
+HALF = 0 if "h0" in OPTS else 1 if "h1" in OPTS else None
+NOSET = "noset" in OPTS
+TAG = f"s{S}" + (f"_h{HALF}" if HALF is not None else "") + ("_noset" if NOSET else "")
+K, BLOCK = 50, 512
+MINCO = 10 if HALF is not None else 20  # half the data -> half the support threshold
 NCARD = 39290
 
 
@@ -34,11 +39,21 @@ def main():
     t0 = time.time()
     keep = np.load(f"{D}/keep_dedup.npy")
     keepset = set(keep.tolist())
+    sp_ = np.load(f"{D}/split.npz")
+    use = np.ones(len(keep), bool)
+    if HALF is not None:
+        use &= sp_["half"] == HALF
+    if NOSET:
+        use &= ~sp_["setcube"]
     rows, cols = [], []
     j = 0
+    k = -1
     with gzip.open(f"{D}/cubes.jsonl.gz", "rt", encoding="utf-8") as f:
         for i, line in enumerate(f):
             if i not in keepset:
+                continue
+            k += 1
+            if not use[k]:
                 continue
             c = json.loads(line)["c"]
             rows.extend([j] * len(c))

@@ -1,0 +1,270 @@
+{
+ "seed": 1,
+ "lambda": 0.3,
+ "build_graph": "s96_h0_noset",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 147,
+  "U": 128,
+  "B": 142,
+  "R": 144,
+  "G": 157,
+  "M": 176,
+  "C": 52,
+  "L": 54
+ },
+ "random_edges_per_card_mean_sd": [
+  2.847,
+  0.172
+ ],
+ "random_same_set_share": 0.912,
+ "random_mean_power": 0.1083,
+ "power_only": {
+  "edges_per_card": 3.9,
+  "same_set_share": 0.88,
+  "cards_with_ge3_partners": 212,
+  "mean_power": 0.2372,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.06,
+  "cmc_hist": [
+   0,
+   46,
+   101,
+   81,
+   42,
+   28,
+   21,
+   11
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 6.783,
+  "same_set_share": 0.946,
+  "cards_with_ge3_partners": 268,
+  "mean_power": 0.2215,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.22,
+  "cmc_hist": [
+   0,
+   40,
+   95,
+   77,
+   44,
+   41,
+   21,
+   12
+  ]
+ },
+ "overlap_power_only_vs_synergy": 278,
+ "hubs": [
+  [
+   "Honored Dreyleader",
+   [
+    "Thieving Otter",
+    "Take Out the Trash",
+    "Mabel's Mettle",
+    "Curious Forager",
+    "Pawpatch Formation",
+    "Bakersbane Duo"
+   ]
+  ],
+  [
+   "Close Encounter",
+   [
+    "Sunstar Expansionist",
+    "Remnant Elemental",
+    "Faller's Faithful",
+    "Alpharael, Stonechosen",
+    "Weftwalking",
+    "Shattered Wings"
+   ]
+  ],
+  [
+   "Tractor Beam",
+   [
+    "Sunstar Expansionist",
+    "Faller's Faithful",
+    "Mechan Assembler",
+    "Weftwalking",
+    "Harmonious Grovestrider",
+    "Unravel"
+   ]
+  ],
+  [
+   "Persistent Marshstalker",
+   [
+    "Take Out the Trash",
+    "Curious Forager",
+    "Bakersbane Duo",
+    "Starfall Invocation",
+    "Starforged Sword",
+    "Scales of Shale"
+   ]
+  ],
+  [
+   "Bite Down",
+   [
+    "Think Twice",
+    "Serra Angel",
+    "Snakeskin Veil",
+    "Essence Scatter",
+    "Dwynen's Elite",
+    "Icewind Elemental"
+   ]
+  ],
+  [
+   "Felidar Savior",
+   [
+    "Skyraker Giant",
+    "Dwynen's Elite",
+    "Icewind Elemental",
+    "Sanguine Syphoner",
+    "Needletooth Pack",
+    "Involuntary Employment"
+   ]
+  ],
+  [
+   "Mabel, Heir to Cragflame",
+   [
+    "Mabel's Mettle",
+    "Short Bow",
+    "Starforged Sword",
+    "Warren Warleader",
+    "Manifold Mouse",
+    "Burrowguard Mentor"
+   ]
+  ],
+  [
+   "Beyond the Quiet",
+   [
+    "Mechan Assembler",
+    "Alpharael, Stonechosen",
+    "Weftwalking",
+    "Singularity Rupture",
+    "Harmonious Grovestrider",
+    "Seam Rip"
+   ]
+  ],
+  [
+   "Icewind Elemental",
+   [
+    "Skyraker Giant",
+    "Dwynen's Elite",
+    "Sanguine Syphoner",
+    "Needletooth Pack",
+    "Involuntary Employment",
+    "Incinerating Blast"
+   ]
+  ],
+  [
+   "Manifold Mouse",
+   [
+    "Take Out the Trash",
+    "Mabel's Mettle",
+    "Pawpatch Formation",
+    "Warren Warleader",
+    "Burrowguard Mentor",
+    "Mabel, Heir to Cragflame"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Pearl of Wisdom",
+   "usd": 0.2,
+   "gain": 468.85
+  },
+  {
+   "name": "Invasive Maneuvers",
+   "usd": 0.13,
+   "gain": 466.64
+  },
+  {
+   "name": "Drill Too Deep",
+   "usd": 0.22,
+   "gain": 464.73
+  },
+  {
+   "name": "Systems Override",
+   "usd": 0.17,
+   "gain": 446.95
+  },
+  {
+   "name": "Harvestrite Host",
+   "usd": 0.28,
+   "gain": 492.6
+  },
+  {
+   "name": "Polliwallop",
+   "usd": 0.22,
+   "gain": 396.05
+  },
+  {
+   "name": "Brave-Kin Duo",
+   "usd": 0.23,
+   "gain": 395.12
+  },
+  {
+   "name": "Brambleguard Veteran",
+   "usd": 0.25,
+   "gain": 381.65
+  },
+  {
+   "name": "Twist Reality",
+   "usd": 0.17,
+   "gain": 368.1
+  },
+  {
+   "name": "Erratic Apparition",
+   "usd": 0.13,
+   "gain": 357.65
+  },
+  {
+   "name": "Underwater Tunnel // Slimy Aquarium",
+   "usd": 0.18,
+   "gain": 351.51
+  },
+  {
+   "name": "Stab",
+   "usd": 0.25,
+   "gain": 349.12
+  },
+  {
+   "name": "Valley Flamecaller",
+   "usd": 0.34,
+   "gain": 472.62
+  },
+  {
+   "name": "Gravkill",
+   "usd": 0.15,
+   "gain": 342.88
+  },
+  {
+   "name": "Ticket Booth // Tunnel of Hate",
+   "usd": 0.17,
+   "gain": 334.98
+  }
+ ]
+}

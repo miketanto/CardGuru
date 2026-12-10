@@ -1,0 +1,270 @@
+{
+ "seed": 2,
+ "lambda": 0.3,
+ "build_graph": "s96_h0",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 138,
+  "U": 150,
+  "B": 134,
+  "R": 164,
+  "G": 119,
+  "M": 183,
+  "C": 50,
+  "L": 62
+ },
+ "random_edges_per_card_mean_sd": [
+  2.715,
+  0.151
+ ],
+ "random_same_set_share": 0.886,
+ "random_mean_power": 0.1165,
+ "power_only": {
+  "edges_per_card": 4.911,
+  "same_set_share": 0.835,
+  "cards_with_ge3_partners": 260,
+  "mean_power": 0.2588,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.01,
+  "cmc_hist": [
+   1,
+   55,
+   97,
+   85,
+   28,
+   28,
+   22,
+   14
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 6.3,
+  "same_set_share": 0.869,
+  "cards_with_ge3_partners": 300,
+  "mean_power": 0.245,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.05,
+  "cmc_hist": [
+   2,
+   53,
+   96,
+   78,
+   36,
+   29,
+   22,
+   14
+  ]
+ },
+ "overlap_power_only_vs_synergy": 288,
+ "hubs": [
+  [
+   "Drill Too Deep",
+   [
+    "Sami, Wildcat Captain",
+    "Infinite Guideline Station",
+    "Sothera, the Supervoid",
+    "Chorale of the Void",
+    "Exosuit Savior",
+    "Gravblade Heavy"
+   ]
+  ],
+  [
+   "Vicious Clown",
+   [
+    "Friendly Teddy",
+    "Razorkin Hordecaller",
+    "Saw",
+    "Bashful Beastie",
+    "Raucous Carnival",
+    "Fear of Abduction"
+   ]
+  ],
+  [
+   "Luminous Rebuke",
+   [
+    "Think Twice",
+    "Boltwave",
+    "Hare Apparent",
+    "Dwynen, Gilt-Leaf Daen",
+    "Rune-Scarred Demon",
+    "Valkyrie's Call"
+   ]
+  ],
+  [
+   "Umbral Collar Zealot",
+   [
+    "Airbender Ascension",
+    "Unwelcome Sprite",
+    "Hymn of the Faller",
+    "Grave Researcher // Reanimate",
+    "Seedship Broodtender",
+    "Resentful Revelation"
+   ]
+  ],
+  [
+   "Susurian Dirgecraft",
+   [
+    "Sami, Wildcat Captain",
+    "Infinite Guideline Station",
+    "Monoist Sentry",
+    "Xu-Ifit, Osteoharmonist",
+    "Virulent Silencer",
+    "Focus Fire"
+   ]
+  ],
+  [
+   "Lazav, Familiar Stranger",
+   [
+    "Bovine Intervention",
+    "Shackle Slinger",
+    "Taii Wakeen, Perfect Shot",
+    "Deepmuck Desperado",
+    "Selvala, Eager Trailblazer",
+    "Aloe Alchemist"
+   ]
+  ],
+  [
+   "Bashful Beastie",
+   [
+    "Razorkin Hordecaller",
+    "Vicious Clown",
+    "Jump Scare",
+    "Emerge from the Cocoon",
+    "Clammy Prowler",
+    "Wary Watchdog"
+   ]
+  ],
+  [
+   "Boneyard Desecrator",
+   [
+    "Drover Grizzly",
+    "Taii Wakeen, Perfect Shot",
+    "Deepmuck Desperado",
+    "Gold Rush",
+    "Spinewoods Paladin",
+    "Vial Smasher, Gleeful Grenadier"
+   ]
+  ],
+  [
+   "Sterling Keykeeper",
+   [
+    "Shackle Slinger",
+    "Drover Grizzly",
+    "Taii Wakeen, Perfect Shot",
+    "Gold Rush",
+    "Spinewoods Paladin",
+    "Boneyard Desecrator"
+   ]
+  ],
+  [
+   "Might of the Meek",
+   [
+    "Stocking the Pantry",
+    "Overprotect",
+    "Hoarder's Overflow",
+    "Lifecreed Duo",
+    "Bumbleflower's Sharepot",
+    "Treeguard Duo"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Invasive Maneuvers",
+   "usd": 0.13,
+   "gain": 591.51
+  },
+  {
+   "name": "Pulsar Squadron Ace",
+   "usd": 0.23,
+   "gain": 523.11
+  },
+  {
+   "name": "Systems Override",
+   "usd": 0.17,
+   "gain": 517.27
+  },
+  {
+   "name": "Gravkill",
+   "usd": 0.15,
+   "gain": 515.51
+  },
+  {
+   "name": "Debris Field Crusher",
+   "usd": 0.19,
+   "gain": 446.55
+  },
+  {
+   "name": "Embrace Oblivion",
+   "usd": 0.2,
+   "gain": 437.91
+  },
+  {
+   "name": "Wedgelight Rammer",
+   "usd": 0.22,
+   "gain": 415.03
+  },
+  {
+   "name": "Dark Endurance",
+   "usd": 0.13,
+   "gain": 403.29
+  },
+  {
+   "name": "Atmospheric Greenhouse",
+   "usd": 0.26,
+   "gain": 405.85
+  },
+  {
+   "name": "Lost in Space",
+   "usd": 0.15,
+   "gain": 371.73
+  },
+  {
+   "name": "Cut Propulsion",
+   "usd": 0.25,
+   "gain": 371.45
+  },
+  {
+   "name": "Dashing Bloodsucker",
+   "usd": 0.17,
+   "gain": 353.2
+  },
+  {
+   "name": "Jungle Hollow",
+   "usd": 0.23,
+   "gain": 342.2
+  },
+  {
+   "name": "Foreboding Landscape",
+   "usd": 0.24,
+   "gain": 336.67
+  },
+  {
+   "name": "Cryptid Inspector",
+   "usd": 0.1,
+   "gain": 332.84
+  }
+ ]
+}

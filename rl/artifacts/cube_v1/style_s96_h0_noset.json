@@ -1,0 +1,1194 @@
+{
+ "N": 51206,
+ "dim": 24,
+ "styles": 96,
+ "K": 50,
+ "minco": 10,
+ "cards_with_partners": 33689,
+ "seconds": 65,
+ "style_table": [
+  {
+   "style": 0,
+   "cubes": 824,
+   "median_size": 360,
+   "distinctive": [
+    "Slayer of the Wicked",
+    "Full Moon's Rise",
+    "Moonmist",
+    "Howlpack Resurgence",
+    "Neglected Heirloom // Ashmouth Blade",
+    "Spectral Shepherd"
+   ]
+  },
+  {
+   "style": 1,
+   "cubes": 220,
+   "median_size": 360,
+   "distinctive": [
+    "Oracle of the Alpha",
+    "Generous Ent",
+    "Cut Down",
+    "Commercial District",
+    "Raucous Theater",
+    "Undercity Sewers"
+   ]
+  },
+  {
+   "style": 2,
+   "cubes": 309,
+   "median_size": 360,
+   "distinctive": []
+  },
+  {
+   "style": 3,
+   "cubes": 690,
+   "median_size": 404,
+   "distinctive": [
+    "Sheoldred, Whispering One",
+    "Cyclonic Rift",
+    "Sword of Feast and Famine",
+    "Mirari's Wake",
+    "Karn Liberated",
+    "Chromatic Lantern"
+   ]
+  },
+  {
+   "style": 4,
+   "cubes": 642,
+   "median_size": 360,
+   "distinctive": [
+    "Shipwreck Dowser",
+    "Heartfire Immolator",
+    "Faerie Vandal",
+    "Heroic Reinforcements",
+    "Circuit Mender",
+    "Conclave Mentor"
+   ]
+  },
+  {
+   "style": 5,
+   "cubes": 501,
+   "median_size": 360,
+   "distinctive": [
+    "Mox Opal",
+    "Raucous Theater",
+    "Elegant Parlor",
+    "Commercial District",
+    "Lush Portico",
+    "Hedge Maze"
+   ]
+  },
+  {
+   "style": 6,
+   "cubes": 492,
+   "median_size": 479,
+   "distinctive": [
+    "Jeweled Lotus",
+    "Fierce Guardianship",
+    "Deadly Rollick",
+    "Deflecting Swat",
+    "Drannith Magistrate",
+    "Food Chain"
+   ]
+  },
+  {
+   "style": 7,
+   "cubes": 656,
+   "median_size": 360,
+   "distinctive": [
+    "Banishing Light",
+    "Evolving Wilds",
+    "Abrade"
+   ]
+  },
+  {
+   "style": 8,
+   "cubes": 352,
+   "median_size": 360,
+   "distinctive": [
+    "Kithkin Harbinger",
+    "Kithkin Mourncaller",
+    "Surge of Thoughtweft",
+    "Wizened Cenn",
+    "Wanderwine Hub",
+    "Ancient Amphitheater"
+   ]
+  },
+  {
+   "style": 9,
+   "cubes": 457,
+   "median_size": 360,
+   "distinctive": [
+    "Read the Bones",
+    "Vampire Nighthawk",
+    "Doom Blade",
+    "Guttersnipe",
+    "Negate",
+    "Evolving Wilds"
+   ]
+  },
+  {
+   "style": 10,
+   "cubes": 272,
+   "median_size": 360,
+   "distinctive": []
+  },
+  {
+   "style": 11,
+   "cubes": 549,
+   "median_size": 360,
+   "distinctive": [
+    "Marionette Apprentice",
+    "Shadowy Backstreet",
+    "Commercial District",
+    "Undercity Sewers",
+    "Meticulous Archive",
+    "Hedge Maze"
+   ]
+  },
+  {
+   "style": 12,
+   "cubes": 369,
+   "median_size": 355,
+   "distinctive": []
+  },
+  {
+   "style": 13,
+   "cubes": 393,
+   "median_size": 360,
+   "distinctive": [
+    "Esper Origins // Summon: Esper Maduin",
+    "Boomerang Basics",
+    "Marang River Regent // Coil and Catch",
+    "Qarsi Revenant",
+    "Flashback",
+    "Overlord of the Hauntwoods"
+   ]
+  },
+  {
+   "style": 14,
+   "cubes": 520,
+   "median_size": 359,
+   "distinctive": [
+    "Prophetic Prism",
+    "Gingerbrute",
+    "Evolving Wilds",
+    "Lightning Strike",
+    "Abrade"
+   ]
+  },
+  {
+   "style": 15,
+   "cubes": 633,
+   "median_size": 360,
+   "distinctive": [
+    "Spectral Sailor",
+    "Sprite Dragon",
+    "Bloodsoaked Champion",
+    "Scrapheap Scrounger",
+    "Midnight Reaper",
+    "Rishkar, Peema Renegade"
+   ]
+  },
+  {
+   "style": 16,
+   "cubes": 391,
+   "median_size": 360,
+   "distinctive": []
+  },
+  {
+   "style": 17,
+   "cubes": 439,
+   "median_size": 371,
+   "distinctive": [
+    "Wingmate Roc",
+    "Fleecemane Lion",
+    "Stormbreath Dragon",
+    "Sarkhan, the Dragonspeaker",
+    "Rattleclaw Mystic",
+    "Desecration Demon"
+   ]
+  },
+  {
+   "style": 18,
+   "cubes": 195,
+   "median_size": 360,
+   "distinctive": [
+    "Baron Strucker, HYDRA Overlord",
+    "Invisible Woman, Sue Storm",
+    "Villainous Hideout",
+    "Agent Phil Coulson",
+    "Human Torch, Johnny Storm",
+    "Arnim Zola, Bio-Fanatic"
+   ]
+  },
+  {
+   "style": 19,
+   "cubes": 426,
+   "median_size": 359,
+   "distinctive": [
+    "Mighty Leap",
+    "Child of Night",
+    "Mind Rot",
+    "Titanic Growth",
+    "Plummet",
+    "Divination"
+   ]
+  },
+  {
+   "style": 20,
+   "cubes": 914,
+   "median_size": 360,
+   "distinctive": [
+    "Tenacious Underdog",
+    "Maul of the Skyclaves",
+    "Memory Deluge",
+    "Den of the Bugbear",
+    "Knight of the Ebon Legion",
+    "Search for Azcanta // Azcanta, the Sunken Ruin"
+   ]
+  },
+  {
+   "style": 21,
+   "cubes": 735,
+   "median_size": 390,
+   "distinctive": [
+    "Murktide Regent",
+    "Mox Opal",
+    "Gamble",
+    "Endurance",
+    "The One Ring",
+    "Field of the Dead"
+   ]
+  },
+  {
+   "style": 22,
+   "cubes": 1104,
+   "median_size": 415,
+   "distinctive": [
+    "Forth Eorlingas!",
+    "Atraxa, Grand Unifier",
+    "Shallow Grave",
+    "Minsc & Boo, Timeless Heroes",
+    "Leovold, Emissary of Trest",
+    "Karakas"
+   ]
+  },
+  {
+   "style": 23,
+   "cubes": 480,
+   "median_size": 355,
+   "distinctive": [
+    "Stromkirk Occultist",
+    "Spider Spawning",
+    "Fiery Temper",
+    "Lightning Axe",
+    "Cryptbreaker",
+    "Thought Scour"
+   ]
+  },
+  {
+   "style": 24,
+   "cubes": 244,
+   "median_size": 357,
+   "distinctive": [
+    "Bant Battlemage",
+    "Naya Battlemage",
+    "Grixis Battlemage",
+    "Esper Battlemage",
+    "Jund Battlemage",
+    "Grixis Grimblade"
+   ]
+  },
+  {
+   "style": 25,
+   "cubes": 192,
+   "median_size": 335,
+   "distinctive": [
+    "Ohran Yeti",
+    "Boreal Griffin",
+    "Zombie Musher",
+    "Glacial Plating",
+    "Rimehorn Aurochs",
+    "Drift of the Dead"
+   ]
+  },
+  {
+   "style": 26,
+   "cubes": 460,
+   "median_size": 360,
+   "distinctive": [
+    "Evolving Wilds",
+    "Abrade",
+    "Faithless Looting",
+    "Lightning Bolt",
+    "Llanowar Elves"
+   ]
+  },
+  {
+   "style": 27,
+   "cubes": 887,
+   "median_size": 365,
+   "distinctive": [
+    "Slickshot Show-Off",
+    "Cryptic Coat",
+    "Questing Druid // Seek the Beast",
+    "Nethergoyf",
+    "Wight of the Reliquary",
+    "Agatha's Soul Cauldron"
+   ]
+  },
+  {
+   "style": 28,
+   "cubes": 319,
+   "median_size": 377,
+   "distinctive": [
+    "Deadly Dispute",
+    "Feed the Swarm",
+    "Evolving Wilds",
+    "Abrade",
+    "Lightning Bolt",
+    "Faithless Looting"
+   ]
+  },
+  {
+   "style": 29,
+   "cubes": 215,
+   "median_size": 352,
+   "distinctive": []
+  },
+  {
+   "style": 30,
+   "cubes": 424,
+   "median_size": 360,
+   "distinctive": []
+  },
+  {
+   "style": 31,
+   "cubes": 146,
+   "median_size": 383,
+   "distinctive": [
+    "The Colossal Dreadmaw",
+    "Maestros' Totally Safe Hideout",
+    "Temur Elevator",
+    "TL;DR",
+    "Lazotep Archway",
+    "Value Town // Take a Trip to..."
+   ]
+  },
+  {
+   "style": 32,
+   "cubes": 342,
+   "median_size": 360,
+   "distinctive": [
+    "Clattering Skeletons",
+    "Find the Path",
+    "Shortcut Seeker",
+    "Veteran Dungeoneer",
+    "Precipitous Drop",
+    "Dungeon Crawler"
+   ]
+  },
+  {
+   "style": 33,
+   "cubes": 538,
+   "median_size": 360,
+   "distinctive": [
+    "Containment Construct",
+    "Blazing Rootwalla",
+    "Blood Fountain",
+    "Spyglass Siren",
+    "Experimental Synthesizer",
+    "Bushwhack"
+   ]
+  },
+  {
+   "style": 34,
+   "cubes": 997,
+   "median_size": 360,
+   "distinctive": [
+    "Polukranos, World Eater",
+    "Frost Titan",
+    "Falkenrath Aristocrat",
+    "Stromkirk Noble",
+    "Accorder Paladin",
+    "Jace Beleren"
+   ]
+  },
+  {
+   "style": 35,
+   "cubes": 666,
+   "median_size": 360,
+   "distinctive": [
+    "Pelakka Wurm",
+    "Supreme Will",
+    "Languish",
+    "Thrashing Brontodon",
+    "Cloudkin Seer",
+    "Spectral Sailor"
+   ]
+  },
+  {
+   "style": 36,
+   "cubes": 275,
+   "median_size": 360,
+   "distinctive": [
+    "F\u00edli the Pathfinder",
+    "Ringwraiths",
+    "Woodland Weavemaster",
+    "Dreadful as the Storm",
+    "D\u00e1in, Lord of the Iron Hills",
+    "Took Reaper"
+   ]
+  },
+  {
+   "style": 37,
+   "cubes": 570,
+   "median_size": 360,
+   "distinctive": [
+    "Feed the Swarm",
+    "Victimize",
+    "Village Rites",
+    "Zulaport Cutthroat",
+    "Beast Within",
+    "Deadly Dispute"
+   ]
+  },
+  {
+   "style": 38,
+   "cubes": 141,
+   "median_size": 359,
+   "distinctive": [
+    "Soulless Revival",
+    "Glacial Ray",
+    "Peer Through Depths",
+    "Kodama's Reach"
+   ]
+  },
+  {
+   "style": 39,
+   "cubes": 528,
+   "median_size": 360,
+   "distinctive": [
+    "Watcher of the Roost",
+    "Horde Ambusher",
+    "Salt Road Ambushers",
+    "Temur Charger",
+    "Mistfire Weaver",
+    "Pine Walker"
+   ]
+  },
+  {
+   "style": 40,
+   "cubes": 295,
+   "median_size": 350,
+   "distinctive": [
+    "Honorbound Page // Forum's Favor",
+    "Infirmary Healer // Stream of Life",
+    "Adventurous Eater // Have a Bite",
+    "Thornfist Striker",
+    "Burrog Barrage",
+    "Poisoner's Apprentice"
+   ]
+  },
+  {
+   "style": 41,
+   "cubes": 413,
+   "median_size": 360,
+   "distinctive": [
+    "Chemister's Insight",
+    "Blood for Bones",
+    "Sinister Sabotage",
+    "Lava Coil",
+    "Conclave Tribunal",
+    "Venerated Loxodon"
+   ]
+  },
+  {
+   "style": 42,
+   "cubes": 1399,
+   "median_size": 396,
+   "distinctive": [
+    "Metalworker",
+    "Oona's Prowler",
+    "Rofellos, Llanowar Emissary",
+    "Student of Warfare",
+    "Rishadan Port",
+    "Karn Liberated"
+   ]
+  },
+  {
+   "style": 43,
+   "cubes": 512,
+   "median_size": 355,
+   "distinctive": [
+    "Plague Myr",
+    "Steel Sabotage",
+    "Throne of Geth",
+    "Riddlesmith",
+    "Myrsmith",
+    "Copper Myr"
+   ]
+  },
+  {
+   "style": 44,
+   "cubes": 490,
+   "median_size": 360,
+   "distinctive": [
+    "Power Depot",
+    "Glimmervoid",
+    "Tempered Steel",
+    "Scrapyard Recombiner",
+    "Zabaz, the Glimmerwasp",
+    "Herald of Anguish"
+   ]
+  },
+  {
+   "style": 45,
+   "cubes": 585,
+   "median_size": 360,
+   "distinctive": [
+    "Aether Channeler",
+    "Jadar, Ghoulcaller of Nephalia",
+    "Woe Strider",
+    "Gilded Goose",
+    "Charming Prince",
+    "Deadly Dispute"
+   ]
+  },
+  {
+   "style": 46,
+   "cubes": 289,
+   "median_size": 360,
+   "distinctive": [
+    "Keldon Marauders",
+    "Ravenous Rats",
+    "Sunlance",
+    "Mogg Fanatic",
+    "Juggernaut",
+    "Kird Ape"
+   ]
+  },
+  {
+   "style": 47,
+   "cubes": 468,
+   "median_size": 360,
+   "distinctive": [
+    "Midlife Upgrade",
+    "Suspicious Nanny",
+    "Punctuate",
+    "Druid of the Sacred Beaker",
+    "Steam-Powered",
+    "Knight of the Widget"
+   ]
+  },
+  {
+   "style": 48,
+   "cubes": 891,
+   "median_size": 494,
+   "distinctive": [
+    "Deflecting Swat",
+    "Fierce Guardianship",
+    "Deadly Rollick",
+    "Sakashima of a Thousand Faces",
+    "Keeper of the Accord",
+    "Vault of Champions"
+   ]
+  },
+  {
+   "style": 49,
+   "cubes": 230,
+   "median_size": 353,
+   "distinctive": [
+    "Cartouche of Zeal",
+    "Cartouche of Knowledge",
+    "Cartouche of Strength",
+    "Destiny Spinner",
+    "Setessan Champion",
+    "Archon of Sun's Grace"
+   ]
+  },
+  {
+   "style": 50,
+   "cubes": 511,
+   "median_size": 421,
+   "distinctive": [
+    "Commander's Sphere",
+    "Fertilid",
+    "Burnished Hart",
+    "Etali, Primal Storm",
+    "Rampaging Baloths",
+    "Evolution Sage"
+   ]
+  },
+  {
+   "style": 51,
+   "cubes": 332,
+   "median_size": 360,
+   "distinctive": [
+    "Goldvein Pick",
+    "Rugged Highlands",
+    "Blossoming Sands",
+    "Tranquil Cove",
+    "Bloodfell Caves",
+    "Dismal Backwater"
+   ]
+  },
+  {
+   "style": 52,
+   "cubes": 506,
+   "median_size": 385,
+   "distinctive": [
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Moonshadow",
+    "Cecil, Dark Knight // Cecil, Redeemed Paladin",
+    "Bitterbloom Bearer",
+    "Consult the Star Charts",
+    "Wan Shi Tong, Librarian"
+   ]
+  },
+  {
+   "style": 53,
+   "cubes": 425,
+   "median_size": 360,
+   "distinctive": [
+    "Shipwreck Dowser",
+    "Tolarian Terror",
+    "Inspiring Overseer",
+    "Bushwhack",
+    "Snakeskin Veil",
+    "Thornwood Falls"
+   ]
+  },
+  {
+   "style": 54,
+   "cubes": 720,
+   "median_size": 470,
+   "distinctive": [
+    "Disrupt Decorum",
+    "Blade of Selves",
+    "Court of Grace",
+    "Queen Marchesa",
+    "Commander's Sphere",
+    "Arcane Signet"
+   ]
+  },
+  {
+   "style": 55,
+   "cubes": 263,
+   "median_size": 358,
+   "distinctive": [
+    "Feast of Dreams",
+    "Flamespeaker Adept",
+    "Kiora's Dismissal",
+    "Deicide",
+    "Hubris",
+    "Felhide Petrifier"
+   ]
+  },
+  {
+   "style": 56,
+   "cubes": 625,
+   "median_size": 359,
+   "distinctive": [
+    "Collected Company",
+    "Dreadhorde Arcanist",
+    "Scrapheap Scrounger",
+    "Ledger Shredder",
+    "Rabbit Battery",
+    "Bloodchief's Thirst"
+   ]
+  },
+  {
+   "style": 57,
+   "cubes": 775,
+   "median_size": 360,
+   "distinctive": [
+    "Jetting Glasskite",
+    "Plated Crusher",
+    "Sentinel of the Eternal Watch",
+    "Arborback Stomper",
+    "Consul's Lieutenant",
+    "Baloth Null"
+   ]
+  },
+  {
+   "style": 58,
+   "cubes": 592,
+   "median_size": 417,
+   "distinctive": [
+    "Big Score",
+    "Chaos Warp",
+    "Feed the Swarm",
+    "Ornithopter of Paradise",
+    "Victimize",
+    "Deadly Dispute"
+   ]
+  },
+  {
+   "style": 59,
+   "cubes": 1379,
+   "median_size": 424,
+   "distinctive": [
+    "Burning of Xinye",
+    "Ravages of War",
+    "Vedalken Shackles",
+    "Koth of the Hammer",
+    "Ajani Vengeant",
+    "Tooth and Nail"
+   ]
+  },
+  {
+   "style": 60,
+   "cubes": 525,
+   "median_size": 360,
+   "distinctive": [
+    "Yotian Dissident",
+    "Arcbound Condor",
+    "Sarinth Steelseeker",
+    "Etherium Pteramander",
+    "Teething Wurmlet",
+    "Spring-Loaded Sawblades // Bladewheel Chariot"
+   ]
+  },
+  {
+   "style": 61,
+   "cubes": 547,
+   "median_size": 360,
+   "distinctive": [
+    "Ornithopter of Paradise",
+    "Thrill of Possibility",
+    "Deadly Dispute",
+    "Zulaport Cutthroat",
+    "Terramorphic Expanse",
+    "Guttersnipe"
+   ]
+  },
+  {
+   "style": 62,
+   "cubes": 801,
+   "median_size": 360,
+   "distinctive": [
+    "Voracious Hydra",
+    "History of Benalia",
+    "Incubation Druid",
+    "Pelt Collector",
+    "Champion of Wits",
+    "Knight of the Ebon Legion"
+   ]
+  },
+  {
+   "style": 63,
+   "cubes": 1270,
+   "median_size": 440,
+   "distinctive": [
+    "Torsten, Founder of Benalia",
+    "Headliner Scarlett",
+    "Otharri, Suns' Glory",
+    "Forth Eorlingas!",
+    "Broadside Bombardiers",
+    "Flash"
+   ]
+  },
+  {
+   "style": 64,
+   "cubes": 1367,
+   "median_size": 503,
+   "distinctive": [
+    "Baloth Prime",
+    "Ursine Monstrosity",
+    "Loot, the Pathfinder",
+    "Metamorphosis Fanatic",
+    "Ugin, Eye of the Storms",
+    "Pillage the Bog"
+   ]
+  },
+  {
+   "style": 65,
+   "cubes": 1131,
+   "median_size": 401,
+   "distinctive": [
+    "Mirran Crusader",
+    "Thrun, the Last Troll",
+    "Vedalken Shackles",
+    "Soldier of the Pantheon",
+    "Ajani Vengeant",
+    "Firedrinker Satyr"
+   ]
+  },
+  {
+   "style": 66,
+   "cubes": 453,
+   "median_size": 360,
+   "distinctive": [
+    "Cryogen Relic",
+    "Terramorphic Expanse",
+    "Evolving Wilds",
+    "Lightning Strike",
+    "Burst Lightning",
+    "Abrade"
+   ]
+  },
+  {
+   "style": 67,
+   "cubes": 262,
+   "median_size": 360,
+   "distinctive": [
+    "Conclave Cavalier",
+    "Golgari Findbroker",
+    "Gateway Plaza",
+    "Gruul Guildgate",
+    "Skyknight Legionnaire",
+    "Rakdos Guildgate"
+   ]
+  },
+  {
+   "style": 68,
+   "cubes": 457,
+   "median_size": 361,
+   "distinctive": [
+    "Shimmering Glasskite",
+    "Blinding Beam",
+    "Totem-Guide Hartebeest",
+    "Viashino Firstblade",
+    "Elephant Ambush",
+    "Evincar's Justice"
+   ]
+  },
+  {
+   "style": 69,
+   "cubes": 794,
+   "median_size": 477,
+   "distinctive": [
+    "Commander's Sphere",
+    "Rite of Replication",
+    "Blackblade Reforged",
+    "Command Tower",
+    "Forgotten Ancient",
+    "Arcane Signet"
+   ]
+  },
+  {
+   "style": 70,
+   "cubes": 433,
+   "median_size": 360,
+   "distinctive": [
+    "Deadly Dispute",
+    "Abrade"
+   ]
+  },
+  {
+   "style": 71,
+   "cubes": 311,
+   "median_size": 360,
+   "distinctive": [
+    "Enfeeblement",
+    "Coercion",
+    "Cloudchaser Eagle",
+    "Fallen Askari",
+    "Dream Cache",
+    "Archangel"
+   ]
+  },
+  {
+   "style": 72,
+   "cubes": 539,
+   "median_size": 360,
+   "distinctive": [
+    "Breath Weapon",
+    "Arms of Hadar",
+    "Eldrazi Repurposer",
+    "Kenku Artificer",
+    "Avenging Hunter",
+    "Colossal Dreadmask"
+   ]
+  },
+  {
+   "style": 73,
+   "cubes": 557,
+   "median_size": 360,
+   "distinctive": [
+    "Deathbloom Thallid",
+    "Frost Lynx",
+    "Colossal Dreadmaw",
+    "Sanitarium Skeleton",
+    "Spellgorger Weird",
+    "Rabid Bite"
+   ]
+  },
+  {
+   "style": 74,
+   "cubes": 342,
+   "median_size": 360,
+   "distinctive": [
+    "Masticore",
+    "Exalted Angel",
+    "Morphling",
+    "Tradewind Rider",
+    "Akroma, Angel of Wrath",
+    "Cursed Scroll"
+   ]
+  },
+  {
+   "style": 75,
+   "cubes": 296,
+   "median_size": 360,
+   "distinctive": [
+    "Deadly Dispute",
+    "Tireless Tracker",
+    "Path to Exile",
+    "Swords to Plowshares",
+    "Lightning Bolt"
+   ]
+  },
+  {
+   "style": 76,
+   "cubes": 358,
+   "median_size": 354,
+   "distinctive": [
+    "Ash Barrens",
+    "Unearth",
+    "Evolving Wilds",
+    "Faithless Looting",
+    "Lightning Bolt"
+   ]
+  },
+  {
+   "style": 77,
+   "cubes": 287,
+   "median_size": 360,
+   "distinctive": [
+    "Gruul Charm",
+    "Orzhov Charm",
+    "Dimir Charm",
+    "Advent of the Wurm",
+    "Armada Wurm",
+    "Simic Charm"
+   ]
+  },
+  {
+   "style": 78,
+   "cubes": 473,
+   "median_size": 359,
+   "distinctive": [
+    "Sunscape Apprentice",
+    "Nightscape Master",
+    "Dream Thrush",
+    "Thunderscape Apprentice",
+    "Agonizing Demise",
+    "Degavolver"
+   ]
+  },
+  {
+   "style": 79,
+   "cubes": 435,
+   "median_size": 360,
+   "distinctive": [
+    "Tolarian Terror",
+    "Murder",
+    "Jungle Hollow",
+    "Scoured Barrens",
+    "Bloodfell Caves",
+    "Rugged Highlands"
+   ]
+  },
+  {
+   "style": 80,
+   "cubes": 361,
+   "median_size": 360,
+   "distinctive": [
+    "Stonybrook Banneret",
+    "Frogtosser Banneret",
+    "Merrow Reejerey",
+    "Amoeboid Changeling",
+    "Avian Changeling",
+    "Icon of Ancestry"
+   ]
+  },
+  {
+   "style": 81,
+   "cubes": 560,
+   "median_size": 364,
+   "distinctive": [
+    "Chainsaw",
+    "Slickshot Show-Off",
+    "Detective's Phoenix",
+    "Three Steps Ahead",
+    "Legion Extruder",
+    "Spyglass Siren"
+   ]
+  },
+  {
+   "style": 82,
+   "cubes": 353,
+   "median_size": 359,
+   "distinctive": [
+    "Evolving Wilds"
+   ]
+  },
+  {
+   "style": 83,
+   "cubes": 472,
+   "median_size": 356,
+   "distinctive": [
+    "Two-Headed Giant of Foriys",
+    "Veteran Bodyguard",
+    "Tor Wauki",
+    "Clockwork Avian",
+    "Jun\u00fan Efreet",
+    "Granite Gargoyle"
+   ]
+  },
+  {
+   "style": 84,
+   "cubes": 696,
+   "median_size": 360,
+   "distinctive": [
+    "Dauntless Unity",
+    "Tuskeri Firewalker",
+    "Loathsome Curator",
+    "Mayhem Patrol",
+    "Borrowed Grace",
+    "Desecrator Hag"
+   ]
+  },
+  {
+   "style": 85,
+   "cubes": 670,
+   "median_size": 360,
+   "distinctive": [
+    "Amethyst Dragon // Explosive Crystal",
+    "Archfiend of Sorrows",
+    "Geological Appraiser",
+    "Spiteful Prankster",
+    "Combat Thresher",
+    "Ridgescale Tusker"
+   ]
+  },
+  {
+   "style": 86,
+   "cubes": 202,
+   "median_size": 358,
+   "distinctive": [
+    "Hired Muscle // Scarmaker",
+    "Budoka Pupil // Ichiga, Who Topples Oaks",
+    "Kashi-Tribe Elite",
+    "Iizuka the Ruthless",
+    "Kyoki, Sanity's Eclipse",
+    "Takeno, Samurai General"
+   ]
+  },
+  {
+   "style": 87,
+   "cubes": 567,
+   "median_size": 360,
+   "distinctive": [
+    "Charging Monstrosaur",
+    "Aerial Responder",
+    "Ridgescale Tusker",
+    "Pelakka Wurm",
+    "Serra Angel",
+    "Heroic Reinforcements"
+   ]
+  },
+  {
+   "style": 88,
+   "cubes": 382,
+   "median_size": 360,
+   "distinctive": [
+    "Evolving Wilds"
+   ]
+  },
+  {
+   "style": 89,
+   "cubes": 606,
+   "median_size": 360,
+   "distinctive": [
+    "Eddymurk Crab",
+    "Hunter's Talent",
+    "Nurturing Pixie",
+    "Splitskin Doll",
+    "Sunpearl Kirin",
+    "Piggy Bank"
+   ]
+  },
+  {
+   "style": 90,
+   "cubes": 381,
+   "median_size": 360,
+   "distinctive": [
+    "Faithless Looting",
+    "Monastery Swiftspear",
+    "Abrade",
+    "Lightning Bolt",
+    "Sacred Foundry",
+    "Brainstorm"
+   ]
+  },
+  {
+   "style": 91,
+   "cubes": 675,
+   "median_size": 530,
+   "distinctive": [
+    "The Reaver Cleaver",
+    "Akroma's Will",
+    "Ripples of Undeath",
+    "Spectator Seating",
+    "Undergrowth Stadium",
+    "Training Center"
+   ]
+  },
+  {
+   "style": 92,
+   "cubes": 663,
+   "median_size": 360,
+   "distinctive": [
+    "Martial Law",
+    "Sphinx of New Prahv",
+    "Summary Judgment",
+    "Azorius Justiciar",
+    "Light of the Legion",
+    "Clamor Shaman"
+   ]
+  },
+  {
+   "style": 93,
+   "cubes": 405,
+   "median_size": 360,
+   "distinctive": [
+    "Serra Angel",
+    "Gravedigger",
+    "Blossoming Sands",
+    "Dismal Backwater",
+    "Pacifism",
+    "Thornwood Falls"
+   ]
+  },
+  {
+   "style": 94,
+   "cubes": 415,
+   "median_size": 370,
+   "distinctive": [
+    "Doom Blade",
+    "Siege-Gang Commander",
+    "Oblivion Ring",
+    "Acidic Slime",
+    "Cryptic Command",
+    "Solemn Simulacrum"
+   ]
+  },
+  {
+   "style": 95,
+   "cubes": 953,
+   "median_size": 360,
+   "distinctive": [
+    "Goblin Patrol",
+    "Symbiotic Wurm",
+    "Saproling Burst",
+    "Albino Troll",
+    "Covetous Dragon",
+    "Soltari Monk"
+   ]
+  }
+ ]
+}

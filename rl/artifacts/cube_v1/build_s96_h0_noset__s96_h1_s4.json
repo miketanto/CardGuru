@@ -1,0 +1,270 @@
+{
+ "seed": 4,
+ "lambda": 0.3,
+ "build_graph": "s96_h0_noset",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 153,
+  "U": 132,
+  "B": 142,
+  "R": 146,
+  "G": 145,
+  "M": 177,
+  "C": 45,
+  "L": 60
+ },
+ "random_edges_per_card_mean_sd": [
+  2.905,
+  0.173
+ ],
+ "random_same_set_share": 0.902,
+ "random_mean_power": 0.1177,
+ "power_only": {
+  "edges_per_card": 4.594,
+  "same_set_share": 0.85,
+  "cards_with_ge3_partners": 232,
+  "mean_power": 0.2549,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.08,
+  "cmc_hist": [
+   0,
+   41,
+   97,
+   89,
+   50,
+   23,
+   19,
+   11
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 7.594,
+  "same_set_share": 0.892,
+  "cards_with_ge3_partners": 304,
+  "mean_power": 0.2305,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.22,
+  "cmc_hist": [
+   0,
+   37,
+   90,
+   87,
+   59,
+   24,
+   14,
+   19
+  ]
+ },
+ "overlap_power_only_vs_synergy": 253,
+ "hubs": [
+  [
+   "Mole Man, Moloid Master",
+   [
+    "The Sackville-Bagginses",
+    "Raph & Mikey, Troublemakers",
+    "The Ten Rings",
+    "Dark Fortress",
+    "Gathering Place",
+    "Loki, God of Mischief"
+   ]
+  ],
+  [
+   "The Mind Stone",
+   [
+    "Raph & Mikey, Troublemakers",
+    "The Ten Rings",
+    "Dark Fortress",
+    "Gathering Place",
+    "Armor Wars",
+    "Loki, God of Mischief"
+   ]
+  ],
+  [
+   "Thor, God of Thunder",
+   [
+    "Leatherhead, Swamp Stalker",
+    "The Ten Rings",
+    "Dark Fortress",
+    "Gathering Place",
+    "Armor Wars",
+    "Namor the Sub-Mariner"
+   ]
+  ],
+  [
+   "Stay Hidden, Stay Silent",
+   [
+    "Cathartic Parting",
+    "Popular Egotist",
+    "Scrabbling Skullcrab",
+    "Shrewd Storyteller",
+    "Trial of Agony",
+    "Valgavoth's Faithful"
+   ]
+  ],
+  [
+   "Bilbo, Thief in the Night",
+   [
+    "The Master of Lake-town",
+    "Bilbo's Gambit",
+    "Elrond, Moon-Reader",
+    "Most Decrepit Old Bird // Speak Secrets",
+    "Pompous Battlemage // Improvised Act",
+    "Rhovanion Rampager"
+   ]
+  ],
+  [
+   "King T'Challa // Black Panther, Hope Enduring",
+   [
+    "Avengers: Under Siege",
+    "Dark Fortress",
+    "Gathering Place",
+    "Armor Wars",
+    "Loki, God of Mischief",
+    "M.O.D.O.K."
+   ]
+  ],
+  [
+   "Searslicer Goblin",
+   [
+    "Spinner of Souls",
+    "Kellan, Planar Trailblazer",
+    "High-Society Hunter",
+    "Koma, World-Eater",
+    "Herald of Eternal Dawn",
+    "Tinybones, Bauble Burglar"
+   ]
+  ],
+  [
+   "Overgrown Zealot",
+   [
+    "Frantic Strength",
+    "Baseball Bat",
+    "Cathartic Parting",
+    "Popular Egotist",
+    "Greenhouse // Rickety Gazebo",
+    "Fear of Falling"
+   ]
+  ],
+  [
+   "Creeping Peeper",
+   [
+    "Frantic Strength",
+    "Cult Healer",
+    "Cathartic Parting",
+    "Cautious Survivor",
+    "Balemurk Leech",
+    "Skullsnap Nuisance"
+   ]
+  ],
+  [
+   "Cryptid Inspector",
+   [
+    "Frantic Strength",
+    "Cult Healer",
+    "Baseball Bat",
+    "Cathartic Parting",
+    "Cautious Survivor",
+    "Skullsnap Nuisance"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Underwater Tunnel // Slimy Aquarium",
+   "usd": 0.18,
+   "gain": 380.21
+  },
+  {
+   "name": "Break Down the Door",
+   "usd": 0.22,
+   "gain": 376.7
+  },
+  {
+   "name": "Stab",
+   "usd": 0.25,
+   "gain": 371.65
+  },
+  {
+   "name": "Growing Dread",
+   "usd": 0.19,
+   "gain": 359.78
+  },
+  {
+   "name": "Harvestrite Host",
+   "usd": 0.28,
+   "gain": 391.45
+  },
+  {
+   "name": "Twist Reality",
+   "usd": 0.17,
+   "gain": 346.25
+  },
+  {
+   "name": "Erratic Apparition",
+   "usd": 0.13,
+   "gain": 341.92
+  },
+  {
+   "name": "It That Heralds the End",
+   "usd": 0.28,
+   "gain": 376.48
+  },
+  {
+   "name": "Smoky Lounge // Misty Salon",
+   "usd": 0.18,
+   "gain": 335.43
+  },
+  {
+   "name": "Brambleguard Veteran",
+   "usd": 0.25,
+   "gain": 312.59
+  },
+  {
+   "name": "Threats Around Every Corner",
+   "usd": 0.33,
+   "gain": 407.78
+  },
+  {
+   "name": "Turn Inside Out",
+   "usd": 0.18,
+   "gain": 305.11
+  },
+  {
+   "name": "Temple of Mystery",
+   "usd": 0.31,
+   "gain": 376.83
+  },
+  {
+   "name": "Temple of Malice",
+   "usd": 0.28,
+   "gain": 340.12
+  },
+  {
+   "name": "Felidar Savior",
+   "usd": 0.22,
+   "gain": 303.58
+  }
+ ]
+}

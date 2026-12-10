@@ -256,6 +256,54 @@ Cube: 360 cards, quotas 50 per colour, 50 multicolour, 30 colourless,
   as "best upgrades".
 - Nothing here measures fun.
 
+## 4i. Held-out test and set-cube removal (2026-12-10)
+
+`rl/cube/split.py`: seed-0 halves of the 106,096 dedup cubes; a cube is a
+*set cube* if ≥ 60 % of its cards share one expansion/core/draft_innovation/
+funny/masters set. Catch-all sets > 1,000 cards are excluded (The List alone
+flagged 2,335 ordinary cubes). Result: **3,678 set cubes (3.5 %)**, top
+FDN 312, LTR 299, BLB 209, TLA 151, FIN 134.
+Graphs: `style.py 96 h0|h1 [noset]` (co-count ≥ 10 on halves).
+Builds: `run_heldout.sh` → `heldout_summary.json`; 5 collections (seeds
+0–4), λ 0.3, power = max p(card|style) over styles with ≥ 1 % of cubes.
+
+Partner edges per card, scored on the **other half** (mean ± sd over 5 seeds):
+
+| build graph → scoring graph | random | power only | power + synergy |
+|---|---|---|---|
+| h0 → h1 | 2.81 ± 0.10 | 5.09 ± 0.58 | **6.99 ± 0.72** |
+| h0 no-set → h1 | 2.81 ± 0.10 | 4.42 ± 0.43 | 6.76 ± 0.60 |
+| h0 no-set → h1 no-set | 2.65 ± 0.09 | 4.41 ± 0.33 | 6.55 ± 0.46 |
+
+Same-set share of those edges:
+
+| config | random | power only | power + synergy |
+|---|---|---|---|
+| h0 → h1 | 0.899 | 0.874 | 0.900 |
+| h0 no-set → h1 | 0.899 | 0.852 | 0.908 |
+| h0 no-set → h1 no-set | 0.896 | 0.835 | 0.876 |
+
+Findings:
+- **The synergy gain holds out-of-sample.** Picks made with half 0's graph
+  have 2.5× random's partner edges on half 1's graph, and +1.9 over
+  power-only (≈ 3 sd of the seed spread). §4h's "in-sample" caveat is
+  answered: it was not only circular.
+- **Removing set cubes does not remove the same-set effect** (pre-
+  registered expectation: share drops; it did not, 0.90 → 0.88–0.91).
+  Single-set cubes are 3.5 % of cubes; the same-set pairing lives in mixed
+  cubes too.
+- **Correction to §4h.** I compared 92.9 % same-set edges against 12.1 %
+  for *random pairs* and called the builder's cube a set-package assembly.
+  The right baseline is edges in a *random cube*: **≈ 90 % same-set**. The
+  graph's edges among recent cards are same-set almost regardless of
+  selection; the builder does not raise it (0.900 vs 0.899). For recent
+  cards, the graph mostly encodes set-mate relations, and that is a
+  property of the data, not of the builder.
+- Five collections, one λ, one quota scheme. Seed spread is the only
+  interval here; no claim about other collections or λ.
+
+Cannot support: whether more partner edges makes a more fun cube.
+
 ## 5. Open, in order
 
 1. ~~Find how to list many cube ids~~ → §4d. Next: licence check, then download.

@@ -1,0 +1,270 @@
+{
+ "seed": 0,
+ "lambda": 0.3,
+ "build_graph": "s96_h0_noset",
+ "eval_graph": "s96_h1",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 1000,
+ "collection_buckets": {
+  "W": 159,
+  "U": 153,
+  "B": 152,
+  "R": 117,
+  "G": 134,
+  "M": 173,
+  "C": 53,
+  "L": 59
+ },
+ "random_edges_per_card_mean_sd": [
+  2.924,
+  0.166
+ ],
+ "random_same_set_share": 0.908,
+ "random_mean_power": 0.1126,
+ "power_only": {
+  "edges_per_card": 4.756,
+  "same_set_share": 0.889,
+  "cards_with_ge3_partners": 260,
+  "mean_power": 0.2436,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 2.93,
+  "cmc_hist": [
+   1,
+   48,
+   89,
+   100,
+   48,
+   24,
+   14,
+   6
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 7.222,
+  "same_set_share": 0.928,
+  "cards_with_ge3_partners": 301,
+  "mean_power": 0.2258,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.0,
+  "cmc_hist": [
+   1,
+   46,
+   88,
+   94,
+   49,
+   29,
+   17,
+   6
+  ]
+ },
+ "overlap_power_only_vs_synergy": 268,
+ "hubs": [
+  [
+   "Unyielding Gatekeeper",
+   [
+    "Tunnel Tipster",
+    "Assemble the Players",
+    "Treacherous Greed",
+    "Vein Ripper",
+    "Massacre Girl, Known Killer",
+    "Judith, Carnage Connoisseur"
+   ]
+  ],
+  [
+   "Exit Specialist",
+   [
+    "Knife",
+    "Tunnel Tipster",
+    "Coerced to Kill",
+    "Break Out",
+    "Assemble the Players",
+    "Massacre Girl, Known Killer"
+   ]
+  ],
+  [
+   "Inside Source",
+   [
+    "Pompous Gadabout",
+    "Suspicious Detonation",
+    "Coerced to Kill",
+    "Deadly Complication",
+    "Meddling Youths",
+    "Conspiracy Unraveler"
+   ]
+  ],
+  [
+   "Homicide Investigator",
+   [
+    "Forensic Gadgeteer",
+    "Senator Peacock",
+    "Meddling Youths",
+    "Assemble the Players",
+    "Treacherous Greed",
+    "Curious Cadaver"
+   ]
+  ],
+  [
+   "Twist Reality",
+   [
+    "Abhorrent Oculus",
+    "Possessed Goat",
+    "Shepherding Spirits",
+    "Fanatic of the Harrowing",
+    "Resurrected Cultist",
+    "Jump Scare"
+   ]
+  ],
+  [
+   "Cryptic Coat",
+   [
+    "Forensic Gadgeteer",
+    "Stoic Sphinx",
+    "Vein Ripper",
+    "Massacre Girl, Known Killer",
+    "Exit Specialist",
+    "Unyielding Gatekeeper"
+   ]
+  ],
+  [
+   "Tenth District Hero",
+   [
+    "Memory Vampire",
+    "Deadly Complication",
+    "Break Out",
+    "Assemble the Players",
+    "Massacre Girl, Known Killer",
+    "Judith, Carnage Connoisseur"
+   ]
+  ],
+  [
+   "Branch of Vitu-Ghazi",
+   [
+    "Hall",
+    "Tunnel Tipster",
+    "Deadly Complication",
+    "Break Out",
+    "Exit Specialist",
+    "Unyielding Gatekeeper"
+   ]
+  ],
+  [
+   "Sledge-Class Seedship",
+   [
+    "Quantum Riddler",
+    "Tezzeret, Cruel Captain",
+    "Astelli Reclaimer",
+    "Mightform Harmonizer",
+    "Fell Gravship",
+    "Focus Fire"
+   ]
+  ],
+  [
+   "Aurelia's Vindicator",
+   [
+    "Stoic Sphinx",
+    "Vein Ripper",
+    "Massacre Girl, Known Killer",
+    "Reenact the Crime",
+    "Exit Specialist",
+    "Unyielding Gatekeeper"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Hide in Plain Sight",
+   "usd": 0.26,
+   "gain": 436.59
+  },
+  {
+   "name": "Basilica Stalker",
+   "usd": 0.1,
+   "gain": 400.06
+  },
+  {
+   "name": "Jungle Hollow",
+   "usd": 0.23,
+   "gain": 385.31
+  },
+  {
+   "name": "Swiftwater Cliffs",
+   "usd": 0.19,
+   "gain": 384.98
+  },
+  {
+   "name": "Stay Hidden, Stay Silent",
+   "usd": 0.12,
+   "gain": 376.09
+  },
+  {
+   "name": "Rugged Highlands",
+   "usd": 0.24,
+   "gain": 372.0
+  },
+  {
+   "name": "Tranquil Cove",
+   "usd": 0.14,
+   "gain": 371.98
+  },
+  {
+   "name": "Dismal Backwater",
+   "usd": 0.21,
+   "gain": 370.05
+  },
+  {
+   "name": "Bloodfell Caves",
+   "usd": 0.18,
+   "gain": 365.88
+  },
+  {
+   "name": "Break Down the Door",
+   "usd": 0.22,
+   "gain": 359.12
+  },
+  {
+   "name": "Manifest Dread",
+   "usd": 0.19,
+   "gain": 345.67
+  },
+  {
+   "name": "Pyrotechnic Performer",
+   "usd": 0.27,
+   "gain": 373.12
+  },
+  {
+   "name": "Underwater Tunnel // Slimy Aquarium",
+   "usd": 0.18,
+   "gain": 343.98
+  },
+  {
+   "name": "Rakish Scoundrel",
+   "usd": 0.05,
+   "gain": 343.29
+  },
+  {
+   "name": "Systems Override",
+   "usd": 0.17,
+   "gain": 342.32
+  }
+ ]
+}
