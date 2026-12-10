@@ -1,0 +1,44 @@
+loaded 140373 cubes in 8s
+minhash done 32s
+band 0 verified=33304 joined=22330 33s
+band 1 verified=47383 joined=27789 33s
+band 2 verified=63558 joined=29544 33s
+band 3 verified=74174 joined=30811 34s
+band 4 verified=86852 joined=31717 34s
+band 5 verified=97192 joined=32373 34s
+band 6 verified=107215 joined=32791 35s
+band 7 verified=115214 joined=33147 35s
+band 8 verified=124564 joined=33415 35s
+band 9 verified=129946 joined=33619 35s
+band 10 verified=137420 joined=33790 35s
+band 11 verified=144269 joined=33923 36s
+band 12 verified=157578 joined=34010 36s
+band 13 verified=166230 joined=34101 36s
+band 14 verified=174187 joined=34193 36s
+band 15 verified=183979 joined=34277 36s
+{"cubes_in": 140373, "jaccard_thr": 0.8, "kept": 106096, "clusters_size_gt1": 7275, "largest_clusters": [4114, 1094, 708, 640, 613, 478, 423, 322, 316, 290], "kept_with_ge1_follower": 17842, "lsh_verified_pairs": 183979, "seconds": 37}
+dedup: N=106096 nnz=42371386 8s
+  block 0/39290 10s
+  block 4096/39290 26s
+  block 8192/39290 38s
+  block 12288/39290 48s
+  block 16384/39290 56s
+  block 20480/39290 62s
+  block 24576/39290 68s
+  block 28672/39290 73s
+  block 32768/39290 77s
+  block 36864/39290 81s
+{"arm": "dedup", "N": 106096, "cards_with_partners": 33711, "K": 50, "minco": 20, "seconds": 84}
+followed: N=17842 nnz=7517309 8s
+  block 0/39290 9s
+  block 4096/39290 12s
+  block 8192/39290 15s
+  block 12288/39290 18s
+  block 16384/39290 20s
+  block 20480/39290 22s
+  block 24576/39290 23s
+  block 28672/39290 24s
+  block 32768/39290 26s
+  block 36864/39290 27s
+{"arm": "followed", "N": 17842, "cards_with_partners": 25172, "K": 50, "minco": 20, "seconds": 28}
+exit=0

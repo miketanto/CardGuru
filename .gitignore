@@ -32,3 +32,5 @@ rl/artifacts/v7/13/**/*.jsonl
 rl/data/l17/
 rl/artifacts/cube_v1/*.jsonl.gz
 rl/artifacts/cube_v1/indexToOracleMap.json
+rl/artifacts/cube_v1/*.npz
+rl/artifacts/cube_v1/*.npy

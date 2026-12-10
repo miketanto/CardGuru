@@ -1,0 +1,21 @@
+{
+ "cubes_in": 140373,
+ "jaccard_thr": 0.8,
+ "kept": 106096,
+ "clusters_size_gt1": 7275,
+ "largest_clusters": [
+  4114,
+  1094,
+  708,
+  640,
+  613,
+  478,
+  423,
+  322,
+  316,
+  290
+ ],
+ "kept_with_ge1_follower": 17842,
+ "lsh_verified_pairs": 183979,
+ "seconds": 37
+}

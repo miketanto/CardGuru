@@ -150,6 +150,49 @@ First-attempt failure, for the record: expanding card indices to 36-char
 oracle ids made a 1.3 GB output that filled C: to zero; the truncated file
 was deleted. fetch.py now keeps integer indices and aborts below 600 MB free.
 
+## 4f. Dedupe + co-occurrence graph (2026-12-10)
+
+`rl/cube/pmi.py` (MinHash LSH, Jaccard ≥ 0.8, star-verified against the
+bucket head) then top-50 NPMI partners per card, co-count ≥ 20.
+`rl/cube/probe.py` checks it. Total runtime ~2.5 min. Outputs
+`graph_{dedup,followed}.npz` (gitignored, regenerable); counts in
+`dedupe.json`, `graph_*.json`, `probe.json`, `pmi_run.log`.
+
+| quantity | value |
+|---|---|
+| cubes after dedupe | 106,096 of 140,373 (7,275 clusters of size > 1) |
+| largest clone clusters | 4,114; 1,094; 708; 640; 613 |
+| control arm (dedup, ≥ 1 follower) | 17,842 cubes |
+| cards with partners: dedup / followed | 33,711 / 25,172 |
+| top-20 partner overlap between arms (12,961 cards, ≥ 100 cubes each) | mean 0.577; p10 0.20, p50 0.65, p90 0.85 |
+
+Probes against the pre-registered expectations in `probe.py`:
+
+| card | expectation | result |
+|---|---|---|
+| Arcbound Ravager | artifact package | **met** — Steel Overseer, Arcbound Worker, Cranial Plating, Scrap Trawler, KCI |
+| Goblin Bombardment | sacrifice / tokens | **met in top 3** (Carrion Feeder, Blood Artist, Mayhem Devil, Zulaport), then Reanimate / Mother of Runes |
+| Reanimate | reanimation package | **partial** — Animate Dead, Entomb top 2; then Force of Will, Demonic Tutor, Toxic Deluge |
+| Lightning Bolt, Abrade | staples, colour-mates only | met — generic staples, low NPMI for Abrade (≤ 0.33) |
+
+**Finding — the graph mixes two signals.** Raw NPMI captures archetype
+packages *and* cube style / power level: Reanimate's partners after the
+top 2 are vintage-cube staples (Force of Will, Mother of Runes), which sit
+in the same cubes for power reasons, not synergy. Before the graph is used
+for packages, that style component has to be factored out (options:
+NPMI within cube-style clusters, or remove the top few SVD components of
+the cube × card matrix and recompute co-occurrence on the residual).
+
+**Correction to §4e:** I wrote that Abrade at #4 "looks like a
+template/clone effect". Dedupe does not support that: Abrade is in 47.6 %
+of cubes before dedupe (67,365 / 140,373) and 47.0 % after
+(49,872 / 106,096). Its frequency is not explained by J ≥ 0.8 clones.
+Cause unknown (looser forks below J 0.8 remain possible).
+
+Cannot support: whether a graph edge means "plays well together". It
+means "cube designers put these together", and that includes power-level
+grouping.
+
 ## 5. Open, in order
 
 1. ~~Find how to list many cube ids~~ → §4d. Next: licence check, then download.
