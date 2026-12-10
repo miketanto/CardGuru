@@ -304,6 +304,29 @@ Findings:
 
 Cannot support: whether more partner edges makes a more fun cube.
 
+## Context checkpoint (2026-12-10, end of first cube session)
+
+STATE:   nothing running. Data in rl/artifacts/cube_v1/ (gitignored gz/npz,
+         regenerable: fetch.py → pmi.py dedupe → split.py → style.py 96
+         [h0|h1] [noset] → build.py SEED λ BUILDTAG EVALTAG). C: has ~2 GB free.
+DONE:    §4d–4i above. Held-out synergy gain real (6.99 vs 5.09 vs 2.81);
+         same-set share ≈ 0.90 is a property of the graph for recent cards.
+OPEN:    1. cross-set objective: score only partner edges whose cards share
+            no set, held-out, same 5 seeds (~30 min)
+         2. buy list: rank by binary edges gained per $ on the held-out graph,
+            not summed z (§4h caveat)
+         3. playtest a built cube (only "fun" check available)
+         4. embeddings (rl/artifacts/card_emb_v*, deleted in working tree)
+            for stand-ins — still untested
+NEXT:    add a cross-set mask to build.py's W (pairs with csets[a] & csets[b]
+         empty) behind an argv flag; run run_heldout.sh's h0→h1 config.
+GOTCHAS: never expand card indices to oracle_ids on disk (1.3 GB, filled C:);
+         NpzFile re-decompresses per key access — dict(np.load(...));
+         sklearn is broken against numpy 2.0.2 here; The List (plst) poisons
+         any per-set statistic; halves need co-count ≥ 10 and style cutoff
+         ≥ 1 % of cubes.
+COMMITS: all pushed through adf5d6b plus this checkpoint.
+
 ## 5. Open, in order
 
 1. ~~Find how to list many cube ids~~ → §4d. Next: licence check, then download.
