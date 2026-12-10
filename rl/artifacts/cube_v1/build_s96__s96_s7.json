@@ -1,0 +1,272 @@
+{
+ "seed": 7,
+ "lambda": 0.3,
+ "build_graph": "s96",
+ "eval_graph": "s96",
+ "pool_recent_cards": 6355,
+ "collection_with_cube_data": 999,
+ "collection_buckets": {
+  "W": 140,
+  "U": 134,
+  "B": 154,
+  "R": 141,
+  "G": 140,
+  "M": 186,
+  "C": 41,
+  "L": 64
+ },
+ "random_edges_per_card_mean_sd": [
+  2.963,
+  0.119
+ ],
+ "random_same_set_share": 0.921,
+ "random_mean_power": 0.1172,
+ "power_only": {
+  "edges_per_card": 5.389,
+  "same_set_share": 0.914,
+  "xset_edges_per_card": 0.461,
+  "cards_with_ge3_partners": 236,
+  "mean_power": 0.2564,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.27,
+  "cmc_hist": [
+   1,
+   37,
+   87,
+   88,
+   45,
+   33,
+   20,
+   19
+  ]
+ },
+ "power_synergy": {
+  "edges_per_card": 6.456,
+  "same_set_share": 0.91,
+  "xset_edges_per_card": 0.583,
+  "cards_with_ge3_partners": 287,
+  "mean_power": 0.2382,
+  "no_cube_data": 0,
+  "buckets": {
+   "W": 50,
+   "U": 50,
+   "B": 50,
+   "R": 50,
+   "G": 50,
+   "M": 50,
+   "C": 30,
+   "L": 30
+  },
+  "mean_cmc_nonland": 3.25,
+  "cmc_hist": [
+   0,
+   36,
+   91,
+   89,
+   44,
+   33,
+   18,
+   19
+  ]
+ },
+ "overlap_power_only_vs_synergy": 274,
+ "hubs": [
+  [
+   "Stay Hidden, Stay Silent",
+   [
+    "Popular Egotist",
+    "Disturbing Mirth",
+    "Patched Plaything",
+    "Bashful Beastie",
+    "Marvin, Murderous Mimic",
+    "Unwanted Remake"
+   ]
+  ],
+  [
+   "Unwilling Vessel",
+   [
+    "Popular Egotist",
+    "The Tale of Tamiyo",
+    "Marina Vendrell",
+    "Marina Vendrell's Grimoire",
+    "Disturbing Mirth",
+    "Patched Plaything"
+   ]
+  ],
+  [
+   "Seeker's Folly",
+   [
+    "Swiftfoot Boots",
+    "Demonic Pact",
+    "Ravenous Giant",
+    "Sphinx of the Final Word",
+    "Regal Caracal",
+    "Fierce Empath"
+   ]
+  ],
+  [
+   "Arcane Epiphany",
+   [
+    "Battle-Rattle Shaman",
+    "Goblin Oriflamme",
+    "Twinblade Paladin",
+    "Dropkick Bomber",
+    "Herald of Faith",
+    "Mystic Archaeologist"
+   ]
+  ],
+  [
+   "Close Encounter",
+   [
+    "Gigastorm Titan",
+    "Blade of the Swarm",
+    "Dawnsire, Sunstar Dreadnought",
+    "The Eternity Elevator",
+    "Sunset Saboteur",
+    "Zero Point Ballad"
+   ]
+  ],
+  [
+   "Starlight Snare",
+   [
+    "Delightful Discovery",
+    "Saurian Symbiote",
+    "Fiendish Duo",
+    "Woodland Liege",
+    "Tenacity",
+    "Sutina, Speaker of the Tajuru"
+   ]
+  ],
+  [
+   "Rampaging Soulrager",
+   [
+    "The Tale of Tamiyo",
+    "Marina Vendrell",
+    "Marina Vendrell's Grimoire",
+    "Leyline of Transformation",
+    "Hand That Feeds",
+    "Patched Plaything"
+   ]
+  ],
+  [
+   "Joust Through",
+   [
+    "Snakeskin Veil",
+    "Demonic Pact",
+    "Fierce Empath",
+    "Make a Stand",
+    "Seeker's Folly",
+    "Sanguine Syphoner"
+   ]
+  ],
+  [
+   "Duskmourn's Domination",
+   [
+    "The Tale of Tamiyo",
+    "Marina Vendrell's Grimoire",
+    "Leyline of Transformation",
+    "Hand That Feeds",
+    "Patched Plaything",
+    "Bashful Beastie"
+   ]
+  ],
+  [
+   "Decode Transmissions",
+   [
+    "Fungal Colossus",
+    "Radiant Strike",
+    "Gravblade Heavy",
+    "Illvoi Light Jammer",
+    "Blade of the Swarm",
+    "Orbital Plunge"
+   ]
+  ]
+ ],
+ "buy_top15": [
+  {
+   "name": "Paranormal Analyst",
+   "usd": 0.27,
+   "gain": 997.19
+  },
+  {
+   "name": "Ghostly Keybearer",
+   "usd": 0.15,
+   "gain": 778.54
+  },
+  {
+   "name": "Elvish Regrower",
+   "usd": 0.21,
+   "gain": 757.62
+  },
+  {
+   "name": "Strongbox Raider",
+   "usd": 0.15,
+   "gain": 709.56
+  },
+  {
+   "name": "Erratic Apparition",
+   "usd": 0.13,
+   "gain": 704.52
+  },
+  {
+   "name": "Arbiter of Woe",
+   "usd": 0.21,
+   "gain": 663.47
+  },
+  {
+   "name": "Cryptid Inspector",
+   "usd": 0.1,
+   "gain": 652.62
+  },
+  {
+   "name": "Fiery Annihilation",
+   "usd": 0.14,
+   "gain": 649.5
+  },
+  {
+   "name": "Jump Scare",
+   "usd": 0.14,
+   "gain": 646.7
+  },
+  {
+   "name": "Invasive Maneuvers",
+   "usd": 0.13,
+   "gain": 642.39
+  },
+  {
+   "name": "Stab",
+   "usd": 0.25,
+   "gain": 631.3
+  },
+  {
+   "name": "Ticket Booth // Tunnel of Hate",
+   "usd": 0.17,
+   "gain": 625.55
+  },
+  {
+   "name": "Vicious Clown",
+   "usd": 0.13,
+   "gain": 619.58
+  },
+  {
+   "name": "Felling Blow",
+   "usd": 0.29,
+   "gain": 717.34
+  },
+  {
+   "name": "Fear of Immobility",
+   "usd": 0.19,
+   "gain": 615.13
+  }
+ ]
+}
