@@ -324,6 +324,20 @@ partner edges between cards that share no set. Scored on half 1, 5 seeds:
   will not come from cube co-occurrence; that is where the ability graph
   or embeddings would have to contribute (§2).
 
+## 4k. Embeddings restored (2026-12-10)
+
+`git checkout -- 'rl/artifacts/card_emb_v*'` (218 MB; v1–v8 had been
+deleted in the working tree, uncommitted). Use **card_emb_v8** — the
+accepted embedder (`card_emb_v8/README.md`): `emb.pt` [35478, 128], rows =
+`cards_v1` face ids, names via `rl/artifacts/cards_v1/index.json`.
+Block layout: text 0:48, ability tree 48:80, readout bag 80:96, printed
+96:128; whole-vector cosine = width-weighted mean of slice cosines.
+
+Coverage of the recent-set pool (printing in an expansion/core/
+draft_innovation set since 2023-12-10): **5,879 of 6,361 cards (92.4 %)**.
+The 7.6 % missing are cards newer than the `cards_v1` pool; stand-in
+search cannot cover them.
+
 ## Context checkpoint (2026-12-10, end of first cube session)
 
 STATE:   nothing running. Data in rl/artifacts/cube_v1/ (gitignored gz/npz,
@@ -336,8 +350,7 @@ OPEN:    1. DONE §4j (cross-set gain small: 0.96 vs 0.62 edges/card)
          2. buy list: rank by binary edges gained per $ on the held-out graph,
             not summed z (§4h caveat)
          3. playtest a built cube (only "fun" check available)
-         4. embeddings (rl/artifacts/card_emb_v*, deleted in working tree)
-            for stand-ins — still untested
+         4. embeddings restored (§4k); stand-in swap test (§4b) not yet run
 NEXT:    add a cross-set mask to build.py's W (pairs with csets[a] & csets[b]
          empty) behind an argv flag; run run_heldout.sh's h0→h1 config.
 GOTCHAS: never expand card indices to oracle_ids on disk (1.3 GB, filled C:);
